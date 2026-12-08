@@ -1,0 +1,2882 @@
+{
+  "title": "Aditya CRM - Acceptable Use Policy (AUP)",
+  "links": [
+    {
+      "rel": "canonical",
+      "href": "https://adityacrm.com/acceptable-use-policy"
+    },
+    { "href": "/css/bootstrap.min.css", "rel": "stylesheet" },
+    { "href": "/css/plugin.min.css", "rel": "stylesheet" },
+    { "href": "/css/style.css?v=1", "rel": "stylesheet" },
+    { "href": "/css/responsive.css", "rel": "stylesheet" },
+    { "href": "/css/darkmode.css", "rel": "stylesheet" },
+    {
+      "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css",
+      "rel": "stylesheet"
+    },
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap",
+      "rel": "stylesheet"
+    }
+  ],
+  "meta": [
+    { "charset": "utf-8" },
+    {
+      "name": "description",
+      "content": "Acceptable Use Policy (AUP) for Aditya CRM by Devolyt Technologies Pvt. Ltd. covering prohibited activities, data privacy, security, email/SMS rules, API usage, rate limits, enforcement and reporting abuse."
+    },
+    {
+      "name": "keywords",
+      "content": "Aditya CRM AUP, Acceptable Use Policy, CRM Usage Rules, Email SMS Policy, API Usage, Fair Use, Devolyt Technologies"
+    },
+    {
+      "name": "author",
+      "content": "Aditya CRM, Founder & CEO, Devolyt Technologies Private Limited"
+    },
+    { "name": "viewport", "content": "width=device-width, initial-scale=1.0" },
+    { "http-equiv": "X-UA-Compatible", "content": "IE=edge" },
+    { "name": "theme-color", "content": "#2e2a8f" },
+    {
+      "property": "og:title",
+      "content": "Aditya CRM - Acceptable Use Policy (AUP)"
+    },
+    {
+      "property": "og:description",
+      "content": "Official Acceptable Use Policy for Aditya CRM: security, privacy, anti-spam, integrations, fair usage, API/webhooks, and enforcement."
+    },
+    { "property": "og:type", "content": "website" },
+    {
+      "property": "og:url",
+      "content": "https://adityacrm.com/acceptable-use-policy"
+    },
+    {
+      "property": "og:image",
+      "content": "https://adityacrm.com/images/aditya-crm-logo.png"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Aditya CRM - Devolyt Technologies"
+    },
+    { "name": "twitter:card", "content": "summary_large_image" },
+    {
+      "name": "twitter:title",
+      "content": "Aditya CRM - Acceptable Use Policy (AUP)"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Read the AUP for Aditya CRM: usage rules, data handling, anti-abuse, and compliance obligations."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://adityacrm.com/images/aditya-crm-logo.png"
+    },
+    { "name": "twitter:creator", "content": "@Aditya_noida" },
+    { "name": "robots", "content": "index, follow" }
+  ],
+  "scripts": [
+    {
+      "schema": "\n  {\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"Organization\",\n        \"@id\": \"https://adityacrm.com/#org\",\n        \"name\": \"Aditya CRM\",\n        \"legalName\": \"Devolyt Technologies Pvt. Ltd.\",\n        \"url\": \"https://adityacrm.com\",\n        \"logo\": \"https://adityacrm.com/images/aditya-crm-logo.png\",\n        \"sameAs\": [\n          \"https://www.linkedin.com/company/aditya-crm\",\n          \"https://www.instagram.com/aditya.crm/\",\n          \"https://www.facebook.com/adityacrm.official/\",\n          \"https://www.linkedin.com/in/aditya-gupta\",\n          \"https://twitter.com/aditya_gupta\"\n        ],\n        \"contactPoint\": [\n          {\n            \"@type\": \"ContactPoint\",\n            \"telephone\": \"+91 8882653043\",\n            \"contactType\": \"customer service\",\n            \"email\": \"info@adityacrm.com\",\n            \"availableLanguage\": [\"en\",\"hi\"]\n          }\n        ],\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"Sector 62\",\n          \"addressLocality\": \"Noida\",\n          \"addressRegion\": \"Uttar Pradesh\",\n          \"postalCode\": \"201301\",\n          \"addressCountry\": \"IN\"\n        }\n      },\n      {\n        \"@type\": \"WebSite\",\n        \"@id\": \"https://adityacrm.com/#website\",\n        \"url\": \"https://adityacrm.com\",\n        \"name\": \"Aditya CRM\",\n        \"publisher\": { \"@id\": \"https://adityacrm.com/#org\" }\n      },\n      {\n        \"@type\": \"WebPage\",\n        \"@id\": \"https://adityacrm.com/acceptable-use-policy#webpage\",\n        \"url\": \"https://adityacrm.com/acceptable-use-policy\",\n        \"name\": \"Aditya CRM - Acceptable Use Policy (AUP)\",\n        \"isPartOf\": { \"@id\": \"https://adityacrm.com/#website\" },\n        \"about\": { \"@id\": \"https://adityacrm.com/#org\" },\n        \"primaryImageOfPage\": {\n          \"@type\": \"ImageObject\",\n          \"url\": \"https://adityacrm.com/images/aditya-crm-logo.png\"\n        },\n        \"breadcrumb\": { \"@id\": \"https://adityacrm.com/acceptable-use-policy#breadcrumb\" },\n        \"inLanguage\": \"en-IN\",\n        \"datePublished\": \"2024-09-14\",\n        \"dateModified\": \"2025-09-22\",\n        \"description\": \"Acceptable Use Policy for Aditya CRM: permitted use, prohibited activities, security obligations, data handling, anti-spam, fair usage, API/webhooks, enforcement and reporting abuse.\",\n        \"mainEntity\": {\n          \"@type\": \"Article\",\n          \"headline\": \"Acceptable Use Policy (AUP)\",\n          \"author\": { \"@type\": \"Person\", \"name\": \"Aditya Gupta\", \"jobTitle\": \"Founder & CEO\" },\n          \"publisher\": { \"@id\": \"https://adityacrm.com/#org\" },\n          \"datePublished\": \"2024-09-14\",\n          \"dateModified\": \"2025-09-22\"\n        }\n      },\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://adityacrm.com/acceptable-use-policy#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"item\": { \"@id\": \"https://adityacrm.com/\", \"name\": \"Home\" } },\n          { \"@type\": \"ListItem\", \"position\": 2, \"item\": { \"@id\": \"https://adityacrm.com/terms-and-conditions\", \"name\": \"Terms & Conditions\" } },\n          { \"@type\": \"ListItem\", \"position\": 3, \"item\": { \"@id\": \"https://adityacrm.com/acceptable-use-policy\", \"name\": \"Acceptable Use Policy\" } }\n        ]\n      }\n    ]\n  }\n  "
+    }
+  ],
+  "nodes": [
+    "\n",
+    ["react-header", {}, []],
+    "\n",
+    [
+      "div",
+      { "class": "container" },
+      [
+        "\n",
+        "\n",
+        [
+          "header",
+          { "style": "padding-top: 50px;" },
+          [
+            "\n",
+            ["h1", {}, ["Aditya CRM — Acceptable Use Policy (AUP)"]],
+            "\n",
+            [
+              "p",
+              {},
+              [
+                "\n        This Acceptable Use Policy (“AUP”) defines permitted and prohibited use of Aditya CRM products and services by Customers, users,\n        staff, contractors and partners. It works alongside our Terms & Conditions, Privacy Policy, and any signed Proposal/SOW/MSA.\n        By accessing or using Aditya CRM, you agree to follow this AUP.\n      "
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        [
+          "div",
+          { "class": "layout" },
+          [
+            "\n",
+            "\n",
+            [
+              "nav",
+              { "class": "toc", "aria-label": "Table of contents" },
+              [
+                "\n",
+                ["h6", {}, ["Table of Contents"]],
+                "\n",
+                [
+                  "ul",
+                  {},
+                  [
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#aup-overview" },
+                          ["1. Overview & Scope"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [["a", { "href": "#permitted" }, ["2. Permitted Use"]]]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#prohibited" },
+                          ["3. Prohibited Activities"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#security" },
+                          ["4. Security Obligations"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [["a", { "href": "#privacy" }, ["5. Data & Privacy"]]]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#communications" },
+                          ["6. Email/SMS/WhatsApp Policy"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#integrations" },
+                          ["7. Integrations & Third-Party Tools"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#fairuse" },
+                          ["8. Fair Usage & Rate Limits"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#content-standards" },
+                          ["9. Content Standards"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [["a", { "href": "#api" }, ["10. API & Webhooks"]]]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#testing" },
+                          ["11. System Abuse & Security Testing"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#enforcement" },
+                          ["12. Enforcement & Remedies"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [["a", { "href": "#reporting" }, ["13. Reporting Abuse"]]]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#changes" },
+                          ["14. Changes to this AUP"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [["a", { "href": "#contact" }, ["15. Contact"]]]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "main",
+              { "class": "content" },
+              [
+                "\n",
+                [
+                  "section",
+                  { "id": "aup-overview" },
+                  [
+                    "\n",
+                    ["h2", {}, ["1. Overview & Scope"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    The Acceptable Use Policy (“AUP”) sets clear, business-grade rules for using ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        " across\n    every environment—demo and sandbox during evaluation, staging during rollout, and production once live. It\n    applies to all users who access Aditya CRM under your account, including employees, founders, contractors,\n    channel partners, consultants, and any third parties you authorize. By signing in or connecting any\n    integration, you agree to follow this AUP.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    This AUP exists to protect your data, your brand, and platform stability. It defines what’s permitted and\n    what’s not, covering day-to-day CRM usage (leads, deals, tasks, invoices), outbound communications\n    (email/SMS/WhatsApp), integrations (payment gateways, telephony, accounting, cloud storage), API and webhook\n    activity, and general security hygiene. The goal is simple: keep Aditya CRM fast, reliable, and compliant for\n    every team while preventing abuse, spam, and risky behavior.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n",
+                        ["strong", {}, ["Relationship with other terms."]],
+                        " If there’s ever a conflict between this AUP and a signed\n    Proposal, SOW, MSA, or Enterprise Agreement for your Aditya CRM deployment, the signed document governs for\n    that engagement. Where terms are undefined, use the meanings in our ",
+                        [
+                          "a",
+                          {
+                            "style": "\n    color: #085ed6;\n",
+                            "href": "/terms-and-conditions"
+                          },
+                          ["Terms & Conditions"]
+                        ],
+                        "\n    and any referenced policies (Privacy, Data Processing, Security). This layered approach ensures legal clarity\n    without slowing down your operations.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n",
+                        ["strong", {}, ["Who should read this."]],
+                        " Admins, team leads, and anyone configuring modules, roles, or\n    integrations should review this section before enabling production access. If you manage outreach (campaigns,\n    templates, senders), or connect third-party services (DLT/WhatsApp API, Razorpay/Stripe, Tally/Zoho\n    Books/QuickBooks, IVR/telephony, cloud email/SMS), this AUP sets the baseline for compliant, high-deliverability\n    use of Aditya CRM.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n",
+                        ["strong", {}, ["What’s in scope."]],
+                        " All features and surfaces of Aditya CRM are covered—web app, mobile\n    experience, background jobs (imports/exports, automations), reports and dashboards, APIs, webhooks, and custom\n    modules built by Devolyt Technologies Pvt. Ltd. or by you/your vendors. It also covers data you upload or\n    generate, user credentials and permissions, audit trails, and content sent via connected channels.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n",
+                        ["strong", {}, ["Geographies & compliance."]],
+                        " Aditya CRM is used across multiple jurisdictions. You are\n    responsible for using the platform in a lawful manner under applicable regulations (for example:\n    Indian IT Act, DPI rules, TRAI/DLT for messaging, GST invoicing norms, GDPR/e-privacy where relevant, sector\n    rules like HIPAA when applicable). This AUP does not replace legal advice—it guides practical, compliant use of\n    the CRM in real-world operations.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n",
+                        ["strong", {}, ["Why it matters."]],
+                        " Following the AUP helps you: (i) protect customer trust and data privacy,\n    (ii) maintain sender reputation and deliverability for email/SMS/WhatsApp, (iii) avoid service disruption\n    from abusive traffic or misconfigured automations, and (iv) ensure predictable performance as your team and\n    data scale on Aditya CRM.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n",
+                        ["strong", {}, ["Updates to this AUP."]],
+                        " We may refine wording or add examples to reflect product changes,\n    regulatory updates, or new integrations. The “Last Updated” date on this page shows the current version. We\n    favor practical language and real cases so your teams can adopt the policy quickly without legalese.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    In short, this AUP is the common-sense rulebook for using ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        " safely and effectively.\n    Keep it handy when you configure roles and automations, launch campaigns, or connect third-party tools—it’s the\n    fastest way to keep your CRM fast, compliant, and customer-friendly.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "permitted" },
+                  [
+                    "\n",
+                    ["h2", {}, ["2. Permitted Use"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    Aditya CRM is designed to empower businesses with secure, compliant, and efficient operations. This section\n    clarifies what counts as acceptable and permitted usage under the Acceptable Use Policy (AUP). By following\n    these guidelines, you not only protect your organization but also ensure stable performance and compliance\n    across the Aditya CRM ecosystem.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Legitimate business use only:"]],
+                            " Use Aditya CRM exclusively for your organization’s authorized,\n      legitimate business operations as defined in your signed Proposal, Quotation, or Statement of Work (SOW).\n      Activities outside the agreed business scope, such as personal projects or unrelated ventures, are not\n      considered acceptable use.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Controlled access:"]],
+                            " Provide CRM access only to verified and authorized employees, team\n      members, or contractors working under your policies. Every user must adhere to this AUP, your internal\n      compliance rules, and applicable data protection laws.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Ethical data handling:"]],
+                            " Configure modules, fields, workflows, and automation strictly for\n      lawful and ethical purposes. Ensure that customer, vendor, or employee data uploaded into Aditya CRM is\n      accurate, properly consented, and handled in line with privacy standards (e.g., GDPR, IT Act, or local\n      regulations).\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Demo and sandbox environments:"]],
+                            " Use demo or sandbox accounts only for evaluation, internal\n      training, or proof-of-concept. They must never be used for storing live customer data or conducting\n      production transactions.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Customizations within scope:"]],
+                            " Any workflows, modules, or reporting dashboards configured must\n      align with the licensed scope of use. Experimental add-ons or unauthorized rebranding are not permitted unless\n      separately contracted.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Authorized integrations:"]],
+                            " Use third-party connectors (like payment gateways, telephony APIs,\n      or accounting tools) only when they are licensed and legally compliant. Ensure your organization maintains\n      active accounts with those providers.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Internal operations only:"]],
+                            " Use Aditya CRM as a business productivity tool within your company.\n      Offering it as a SaaS platform or service to external parties without a reseller or white-label license is not\n      allowed.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Lawful communications:"]],
+                            " Outbound emails, SMS, or WhatsApp campaigns must be sent only to\n      opted-in recipients. Follow TRAI/DLT, GDPR, CAN-SPAM, or relevant local laws to avoid spam or misuse of\n      Aditya CRM communication features.\n    "
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    By operating within these boundaries, your team ensures a smooth, lawful, and professional use of\n    ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        ", protecting both your brand and the platform’s ecosystem.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "prohibited" },
+                  [
+                    "\n",
+                    ["h2", {}, ["3. Prohibited Activities"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    To protect the integrity, security, and reputation of ",
+                        [
+                          "strong",
+                          {},
+                          ["Aditya CRM (Devolyt Technologies Pvt. Ltd.)"]
+                        ],
+                        ", \n    certain activities are strictly prohibited. Engaging in any of these actions may result in immediate suspension, \n    termination of access, or legal action. These restrictions safeguard both Customers and the platform from misuse, \n    data breaches, and reputational harm.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Illegal activity:"]],
+                            " Using Aditya CRM to engage in or facilitate any unlawful activity, including but not limited to \n      violations of the ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "IT Act, GDPR, HIPAA, AML/KYC laws, spam regulations, data protection, or intellectual property laws"
+                              ]
+                            ],
+                            ". \n      All usage must remain compliant with international, national, and regional legal frameworks.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Infringement of rights:"]],
+                            " Uploading, storing, or distributing content that violates intellectual property rights, \n      trademarks, copyrights, patents, trade secrets, privacy rights, or publicity rights of any individual or organization.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Security abuse:"]],
+                            " Any attempt to compromise CRM security, including ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "brute-force attacks, port scanning, \n      reverse engineering, credential harvesting, bypassing authentication, denial-of-service (DoS/DDoS) attacks, or exploiting system vulnerabilities"
+                              ]
+                            ],
+                            ".\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Data misuse:"]],
+                            " Collecting, scraping, tracking, selling, or exporting personal or sensitive data without \n      ",
+                            ["strong", {}, ["valid consent"]],
+                            ". Using CRM data for unlawful surveillance, unauthorized analytics, or resale to third parties \n      is strictly forbidden.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            [
+                              "strong",
+                              {},
+                              ["Malware, spam & harmful content:"]
+                            ],
+                            " Distributing viruses, worms, spyware, bots, ransomware, or any malicious code. \n      Sending unsolicited bulk emails, SMS, robocalls, spam campaigns, deceptive communications, or phishing content is not allowed.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            [
+                              "strong",
+                              {},
+                              ["Impersonation & misrepresentation:"]
+                            ],
+                            " Misusing the CRM to impersonate individuals or businesses, spoofing \n      communication headers, falsifying sender identities, or concealing the origin of messages for fraudulent purposes.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Unauthorized resale:"]],
+                            " Repackaging, sublicensing, or offering Aditya CRM as a ",
+                            ["strong", {}, ["software-as-a-service (SaaS)"]],
+                            " \n      without a valid ",
+                            [
+                              "strong",
+                              {},
+                              ["reseller agreement or white-label license"]
+                            ],
+                            ". This includes attempting to rebrand the CRM \n      and resell it to third parties without authorization.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Prohibited content:"]],
+                            " Uploading, storing, or distributing unlawful, offensive, or harmful material, including \n      ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "hate speech, extremist propaganda, sexually explicit content, harassment, defamation, discriminatory content, or violent material"
+                              ]
+                            ],
+                            ".\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Excessive resource abuse:"]],
+                            " Activities that place undue strain on system performance, such as creating fake accounts, \n      running bots, or generating abnormal traffic, which disrupts service availability for other users.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Third-party violations:"]],
+                            " Using Aditya CRM in ways that breach the terms of service of integrated partners, such as \n      ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "payment gateways, SMS/email providers, cloud hosting platforms, or telephony APIs"
+                              ]
+                            ],
+                            ".\n    "
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    By avoiding these prohibited activities, Customers ensure smooth and secure operations of \n    ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        ", while maintaining compliance with industry standards and legal obligations. \n    Any violation may lead to immediate account suspension, permanent termination, and/or escalation to \n    legal authorities.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "security" },
+                  [
+                    "\n",
+                    ["h2", {}, ["4. Security Obligations"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    Security on ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        " follows a ",
+                        ["strong", {}, ["shared-responsibility model"]],
+                        " between your organization\n    and ",
+                        ["strong", {}, ["Devolyt Technologies Pvt. Ltd."]],
+                        ". The controls below apply to all environments\n    (demo, sandbox, staging, production), users, API consumers, and third-party integrations connected to your account.\n    Where your contract specifies stricter controls, those prevail.\n  "
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["4.1 Access Control & Identity"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Enforce ",
+                            ["strong", {}, ["MFA"]],
+                            " for all admins and finance/data roles; require SSO/SAML/OIDC where available."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Use ",
+                            ["strong", {}, ["unique accounts"]],
+                            " per user; sharing credentials is prohibited."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Apply ",
+                            ["strong", {}, ["least-privilege"]],
+                            " roles; review user access ",
+                            ["strong", {}, ["quarterly"]],
+                            " and on role change."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["De-provision"]],
+                            " departing users within ",
+                            ["strong", {}, ["24 hours"]],
+                            " (immediately for sensitive roles)."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Session security: enable ",
+                            ["strong", {}, ["auto-logout"]],
+                            " (15–30 min idle), device sign-out, and IP allow-listing if used."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["4.2 Credential Hygiene & Secrets"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Rotate API keys, webhook tokens, and service passwords at least every ",
+                            ["strong", {}, ["90 days"]],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Store secrets only in approved ",
+                            ["strong", {}, ["secret managers"]],
+                            " (never in code, emails, or public repos)."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Use strong passphrases (12+ chars) and ",
+                            ["strong", {}, ["disable legacy auth"]],
+                            " where possible."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["4.3 Device & Network Safeguards"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Access Aditya CRM only from devices with ",
+                            ["strong", {}, ["disk encryption"]],
+                            ", OS patching, and EDR/antivirus enabled."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Use ",
+                            ["strong", {}, ["HTTPS/TLS 1.2+"]],
+                            " end-to-end; avoid open/public Wi-Fi or tunnel via a company VPN."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Block clipboard sync and screen recording for sensitive workflows where feasible."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["4.4 Data Protection"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Classify data (public/internal/confidential) and restrict exports for confidential fields."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Encrypt sensitive files at rest on your systems; use ",
+                            ["strong", {}, ["field-level masking"]],
+                            " where offered."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Apply ",
+                            ["strong", {}, ["data minimisation"]],
+                            ": collect only what you need; set ",
+                            ["strong", {}, ["retention"]],
+                            " and deletion policies."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Use anonymised/sample data in demos unless you have ",
+                            ["strong", {}, ["written consent"]],
+                            " to use real data."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["4.5 Environment & Change Management"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Separate ",
+                            ["strong", {}, ["staging"]],
+                            " from ",
+                            ["strong", {}, ["production"]],
+                            "; never test risky automations in prod first."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Promote changes via documented change control; keep ",
+                            ["strong", {}, ["rollback plans"]],
+                            " for critical flows."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Version and review automation scripts, templates, and custom code before release."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["4.6 Monitoring, Logging & Backups"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Enable ",
+                            ["strong", {}, ["audit logs"]],
+                            " for logins, permission changes, exports, and API activity; retain per policy."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Monitor anomaly signals (spikes in exports/API calls, unusual IPs, failed MFA)."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Schedule ",
+                            ["strong", {}, ["backups"]],
+                            " and test ",
+                            ["strong", {}, ["restore drills"]],
+                            " periodically; protect backups with access controls."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["4.7 Vulnerability & Patch Management"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Keep browsers, OS, plugins, and integration adapters ",
+                            ["strong", {}, ["patched"]],
+                            " and supported."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Remediate high-risk findings promptly; remove ",
+                            ["strong", {}, ["unused integrations"]],
+                            " and stale tokens."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["4.8 Third-Party & Integration Security"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Connect only ",
+                            ["strong", {}, ["authorized providers"]],
+                            "; review their security/DPAs and adhere to their AUPs."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Scope tokens to the minimum required; rotate credentials on staff or vendor changes."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["4.9 Incident Response & Notifications"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Suspected compromise (accounts, tokens, data) must be reported to \n      ",
+                            [
+                              "a",
+                              { "href": "mailto:security@adityacrm.com" },
+                              ["security@adityacrm.com"]
+                            ],
+                            " ",
+                            ["strong", {}, ["without undue delay"]],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Preserve relevant logs/evidence; change credentials; disable risky automations until resolved."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Where law requires, you are responsible for notifying your end-customers/regulators."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "h6",
+                      {},
+                      [
+                        "4.10 On-Premise / Customer-Hosted Deployments (if applicable)"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Harden servers (CIS-aligned), restrict inbound ports, and use ",
+                            ["strong", {}, ["WAF/IPS"]],
+                            " where appropriate."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Isolate databases; restrict direct internet access; apply ",
+                            [
+                              "strong",
+                              {},
+                              ["principle of least network access"]
+                            ],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Document and test ",
+                            ["strong", {}, ["BCP/DR"]],
+                            " for your hosting; maintain uptime and physical security controls."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    Aditya CRM aligns its platform with ",
+                        ["strong", {}, ["industry best practices"]],
+                        " and continually improves security controls.\n    Specific certifications, audit reports, or control mappings (e.g., ISO/SOC) may be shared under NDA where applicable.\n    Your adherence to the obligations above is mandatory under this AUP and helps protect every customer on the platform.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "privacy" },
+                  [
+                    "\n",
+                    ["h2", {}, ["5. Data & Privacy"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    Protecting customer data and maintaining privacy is a core responsibility of ",
+                        [
+                          "strong",
+                          {},
+                          ["Aditya CRM (Devolyt Technologies Pvt. Ltd.)"]
+                        ],
+                        ". \n    This Acceptable Use Policy (AUP) outlines the standards for handling personal, business, and sensitive information inside the CRM. \n    All customers are expected to manage their CRM environments in strict compliance with ",
+                        ["strong", {}, ["global data protection laws"]],
+                        " \n    (such as GDPR, IT Act, HIPAA, and other regional privacy regulations).\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Data ownership:"]],
+                            " Customers remain the sole ",
+                            ["strong", {}, ["owners and controllers"]],
+                            " of all data they store in Aditya CRM. \n      Our role is limited to acting as a secure ",
+                            ["strong", {}, ["data processor"]],
+                            " when CRM services are hosted with us. \n      We do not claim ownership of your customer lists, business records, or operational information.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Lawful collection:"]],
+                            " All personal data uploaded into Aditya CRM must be collected and processed only with a valid \n      ",
+                            ["strong", {}, ["legal basis"]],
+                            ", such as explicit customer consent, contractual necessity, or compliance with applicable law. \n      Storing or processing data without proper consent is strictly prohibited.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Special category data:"]],
+                            " Sensitive information such as ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "health records, biometrics, financial identifiers, or \n      government-issued documents"
+                              ]
+                            ],
+                            " must not be uploaded into Aditya CRM unless contractually agreed upon and secured using \n      advanced encryption and access controls.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Right to privacy:"]],
+                            " Customers must respect ",
+                            ["strong", {}, ["data subject rights"]],
+                            ", including opt-outs, \n      erasure requests, data portability, and access rights. Aditya CRM provides tools to help comply, but the responsibility \n      for honoring these requests rests with the Customer.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Accuracy & integrity:"]],
+                            " Customers must ensure that all personal data stored in the CRM is \n      ",
+                            [
+                              "strong",
+                              {},
+                              ["accurate, relevant, and up-to-date"]
+                            ],
+                            ". Inaccurate or outdated records must be corrected or deleted promptly \n      to avoid legal or compliance risks.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Demo & sample data:"]],
+                            " Demo environments, sandbox instances, or training sessions should use \n      ",
+                            [
+                              "strong",
+                              {},
+                              ["anonymized or synthetic sample data"]
+                            ],
+                            ". Real customer data may only be used in demos with prior \n      ",
+                            ["strong", {}, ["written consent"]],
+                            " and with necessary confidentiality safeguards in place.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Cross-border compliance:"]],
+                            " If CRM data is transferred across borders, Customers are responsible for ensuring \n      compliance with ",
+                            [
+                              "strong",
+                              {},
+                              ["local data residency and transfer laws"]
+                            ],
+                            ", including executing Standard Contractual Clauses (SCCs) \n      where required.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["No unauthorized sharing:"]],
+                            " CRM data must never be sold, leased, or shared with third parties without \n      the explicit consent of the data subjects and adherence to applicable laws. \n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Security responsibility:"]],
+                            " While Aditya CRM provides encryption, access logs, and monitoring tools, \n      Customers must implement strong ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "password policies, role-based access controls, and internal data governance rules"
+                              ]
+                            ],
+                            ".\n    "
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    By following these principles, Customers ensure that ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        " remains a trusted, compliant, and secure \n    platform for managing sensitive business data. Violations of data protection obligations may result in account suspension, \n    termination, or legal action under applicable privacy laws.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "communications" },
+                  [
+                    "\n",
+                    ["h2", {}, ["6. Email/SMS/WhatsApp Policy"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    Aditya CRM provides integrated communication tools for ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "email campaigns, SMS notifications, and WhatsApp Business API messaging"
+                          ]
+                        ],
+                        ". \n    These features are powerful but must be used responsibly to protect your brand reputation, comply with \n    ",
+                        ["strong", {}, ["global anti-spam regulations"]],
+                        ", and maintain trust with your customers. This policy explains the \n    acceptable practices for sending outbound communications through Aditya CRM.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Compliance with laws:"]],
+                            " All campaigns must follow relevant anti-spam and data privacy laws, \n      including ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "CAN-SPAM, GDPR e-Privacy, TRAI/NDNC rules, and country-specific telecom guidelines"
+                              ]
+                            ],
+                            ". \n      Consent must be obtained from recipients before sending marketing or transactional messages.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Clear sender identity:"]],
+                            " Every outbound message must include accurate sender information. \n      This means your business or brand name, valid contact details, and a reply-to or support address that \n      customers can use to reach you. Concealing or spoofing sender details is strictly prohibited.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Opt-out and unsubscribe:"]],
+                            " Every campaign must include a simple and functional opt-out link \n      or keyword (e.g., “STOP” for SMS, unsubscribe link for emails, WhatsApp opt-out confirmation). \n      Customers who unsubscribe must be honored immediately, and their preferences updated in Aditya CRM.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["List hygiene:"]],
+                            " Purchased or rented contact lists are not allowed. You must use \n      ",
+                            [
+                              "strong",
+                              {},
+                              ["first-party, permission-based lists"]
+                            ],
+                            " built through legitimate opt-ins. Contacts should be \n      validated and cleaned regularly to minimize bounce rates, complaints, and risk of blacklisting.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["No deceptive content:"]],
+                            " Campaigns must not include phishing links, misleading subject lines, \n      false promises, or manipulative templates. Messages must reflect honest, accurate, and non-deceptive business \n      communication.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Channel-specific rules:"]],
+                            " WhatsApp campaigns must comply with the ",
+                            ["strong", {}, ["WhatsApp Business API policy"]],
+                            ", \n      which requires pre-approved templates and explicit user opt-ins. In India, SMS campaigns must follow \n      ",
+                            ["strong", {}, ["TRAI DLT registration"]],
+                            " requirements. Email campaigns must include DKIM/SPF authentication \n      to improve deliverability and reduce spam risk.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Fair usage:"]],
+                            " Do not overwhelm recipients with excessive or irrelevant messages. \n      Communication frequency should be aligned with industry best practices to preserve sender reputation.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Prohibited content:"]],
+                            " Outbound communications cannot include unlawful, offensive, or harmful \n      material (e.g., hate speech, scams, adult content, or extremist propaganda). Campaigns must reflect the \n      professionalism of your brand.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Deliverability responsibility:"]],
+                            " While Aditya CRM provides integration tools and compliance \n      checks, the ultimate responsibility for ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "list quality, consent tracking, and message content"
+                              ]
+                            ],
+                            " \n      lies with the Customer.\n    "
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    By following these guidelines, businesses using ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        " can achieve better deliverability, \n    maintain compliance with global regulations, and build long-term trust with their customers across \n    ",
+                        ["strong", {}, ["email, SMS, and WhatsApp channels"]],
+                        ".\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "integrations" },
+                  [
+                    "\n",
+                    ["h2", {}, ["7. Integrations & Third-Party Tools"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    Aditya CRM allows you to connect with a wide range of ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "third-party applications, APIs, and service providers"
+                          ]
+                        ],
+                        " \n    to extend functionality and improve business workflows. These integrations may include payment gateways, \n    SMS/email service providers, telephony/IVR platforms, accounting tools, cloud storage, marketing automation \n    platforms, and analytics software. To keep your system secure, compliant, and reliable, all customers must \n    follow the rules below when using integrations with Aditya CRM.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Authorized use only:"]],
+                            " Always use officially supported or contractually approved integrations. \n      Accessing APIs with ",
+                            [
+                              "strong",
+                              {},
+                              ["valid API keys, credentials, or tokens"]
+                            ],
+                            " tied to your own account is mandatory. \n      Sharing or misusing another party’s credentials is not permitted.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Compliance with partner terms:"]],
+                            " When connecting to third-party tools, you are bound by the \n      ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "terms of service, pricing policies, and privacy regulations"
+                              ]
+                            ],
+                            " of those providers. This includes \n      WhatsApp Business API providers, SMS gateways, cloud hosting platforms, payment processors, and accounting apps.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Respect for quotas & limits:"]],
+                            " Every provider enforces ",
+                            [
+                              "strong",
+                              {},
+                              ["rate limits, quotas, and fair usage rules"]
+                            ],
+                            ". \n      Attempting to bypass restrictions, flood systems, or artificially extend usage beyond your subscription plan \n      is prohibited and may result in blocked access or penalties.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Customer responsibility:"]],
+                            " Any charges incurred from integrated services—such as SMS/email \n      credits, payment gateway transaction fees, cloud hosting bills, or plugin licensing—are the responsibility \n      of the Customer, not Aditya CRM. We facilitate the integration but do not absorb third-party costs.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Data protection obligations:"]],
+                            " When sharing customer data with third-party tools via Aditya CRM, \n      you must ensure that ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "lawful consent, data processing agreements, and security safeguards"
+                              ]
+                            ],
+                            " are in place. \n      Sensitive or personal data should only be transmitted to vendors who comply with privacy regulations like GDPR, HIPAA, or local equivalents.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            [
+                              "strong",
+                              {},
+                              ["Stable and secure configuration:"]
+                            ],
+                            " Only enable integrations that are properly tested, secure, \n      and relevant to your business. Misconfigured or unauthorized plugins can lead to data leaks, downtime, or \n      performance issues.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["No reverse engineering:"]],
+                            " Attempting to hack, modify, or reverse-engineer third-party APIs or \n      bypass authentication layers is strictly prohibited. Use only documented, permitted methods for connection.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Shared liability:"]],
+                            " If you violate a third-party provider’s policies while using Aditya CRM, \n      you may be held responsible for any penalties, suspensions, or account terminations that occur as a result.\n    "
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    By following these integration rules, businesses ensure that ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        " remains a secure and \n    reliable hub while benefiting from the flexibility of third-party tools. Properly managed integrations help \n    you scale operations, automate workflows, and deliver seamless customer experiences without compromising \n    compliance or performance.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "fairuse" },
+                  [
+                    "\n",
+                    ["h2", {}, ["8. Fair Usage & Rate Limits"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    To ensure ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        " remains fast, reliable, and scalable for all customers, fair usage policies \n    and technical safeguards are applied. These rules protect overall platform performance, prevent abuse, and \n    maintain consistent service levels even as your team grows or automations expand. Fair usage controls are \n    standard practice across enterprise SaaS platforms and are designed to keep operations predictable.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Platform stability controls:"]],
+                            " We may enforce ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "API rate limits, file upload size restrictions, \n      concurrent job thresholds, and session caps"
+                              ]
+                            ],
+                            " to prevent overloading. These limits are dynamic and may \n      adjust based on infrastructure usage, active workloads, and real-time performance demands.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Efficient automations:"]],
+                            " All workflows, triggers, and webhooks must be built for efficiency \n      and must remain ",
+                            ["strong", {}, ["idempotent"]],
+                            " (executing once per intended event). Configurations that cause \n      ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "circular dependencies or infinite trigger loops"
+                              ]
+                            ],
+                            " are strictly prohibited, as they risk \n      database overload and performance degradation.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Scheduled heavy jobs:"]],
+                            " Intensive tasks such as ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "bulk data imports, heavy exports, mass updates, \n      or high-frequency API polling"
+                              ]
+                            ],
+                            " should be executed during off-peak hours or routed through asynchronous \n      background jobs. This approach prevents delays in live user sessions and reporting dashboards.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["API and integration discipline:"]],
+                            " Third-party integrations must respect ",
+                            ["strong", {}, ["provider rate limits"]],
+                            " \n      and not send excessive requests that could block services. Polling intervals should follow recommended \n      best practices rather than aggressive cycles that strain system resources.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Monitoring & enforcement:"]],
+                            " Aditya CRM actively monitors usage patterns to detect spikes, \n      abusive traffic, or misconfigured automations. In cases where usage threatens stability, we may temporarily \n      throttle requests, queue jobs, or notify admins to optimize configurations.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Scaling responsibly:"]],
+                            " As your user base or transaction volume grows, we recommend upgrading \n      infrastructure (dedicated hosting, custom SLAs, optimized database tiers) rather than pushing beyond \n      shared fair-use limits. This ensures consistent performance and long-term sustainability.\n    "
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    Fair usage is not a restriction but a ",
+                        ["strong", {}, ["shared responsibility"]],
+                        ". By keeping workflows efficient \n    and resource-aware, your organization helps maintain high performance for every customer on \n    ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        ". These policies also reduce operational risks, improve automation reliability, \n    and support compliance with service-level commitments.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "content-standards" },
+                  [
+                    "\n",
+                    ["h2", {}, ["9. Content Standards"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    To maintain a professional, safe, and legally compliant environment across ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        ", all content\n    stored, shared, transmitted, or published through the platform must meet strict standards of accuracy, legality,\n    and business appropriateness. These content rules apply to data entered by your team, uploaded files, campaign\n    material, customer communications, and any integrations connected to the CRM.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Accuracy & integrity:"]],
+                            " Content must be factually accurate, not misleading, and suitable for \n      professional business use. False claims, deceptive statements, or fabricated records are prohibited as they \n      undermine trust and may create compliance liabilities.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Unlawful or harmful material:"]],
+                            " You may not upload or circulate content that violates any \n      applicable law, regulation, or industry code of practice. Prohibited material includes ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "harassment, hate speech, \n      threats, doxxing, child sexual abuse material (CSAM), extremist propaganda, terrorism-related content, incitement \n      of violence, or discriminatory content targeting protected classes"
+                              ]
+                            ],
+                            ".\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            [
+                              "strong",
+                              {},
+                              ["Intellectual property & rights of others:"]
+                            ],
+                            " Do not upload, share, or distribute materials that \n      infringe on ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "copyright, trademark, trade secrets, privacy rights, or publicity rights"
+                              ]
+                            ],
+                            ". All assets \n      (images, videos, logos, text, databases) must be properly licensed or owned by you.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Business-appropriate use:"]],
+                            " Content must align with legitimate professional purposes. \n      ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "Sexually explicit content, obscene material, gambling-related assets, or deceptive marketing campaigns"
+                              ]
+                            ],
+                            " \n      are not permitted unless expressly allowed by law and authorized under contract.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Takedown & cooperation:"]],
+                            " Upon receipt of a ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "valid notice of infringement, abuse, or \n      illegality"
+                              ]
+                            ],
+                            ", you must promptly remove the identified content. Aditya CRM will cooperate with regulators, \n      ISPs, or lawful authorities to process verified takedown requests in compliance with applicable law.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Accountability:"]],
+                            " Customers remain fully responsible for the data and communications shared \n      through their accounts. Violations of these content standards may result in ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "content removal, account suspension, \n      or termination of services"
+                              ]
+                            ],
+                            " under the Acceptable Use Policy.\n    "
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    By adhering to these ",
+                        ["strong", {}, ["Content Standards"]],
+                        ", your organization ensures that Aditya CRM continues to \n    provide a secure, professional, and trustworthy ecosystem for customer engagement, sales operations, and \n    long-term business growth.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "api" },
+                  [
+                    "\n",
+                    ["h2", {}, ["10. API & Webhooks"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n",
+                        ["strong", {}, ["Aditya CRM"]],
+                        " offers robust API and webhook capabilities to help businesses integrate external systems,\n    automate workflows, and extend CRM functionality. To protect the stability of our platform and ensure secure,\n    compliant usage, the following guidelines define how APIs and webhooks must be implemented and managed.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Secure authentication:"]],
+                            " Always use officially issued API keys, OAuth tokens, or other secure \n      credentials. Secrets must be stored in encrypted environments, rotated periodically, and never exposed in \n      public clients, code repositories, or browser-side applications.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Compliance with documentation:"]],
+                            " Integrators must follow the official API documentation \n      including ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "versioning, pagination, error handling, and retry/backoff strategies"
+                              ]
+                            ],
+                            ". \n      Using deprecated or undocumented endpoints is not permitted and may result in throttling or termination.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Fair usage of endpoints:"]],
+                            " Do not engage in scraping, brute forcing, or generating \n      excessive concurrent requests that exceed documented access patterns. Rate limits are enforced to \n      protect platform stability; abuse may trigger automated blocking or IP blacklisting.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Webhook security:"]],
+                            " All webhook receivers must implement ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "TLS (HTTPS), signature \n      verification tokens, replay attack protection, and input validation"
+                              ]
+                            ],
+                            ". Weak or misconfigured endpoints \n      that pose a risk to data integrity may be disabled without prior notice.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Data protection & privacy:"]],
+                            " API and webhook integrations must comply with ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "data protection \n      laws such as GDPR, IT Act, HIPAA"
+                              ]
+                            ],
+                            " where applicable. Sensitive personal data should be encrypted in \n      transit and stored only when necessary, with clear consent and retention controls.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Monitoring & audits:"]],
+                            " Aditya CRM reserves the right to monitor API activity and audit webhook \n      integrations for security, performance, and compliance. Customers are expected to maintain proper logs and \n      audit trails of API usage within their own environments.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Liability & responsibility:"]],
+                            " Customers are fully responsible for charges incurred through \n      API-driven services (SMS, email, telephony, cloud hosting). Any misuse of integrations that causes financial, \n      reputational, or legal impact will be attributable to the account holder.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Termination of access:"]],
+                            " Repeated violations, unauthorized exploitation of APIs, or unsafe \n      webhook practices may lead to ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "temporary suspension, permanent revocation of keys, or termination \n      of the CRM license"
+                              ]
+                            ],
+                            " under the Acceptable Use Policy.\n    "
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    Following these ",
+                        ["strong", {}, ["API & Webhook usage standards"]],
+                        " ensures seamless integrations, protects sensitive \n    customer data, and helps maintain the long-term performance and trustworthiness of the ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        " platform.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "testing" },
+                  [
+                    "\n",
+                    ["h2", {}, ["11. System Abuse & Security Testing"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    At ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        ", protecting customer data and platform stability is our highest priority. \n    We encourage responsible security practices, but we strictly prohibit any unauthorized testing or abuse of \n    the CRM environment. The following guidelines define acceptable and prohibited behaviors regarding \n    ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "penetration testing, vulnerability assessments, and system security validation"
+                          ]
+                        ],
+                        ".\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            [
+                              "strong",
+                              {},
+                              ["No unapproved penetration testing:"]
+                            ],
+                            " Customers, partners, or third parties may not \n      conduct penetration tests, vulnerability scans, or stress tests on production systems without \n      ",
+                            ["strong", {}, ["prior written approval"]],
+                            " from Devolyt Technologies Pvt. Ltd. Unauthorized testing can \n      disrupt services and may be treated as a security incident.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Responsible disclosure:"]],
+                            " If you identify a potential security weakness, you must \n      report it immediately through our official ",
+                            [
+                              "strong",
+                              {},
+                              ["security contact or support channels"]
+                            ],
+                            ". \n      Public disclosure, sharing exploit details, or publishing vulnerabilities before remediation is \n      strictly prohibited. We may provide recognition for responsibly reported issues under our disclosure policy.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Data integrity and privacy:"]],
+                            " Under no circumstances should testers attempt to \n      ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "access, copy, or interfere with other customers’ data"
+                              ]
+                            ],
+                            ". Privilege escalation attempts, \n      unauthorized data scraping, or bypassing access controls are violations of both this AUP and \n      applicable laws (including the IT Act, GDPR, and global data protection frameworks).\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            [
+                              "strong",
+                              {},
+                              ["Use of authorized environments only:"]
+                            ],
+                            " Customers who wish to test custom modules or \n      integrations should request a ",
+                            [
+                              "strong",
+                              {},
+                              ["dedicated sandbox or staging environment"]
+                            ],
+                            ". All testing must \n      be confined to approved environments to protect production systems and customer data.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            [
+                              "strong",
+                              {},
+                              ["No exploitation or weaponization:"]
+                            ],
+                            " Vulnerabilities, even if identified accidentally, \n      must never be exploited for personal gain, competitive advantage, or malicious activity. Attempting \n      to introduce malware, denial-of-service scripts, or brute-force attacks is strictly prohibited.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            [
+                              "strong",
+                              {},
+                              ["Cooperation with investigations:"]
+                            ],
+                            " If suspicious activity is detected, customers are \n      expected to cooperate fully with Aditya CRM’s security and compliance teams. This may include providing \n      logs, details of test scripts, or other technical evidence for analysis.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Consequences of violations:"]],
+                            " Engaging in unauthorized security testing, abusing \n      platform resources, or attempting to compromise system integrity may result in ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "immediate account \n      suspension, termination of license, legal action, and financial liability"
+                              ]
+                            ],
+                            " for damages.\n    "
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    By following these ",
+                        [
+                          "strong",
+                          {},
+                          ["System Abuse & Security Testing policies"]
+                        ],
+                        ", customers help maintain the \n    trust, performance, and resilience of the ",
+                        ["strong", {}, ["Aditya CRM ecosystem"]],
+                        ". We value collaboration with \n    ethical security researchers and partners who report vulnerabilities responsibly.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "enforcement" },
+                  [
+                    "\n",
+                    ["h2", {}, ["12. Enforcement & Remedies"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n",
+                        ["strong", {}, ["Aditya CRM"]],
+                        ", powered by ",
+                        ["strong", {}, ["Devolyt Technologies Pvt. Ltd."]],
+                        ", takes violations of this \n    Acceptable Use Policy (AUP) seriously. To maintain the security, stability, and trust of our platform, we reserve \n    the right to apply a wide range of enforcement measures when misuse or non-compliance is detected. The remedies \n    outlined below ensure fairness while protecting our infrastructure and all customers who rely on Aditya CRM.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Investigations & audits:"]],
+                            " We may initiate investigations into alleged AUP violations at any time. \n      This can include requesting ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "system logs, usage reports, explanations from administrators, or technical \n      details"
+                              ]
+                            ],
+                            " of suspicious activities. Customers are expected to fully cooperate with our compliance and \n      security teams during such reviews.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Corrective actions:"]],
+                            " In some cases, we may require customers to take ",
+                            [
+                              "strong",
+                              {},
+                              ["immediate corrective \n      steps"]
+                            ],
+                            " (e.g., disabling an integration, updating security settings, or removing unlawful content) within \n      a defined timeframe. Failure to comply may escalate enforcement measures.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Service throttling:"]],
+                            " If platform stability is threatened, we may temporarily apply ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "rate \n      limits, bandwidth caps, or feature restrictions"
+                              ]
+                            ],
+                            " to contain the impact until the issue is resolved. \n      These measures are applied at our discretion to protect all customers.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Suspension of access:"]],
+                            " We reserve the right to suspend CRM accounts, modules, or integrations \n      (without prior notice or liability) if we detect ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "security threats, abusive traffic, data misuse, or \n      unlawful activity"
+                              ]
+                            ],
+                            ". Suspensions may be partial (affecting only specific services) or complete.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Termination of license:"]],
+                            " Repeated, intentional, or severe violations may result in \n      ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "permanent termination of access and revocation of licenses"
+                              ]
+                            ],
+                            ". In such cases, Aditya CRM will \n      notify the customer and may assist in data export if contractually permitted.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Legal escalation:"]],
+                            " Where violations involve fraud, hacking, intellectual property infringement, \n      or regulatory breaches, we reserve the right to pursue ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "civil claims, criminal complaints, and \n      compensation for damages, losses, or legal costs"
+                              ]
+                            ],
+                            ".\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Payment obligations:"]],
+                            " All ",
+                            ["strong", {}, ["fees remain payable"]],
+                            " during any suspension or service \n      restriction caused by the customer’s breach of this AUP. Prepaid amounts are non-refundable unless otherwise \n      stated in the signed contract.\n    "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "\n",
+                            ["strong", {}, ["Reservation of rights:"]],
+                            " Enforcement measures are not exclusive; Aditya CRM may combine multiple \n      remedies or pursue additional actions as necessary to protect platform security, compliance, and reputation.\n    "
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    By using Aditya CRM, customers acknowledge and accept these ",
+                        ["strong", {}, ["Enforcement & Remedies policies"]],
+                        ". \n    They are designed to safeguard our ecosystem, protect compliant users, and ensure that all businesses can rely \n    on the long-term stability of ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        ".\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "reporting" },
+                  [
+                    "\n",
+                    ["h2", {}, ["13. Reporting Abuse"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    At ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        ", we take abuse reports, spam complaints, and security issues very seriously. \n    Protecting customer trust, ensuring compliance, and maintaining the stability of our platform are core priorities \n    for ",
+                        ["strong", {}, ["Devolyt Technologies Pvt. Ltd."]],
+                        ". To help us act quickly, we ask that all customers, partners, \n    and third parties report suspected misuse or violations in a structured and responsible manner.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    If you encounter ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "spam, phishing, data misuse, suspicious API/webhook traffic, or potential violations \n    of our Acceptable Use Policy"
+                          ]
+                        ],
+                        ", please provide as much detail as possible. Helpful information includes \n    account identifiers, timestamps, log files, screenshots, sample payloads, message headers, and any additional \n    context that can assist our security and compliance teams in investigating the issue effectively.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    Every credible report submitted to ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        " is reviewed on a priority basis. \n    Depending on the nature of the complaint, our team may ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "investigate activity logs, throttle accounts, \n    suspend suspicious services, or escalate matters to legal or regulatory authorities"
+                          ]
+                        ],
+                        ". We strictly \n    prohibit retaliation against any individual or organization that reports abuse in good faith.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      {
+                        "class": "summary-box",
+                        "style": "margin-top:16px;padding:14px;border:1px solid #e2e8f5;border-radius:10px;background:#f9fbff;"
+                      },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "summary-grid",
+                            "style": "display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:15px;color:#0b2547;"
+                          },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Abuse Desk:"]],
+                                " ",
+                                [
+                                  "a",
+                                  {
+                                    "style": "color: #085ed6;",
+                                    "href": "mailto:abuse@adityacrm.com"
+                                  },
+                                  ["abuse@adityacrm.com"]
+                                ]
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Security:"]],
+                                " ",
+                                [
+                                  "a",
+                                  {
+                                    "style": "color: #085ed6;",
+                                    "href": "mailto:security@adityacrm.com"
+                                  },
+                                  ["security@adityacrm.com"]
+                                ]
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Phone:"]],
+                                " ",
+                                [
+                                  "a",
+                                  {
+                                    "style": "color: #085ed6;",
+                                    "href": "tel:+918882653043"
+                                  },
+                                  ["+91 8882653043"]
+                                ]
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Response Time:"]],
+                                " Most reports acknowledged within ",
+                                ["strong", {}, ["24–48 hours"]]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    By promptly reporting suspicious or unlawful activity, you help protect the wider ",
+                        ["strong", {}, ["Aditya CRM ecosystem"]],
+                        ", \n    safeguard customer data, and ensure our platform remains reliable for businesses worldwide. \n    We appreciate the cooperation of all users, security researchers, and compliance officers in maintaining the \n    highest standards of ",
+                        ["strong", {}, ["trust, security, and transparency"]],
+                        ".\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "changes" },
+                  [
+                    "\n",
+                    ["h2", {}, ["14. Changes to this AUP"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "strong",
+                          {},
+                          ["Aditya CRM (Devolyt Technologies Pvt. Ltd.)"]
+                        ],
+                        " reserves the right to revise, amend, or \n    update this Acceptable Use Policy (“AUP”) from time to time in order to reflect changes in \n    ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "laws, industry standards, security practices, and business operations"
+                          ]
+                        ],
+                        ". \n    These updates ensure that the policy remains transparent, enforceable, and aligned with \n    evolving technology and compliance obligations across different jurisdictions.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    Whenever we make changes to this AUP, an ",
+                        [
+                          "strong",
+                          {},
+                          ["updated version will be published on this page"]
+                        ],
+                        ", \n    along with a clearly visible ",
+                        ["strong", {}, ["“Last Updated” date"]],
+                        ". Customers and partners are encouraged \n    to review this page regularly so that they remain informed about the most current standards of \n    permitted use, security obligations, and compliance requirements.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    In some cases, we may also notify users directly through ",
+                        [
+                          "strong",
+                          {},
+                          ["email, in-app messages, or official announcements"]
+                        ],
+                        " \n    if the changes are material or if they significantly affect your rights or responsibilities. \n    However, it remains the ",
+                        ["strong", {}, ["customer’s responsibility"]],
+                        " to stay updated by periodically reviewing \n    this AUP.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    Continued access or use of ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Aditya CRM software, demos, APIs, or related services"
+                          ]
+                        ],
+                        " after an \n    updated version of the AUP has been posted will be considered as your ",
+                        ["strong", {}, ["acceptance of the revised policy"]],
+                        ". \n    If you do not agree with the modifications, you must discontinue use of the platform and contact us for clarification \n    or termination options where applicable.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    All updates to this AUP are ",
+                        ["strong", {}, ["forward-looking"]],
+                        " and will not retroactively alter or cancel \n    rights, obligations, or agreements that have already been executed under a previously signed contract \n    or Statement of Work (SOW). In case of conflict between this AUP and a signed agreement, \n    the ",
+                        [
+                          "strong",
+                          {},
+                          ["signed agreement will always take precedence"]
+                        ],
+                        ".\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    By staying informed and compliant with the latest version of this AUP, you help maintain the \n    ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "integrity, security, and reliability of the Aditya CRM ecosystem"
+                          ]
+                        ],
+                        " for all users.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "contact" },
+                  [
+                    "\n",
+                    ["h2", {}, ["15. Contact"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    We encourage all customers, partners, and third parties to reach out with any questions, clarifications, \n    or concerns regarding this ",
+                        ["strong", {}, ["Acceptable Use Policy (AUP)"]],
+                        ". Open communication is essential \n    to maintaining trust, compliance, and long-term success with ",
+                        ["strong", {}, ["Aditya CRM"]],
+                        ". \n    Whether you need guidance on permitted usage, security practices, data handling, or contract alignment, \n    our team is ready to assist you.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    You may contact us using the details below. Please include as much context as possible (e.g., \n    account details, relevant modules, or reference IDs) to help us respond quickly and effectively.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      {
+                        "class": "summary-box",
+                        "style": "margin-top:16px;padding:14px;border:1px solid #e2e8f5;border-radius:10px;background:#f9fbff;"
+                      },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "summary-grid",
+                            "style": "display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:15px;color:#0b2547;"
+                          },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Company:"]],
+                                " Aditya CRM (Devolyt Technologies Pvt. Ltd.)"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Email:"]],
+                                " ",
+                                [
+                                  "a",
+                                  {
+                                    "style": "color: #085ed6;",
+                                    "href": "mailto:info@adityacrm.com"
+                                  },
+                                  ["info@adityacrm.com"]
+                                ]
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Phone:"]],
+                                " ",
+                                [
+                                  "a",
+                                  {
+                                    "style": "color: #085ed6;",
+                                    "href": "tel:+918882653043"
+                                  },
+                                  ["+91 8882653043"]
+                                ]
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Address:"]],
+                                " Sector 62, Noida, Uttar Pradesh, 201301, India"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Abuse Reports:"]],
+                                " ",
+                                [
+                                  "a",
+                                  {
+                                    "style": "color: #085ed6;",
+                                    "href": "mailto:abuse@adityacrm.com"
+                                  },
+                                  ["abuse@adityacrm.com"]
+                                ]
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Security Desk:"]],
+                                " ",
+                                [
+                                  "a",
+                                  {
+                                    "style": "color: #085ed6;",
+                                    "href": "mailto:security@adityacrm.com"
+                                  },
+                                  ["security@adityacrm.com"]
+                                ]
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Business Hours:"]],
+                                " Monday – Friday, 9:00 AM to 6:00 PM IST"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Support SLA:"]],
+                                " Standard queries answered within 24–48 hours"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      { "style": "margin-top:12px;font-size:14px;color:#333;" },
+                      [
+                        "\n    This AUP is part of the overall ",
+                        ["strong", {}, ["legal and compliance framework"]],
+                        " of Aditya CRM. \n    In case of any conflict between this policy and a signed Proposal, Statement of Work (SOW), \n    or Master Services Agreement (MSA), the signed contractual document will take precedence \n    for that specific engagement.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      { "style": "margin-top:8px;font-size:14px;color:#333;" },
+                      [
+                        "\n    By contacting us through the above channels, you help us strengthen the ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "security, transparency, \n    and reliability of the Aditya CRM ecosystem"
+                          ]
+                        ],
+                        ". We value every inquiry and treat all \n    communications with professionalism and confidentiality.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    ["react-footer", {}, []],
+    "\n"
+  ],
+  "styles": [
+    "\n    :root{\n      --accent:#13204a;\n      --muted:#6b7280;\n      --bg:#ffffff;\n      --card:#f8fafc;\n    }\n    body{font-family:Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial; margin:0; color:#111; background:var(--bg); line-height:1.6;}\n    .container{max-width:1400px;margin:48px auto;padding:0 20px;}\n    header h1{color:var(--accent);margin:0 0 8px;font-size:28px;}\n    header p{color:var(--muted);margin:0 0 24px;}\n    .layout{display:grid;grid-template-columns: 280px 1fr;gap:28px;align-items:start;}\n    nav.toc{position:sticky;top:28px;background:var(--card);padding:18px;border-radius:8px;border:1px solid #e6eef7;}\n    nav.toc h6{margin:0 0 12px;font-size:16px;color:var(--accent);}\n    nav.toc ul{list-style:none;padding:0;margin:0;}\n    nav.toc li{margin:8px 0;}\n    nav.toc a{color:#0b5ed7;text-decoration:none;font-size:14px;}\n    nav.toc a:hover{text-decoration:underline;}\n    .content{background:#fff;padding:28px;border-radius:8px;border:1px solid #eef3f9;}\n    .content h2{color:var(--accent);margin-top:28px;margin-bottom:12px;font-size:20px;}\n    .content p, .content ul{color:#222;margin:8px 0;}\n    .content ul{list-style: disc outside !important;margin-left: 20px !important;padding-left: 10px !important;}\n    .content ul ul{list-style: circle outside !important;margin-left: 20px !important;}\n    .content li{display: list-item !important;}\n    .small{color:var(--muted);font-size:13px;}\n    :target{scroll-margin-top:100px;}\n    @media (max-width: 880px){\n      .layout{grid-template-columns:1fr;}\n      nav.toc{position:relative;margin-bottom:18px;}\n    }\n    .summary-box{background:#f1f6fb;padding:12px;border-radius:6px;border:1px solid #e6eef7;margin-top:12px;}\n    .summary-grid{display:flex;flex-wrap:wrap;gap:12px;}\n    .summary-item{flex:1 1 180px;background:#fff;padding:10px;border-radius:6px;border:1px solid #eef3f9;font-size:14px;}\n  ",
+    "\n  #whatsapp-float {\n    position: fixed;\n    bottom: 80px;   /* Desktop view */\n    right: 20px;\n    z-index: 9999;\n  }\n\n  /* Mobile view adjustment */\n  @media (max-width: 768px) {\n    #whatsapp-float {\n      bottom: 134px;\n      right: 4px;\n    }\n  }\n",
+    "\n/* ===== MOBILE EMI LOCKER PREMIUM SIDE MENU (FIXED) ===== */\n\n.premium-mobile-menu{\n  width:100vw!important;\n  max-width:100vw!important;\n  background:linear-gradient(180deg,#f9fbff,#eef3ff);\n  border-right:1px solid rgba(15,45,90,.08);\n  overflow-y:auto;\n}\n\n/* Header */\n.premium-menu-header{\n  padding:16px!important;\n  border-bottom:1px solid rgba(0,0,0,.06);\n}\n.premium-menu-header .btn-close{\n  background:#eef2ff;\n  border-radius:50%;\n  padding:8px;\n}\n\n/* Body */\n.premium-menu-body{\n  padding:16px!important;\n}\n\n/* Profile Card */\n.premium-menu-body .profile-box{\n  background:#ffffff;\n  border-radius:20px;\n  padding:16px;\n  box-shadow:0 20px 45px rgba(15,45,90,.08);\n}\n.premium-menu-body .profile-box img{\n  width:96px;\n  height:96px;\n  border-radius:50%;\n  border:3px solid #e6ecff;\n}\n.premium-menu-body .profile-box h5{\n  margin-top:10px;\n  font-size:20px;\n  font-weight:900;\n  color:#081a3a;\n}\n\n/* Connect Box */\n\n/* MENU LIST FIX (NO CUTTING / NO OVERFLOW) */\n.premium-menu-body .phoneurlbox{\n  margin-top:18px;\n}\n.premium-menu-body .phoneurlbox .nav-item{\n  margin-bottom:10px;\n}\n.premium-menu-body .phoneurlbox .nav-link{\n  display:flex;\n  align-items:center;\n  justify-content:space-between;\n  background:#ffffff;\n  border-radius:10px;\n  padding:10px 16px;\n  box-shadow:0 14px 36px rgba(15,45,90,.06);\n}\n.premium-menu-body .phoneurlbox .nav-link span{\n  font-weight:800;\n  font-size:15px;\n  color:#081a3a;\n  white-space:normal;\n}\n.premium-menu-body .phoneurlbox img.urlicon{\n  width:22px;\n  opacity:.55;\n}\n.premium-menu-body .phoneurlbox .arrow-icon-set{\n  width:14px;\n  opacity:.6;\n}\n\n/* Section separation */\n.premium-menu-body ul.navbar-nav{\n  margin-bottom:22px;\n}\n\n/* Footer */\n.premium-menu-body .copyrightfooter{\n  margin-top:24px;\n  text-align:center;\n  font-size:12px;\n  font-weight:700;\n  color:#475569;\n}\n\n/* MOBILE FIXES */\n@media (max-width:480px){\n  .premium-mobile-menu{\n    width:100vw!important;\n    max-width:100vw!important;\n  }\n  .premium-menu-body{\n    padding:14px!important;\n  }\n}\n",
+    "\n/* ---------- Premium Center Modal (scoped) ---------- */\n#aditya-premium2-backdrop{\n  position:fixed; inset:0; background:rgba(6,18,48,0.45); backdrop-filter: blur(6px) saturate(120%);\n  display:none; align-items:center; justify-content:center; z-index:999999;\n}\n#aditya-premium2-backdrop.show{ display:flex; animation:ap-fade .36s ease-out; }\n\n@keyframes ap-fade { from {opacity:0; transform:translateY(10px)} to {opacity:1; transform:translateY(0)} }\n\n/* Modal card */\n#aditya-premium2 {\n  width:920px; max-width:94vw; border-radius:18px; overflow:hidden;\n  display:grid; grid-template-columns:420px 1fr; gap:0; box-shadow: 0 30px 80px rgba(8,25,70,0.36);\n  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,252,255,0.98));\n  border: 1px solid rgba(255,255,255,0.12);\n  transform-origin:center center;\n}\n\n/* Left visual panel */\n#aditya-premium2 .left {\n  background: linear-gradient(170deg,#071a45 0%, #0b5bd8 100%);\n  color:#fff; padding:24px; display:flex; flex-direction:column; justify-content:center; gap:12px;\n  position:relative; overflow:hidden;\n}\n#aditya-premium2 .left .logo { display:flex; gap:10px; align-items:center; }\n#aditya-premium2 .left .logo .dot { width:44px; height:44px; border-radius:8px; background:rgba(255,255,255,0.12); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; }\n#aditya-premium2 .left h3{ margin:0; font-size:20px; letter-spacing:0.2px; }\n#aditya-premium2 .left p{ margin:0; color:rgba(255,255,255,0.92); opacity:0.95; font-size:13px; line-height:1.35; }\n\n/* Left image */\n#aditya-premium2 .left .illustration{\n  position:absolute; right:-10px; bottom:-8px; width:260px; opacity:0.16; pointer-events:none;\n}\n#aditya-premium2 .left .ill-img{\n  width:260px; height:auto; object-fit:contain; display:block; filter: drop-shadow(0 14px 40px rgba(2,6,23,0.18));\n}\n\n/* Right form panel */\n#aditya-premium2 .right { padding:20px 22px; display:flex; flex-direction:column; gap:10px; position:relative; }\n#aditya-premium2 .hdr { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }\n#aditya-premium2 .hdr h4{ margin:0; font-size:18px; color:#071a45; letter-spacing:0.2px; }\n#aditya-premium2 .hdr p{ margin:0; color:#6b7280; font-size:13px; }\n\n.close2 { position:absolute; right:14px; top:12px; border:0; background:transparent; font-size:20px; color:#334155; cursor:pointer; padding:6px; border-radius:8px; }\n.close2:hover{ background:rgba(10,20,48,0.04); }\n\n/* form inputs */\n.ap-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }\n.ap-field{ display:flex; flex-direction:column; gap:6px; }\n.ap-field label{ font-size:12px; color:#475569; font-weight:700; letter-spacing:0.2px; }\n.ap-field input, .ap-field textarea, .ap-select {\n  padding:11px 12px; border-radius:10px; border:1px solid rgba(15,45,90,0.06);\n  font-size:14px; outline:none; background:#fff;\n  box-shadow: 0 8px 22px rgba(15,45,90,0.03);\n}\n.ap-field input:focus, .ap-field textarea:focus, .ap-select:focus { box-shadow: 0 14px 40px rgba(11,78,215,0.08); border-color: rgba(11,78,215,0.18); }\n\n.ap-field textarea{ min-height:84px; resize:vertical; }\n\n.select-inline{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:6px; }\n\n/* actions */\n.actions { display:flex; gap:10px; align-items:center; margin-top:6px; }\n.btn2 { padding:12px 14px; border-radius:12px; font-weight:800; cursor:pointer; border:0; }\n.btn-primary2 { background: linear-gradient(90deg,#0b63df,#0f6ee6); color:#fff; box-shadow: 0 18px 48px rgba(11,78,215,0.12); }\n.btn-light2 { background:transparent; color:#0b63df; border:1px solid rgba(11,78,215,0.08); min-width:110px; }\n\n/* small footer note */\n.ap-note{ font-size:12px; color:#64748b; margin-top:6px; }\n\n/* success screen */\n.ap-success { display:none; padding:22px; text-align:center; }\n.ap-success.show { display:block; }\n\n/* small responsive */\n@media (max-width:880px){\n  #aditya-premium2 { width:96vw; grid-template-columns:1fr; border-radius:14px; }\n  #aditya-premium2 .left{ padding:18px; min-height:120px; display:flex; align-items:flex-start; }\n  #aditya-premium2 .left .illustration{ position:absolute; right:6px; bottom:6px; width:160px; opacity:0.12; }\n  #aditya-premium2 .right{ padding:16px; }\n  .ap-row{ grid-template-columns:1fr; }\n  .select-inline{ grid-template-columns:1fr; }\n  #aditya-premium2 .left {\n    display: none;\n}\n  div#aditya-premium2 {\n        height: 85vh;\n        overflow: auto;\n        padding: 15px 0;\n        margin-top: 20px;\n}\n}\n  #aditya-premium2 .left {\n    background-image: url(https://mobileemilocker.com/images/aditya-crm-ads-image.svg) !important;\n    background-size: cover;\n  }\n"
+  ]
+}

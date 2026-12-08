@@ -1,0 +1,1114 @@
+{
+  "title": "Mobile EMI Locker App Development — Distributor, Retailer, Customer Apps & Super Admin | Devolyt",
+  "links": [
+    {
+      "rel": "canonical",
+      "href": "https://mobileemilocker.com/app-development"
+    },
+    {
+      "href": "/Mobile-EMI-Locker.svg",
+      "rel": "icon",
+      "type": "image/svg+xml"
+    },
+    {
+      "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css",
+      "rel": "stylesheet"
+    },
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap",
+      "rel": "stylesheet"
+    },
+    { "href": "/css/bootstrap.min.css", "rel": "stylesheet" },
+    { "href": "/css/plugin.min.css", "rel": "stylesheet" },
+    { "href": "/css/style.css?v=1", "rel": "stylesheet" },
+    { "href": "/css/responsive.css", "rel": "stylesheet" },
+    { "href": "/css/darkmode.css", "rel": "stylesheet" }
+  ],
+  "meta": [
+    { "charset": "utf-8" },
+    {
+      "name": "description",
+      "content": "Build a complete Mobile EMI Locker system: Distributor App, Retailer App, Customer App, Web Panels, Super Admin & Premium Website. Simple language, real benefits, 1-year support & hosting."
+    },
+    {
+      "name": "keywords",
+      "content": "Mobile EMI Locker app development, Distributor app, Retailer app, Customer app, Super Admin panel, EMI lock system, phone EMI control, Devolyt Technologies, Aditya Gupta"
+    },
+    { "name": "author", "content": "Devolyt Technologies Private Limited" },
+    { "name": "viewport", "content": "width=device-width, initial-scale=1.0" },
+    { "http-equiv": "X-UA-Compatible", "content": "IE=edge" },
+    { "name": "theme-color", "content": "#0c53d8" },
+    {
+      "property": "og:title",
+      "content": "Mobile EMI Locker App Development — Devolyt Technologies"
+    },
+    {
+      "property": "og:description",
+      "content": "Distributor, Retailer, Customer Apps + Super Admin & Web Panels. Fast go-live, simple to use, secure EMI control."
+    },
+    { "property": "og:type", "content": "website" },
+    {
+      "property": "og:url",
+      "content": "https://mobileemilocker.com/app-development"
+    },
+    {
+      "property": "og:image",
+      "content": "https://mobileemilocker.com/Mobile-EMI-Locker.svg"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Mobile EMI Locker — Devolyt Technologies"
+    },
+    { "name": "twitter:card", "content": "summary_large_image" },
+    {
+      "name": "twitter:title",
+      "content": "Mobile EMI Locker App Development — Devolyt"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Full EMI Locker suite: Apps + Panels + Website + Support."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://mobileemilocker.com/Mobile-EMI-Locker.svg"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"
+    }
+  ],
+  "nodes": [
+    "\n",
+    ["react-header", {}, []],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    [
+      "section",
+      { "class": "cs-wrap", "id": "case-studies" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "cs-head" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "cs-hero" },
+              [
+                "\n",
+                ["span", { "class": "cs-eyebrow" }, ["Case Studies"]],
+                "\n",
+                ["h2", {}, ["Mobile EMI Locker — App Case Studies"]],
+                "\n",
+                ["div", { "class": "cs-divider" }, []],
+                "\n",
+                [
+                  "p",
+                  { "class": "lead" },
+                  [
+                    "Live projects from the market: Distributor, Retailer & Customer apps with Super Admin & Web Panels. IMEI‑bound locking, reminders, dashboards, and blazing 30–45 day go‑live."
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        [
+          "div",
+          { "class": "cs-grid" },
+          [
+            "\n",
+            "\n",
+            [
+              "article",
+              { "class": "cs-card" },
+              [
+                "\n",
+                [
+                  "figure",
+                  { "class": "cs-figure" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop",
+                        "alt": "Retailer EMI Locker app dashboards",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-body" },
+                  [
+                    "\n",
+                    [
+                      "h3",
+                      { "class": "cs-title" },
+                      ["Retailer App — Fast Collections"]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "cs-desc" },
+                      [
+                        "IMEI link, due alerts and on‑device lock reduce defaults by 35% within 60 days."
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-footer" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      { "href": "#", "class": "cs-btn" },
+                      ["View more details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "article",
+              { "class": "cs-card" },
+              [
+                "\n",
+                [
+                  "figure",
+                  { "class": "cs-figure" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop",
+                        "alt": "Distributor app controls and audits",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-body" },
+                  [
+                    "\n",
+                    [
+                      "h3",
+                      { "class": "cs-title" },
+                      ["Distributor App — Key Credits"]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "cs-desc" },
+                      [
+                        "Sell/assign keys to retailers, audit unlocks and reconcile invoices in one tap."
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-footer" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      { "href": "#", "class": "cs-btn" },
+                      ["View more details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "article",
+              { "class": "cs-card" },
+              [
+                "\n",
+                [
+                  "figure",
+                  { "class": "cs-figure" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop",
+                        "alt": "Customer app for due dates & payments",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-body" },
+                  [
+                    "\n",
+                    [
+                      "h3",
+                      { "class": "cs-title" },
+                      ["Customer App — Self Service"]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "cs-desc" },
+                      [
+                        "Due dates, UPI links and secure unlock post‑payment improve CX and compliance."
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-footer" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      { "href": "#", "class": "cs-btn" },
+                      ["View more details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "article",
+              { "class": "cs-card" },
+              [
+                "\n",
+                [
+                  "figure",
+                  { "class": "cs-figure" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop",
+                        "alt": "Super Admin & Web Panels dashboards",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-body" },
+                  [
+                    "\n",
+                    [
+                      "h3",
+                      { "class": "cs-title" },
+                      ["Super Admin & Web Panels"]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "cs-desc" },
+                      [
+                        "Audit logs, KYC, dashboards and exports for complete operational control."
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-footer" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      { "href": "#", "class": "cs-btn" },
+                      ["View more details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "article",
+              { "class": "cs-card" },
+              [
+                "\n",
+                [
+                  "figure",
+                  { "class": "cs-figure" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop",
+                        "alt": "Analytics and recovery dashboards",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-body" },
+                  [
+                    "\n",
+                    ["h3", { "class": "cs-title" }, ["Recovery Analytics"]],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "cs-desc" },
+                      [
+                        "Cohorts and heat‑maps highlight pending vs. recovered EMIs by branch/store."
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-footer" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      { "href": "#", "class": "cs-btn" },
+                      ["View more details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "article",
+              { "class": "cs-card" },
+              [
+                "\n",
+                [
+                  "figure",
+                  { "class": "cs-figure" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop",
+                        "alt": "Multilingual UI for low-data areas",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-body" },
+                  [
+                    "\n",
+                    ["h3", { "class": "cs-title" }, ["Multilingual UX"]],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "cs-desc" },
+                      [
+                        "Hindi + regional language packs improve adoption in Tier‑2/3 markets."
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-footer" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      { "href": "#", "class": "cs-btn" },
+                      ["View more details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "article",
+              { "class": "cs-card" },
+              [
+                "\n",
+                [
+                  "figure",
+                  { "class": "cs-figure" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop",
+                        "alt": "IMEI-bound remote locking",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-body" },
+                  [
+                    "\n",
+                    ["h3", { "class": "cs-title" }, ["IMEI‑Bound Locking"]],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "cs-desc" },
+                      [
+                        "Secure remote lock/unlock mapped to payments and device status."
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-footer" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      { "href": "#", "class": "cs-btn" },
+                      ["View more details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "article",
+              { "class": "cs-card" },
+              [
+                "\n",
+                [
+                  "figure",
+                  { "class": "cs-figure" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop",
+                        "alt": "Automated reminders via SMS/WhatsApp/Email",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-body" },
+                  [
+                    "\n",
+                    ["h3", { "class": "cs-title" }, ["Automated Reminders"]],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "cs-desc" },
+                      [
+                        "Template‑based SMS/WhatsApp/Email reminders keep collections on time."
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-footer" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      { "href": "#", "class": "cs-btn" },
+                      ["View more details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "article",
+              { "class": "cs-card" },
+              [
+                "\n",
+                [
+                  "figure",
+                  { "class": "cs-figure" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop",
+                        "alt": "Secure APIs and backups",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-body" },
+                  [
+                    "\n",
+                    ["h3", { "class": "cs-title" }, ["Secure APIs & Backups"]],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "cs-desc" },
+                      [
+                        "Hardened REST APIs, role‑based access and daily encrypted backups."
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-footer" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      { "href": "#", "class": "cs-btn" },
+                      ["View more details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "article",
+              { "class": "cs-card" },
+              [
+                "\n",
+                [
+                  "figure",
+                  { "class": "cs-figure" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop",
+                        "alt": "Cloud hosting and monitoring",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-body" },
+                  [
+                    "\n",
+                    ["h3", { "class": "cs-title" }, ["Cloud Hosting"]],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "cs-desc" },
+                      [
+                        "Auto‑scaling nodes and monitoring ensure uptime during peak cycles."
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-footer" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      { "href": "#", "class": "cs-btn" },
+                      ["View more details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "article",
+              { "class": "cs-card" },
+              [
+                "\n",
+                [
+                  "figure",
+                  { "class": "cs-figure" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop",
+                        "alt": "KYC and audit logs",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-body" },
+                  [
+                    "\n",
+                    ["h3", { "class": "cs-title" }, ["KYC & Audit Logs"]],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "cs-desc" },
+                      [
+                        "Traceable user/device actions meet compliance and fraud control."
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-footer" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      { "href": "#", "class": "cs-btn" },
+                      ["View more details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "article",
+              { "class": "cs-card" },
+              [
+                "\n",
+                [
+                  "figure",
+                  { "class": "cs-figure" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop",
+                        "alt": "Premium website & branding",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-body" },
+                  [
+                    "\n",
+                    ["h3", { "class": "cs-title" }, ["Premium Website"]],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "cs-desc" },
+                      [
+                        "Marketing site + SEO playbooks to acquire distributors & retailers."
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cs-footer" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      { "href": "#", "class": "cs-btn" },
+                      ["View more details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    [
+      "section",
+      {
+        "id": "cta-consult",
+        "class": "cta-premium",
+        "aria-label": "Mobile EMI Locker — Expert Consultation"
+      },
+      [
+        "\n",
+        "\n",
+        [
+          "div",
+          { "class": "cta-bg" },
+          [
+            "\n",
+            ["div", { "class": "glow-circle g1" }, []],
+            "\n",
+            ["div", { "class": "glow-circle g2" }, []],
+            "\n"
+          ]
+        ],
+        "\n",
+        [
+          "div",
+          { "class": "cta-container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "cta-inner" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "cta-left" },
+                  [
+                    "\n",
+                    [
+                      "h2",
+                      { "class": "cta-heading" },
+                      [
+                        "\n          Start Your ",
+                        ["span", {}, ["Mobile EMI Locker"]],
+                        " Journey\n        "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      { "class": "cta-feature-list" },
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-android" }, []],
+                            " Customer Android App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-apple" }, []],
+                            " Customer iOS App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-android" }, []],
+                            " Retailer Android App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-apple" }, []],
+                            " Retailer iOS App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-android" }, []],
+                            " Distributor Android App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-apple" }, []],
+                            " Distributor iOS App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-desktop" }, []],
+                            " Distributor Web-Panel Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-desktop" }, []],
+                            " Retailer Web-Panel Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-globe" }, []],
+                            " Premium Website Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-crown" }, []],
+                            " Super Admin Panel Development"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cta-right" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "cta-glass" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "cta-icon" },
+                          [["i", { "class": "fas fa-headset" }, []]]
+                        ],
+                        "\n",
+                        ["h3", {}, ["Contact Our Team"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Need help or have questions about your EMI Locker App? Connect with us instantly — our team is ready to assist you."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "cta-buttons" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "href": "tel:+918882653043",
+                                "class": "cta-btn call-btn"
+                              },
+                              [
+                                "\n",
+                                ["i", { "class": "fas fa-phone-alt" }, []],
+                                " Call: +91 8882653043\n            "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "href": "https://wa.me/918882653043",
+                                "target": "_blank",
+                                "class": "cta-btn whatsapp-btn"
+                              },
+                              [
+                                "\n",
+                                ["i", { "class": "fab fa-whatsapp" }, []],
+                                " Chat on WhatsApp\n            "
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    ["react-footer", {}, []],
+    "\n",
+    "\n",
+    "\n"
+  ],
+  "styles": [
+    "\n  /* Scoped styles for case studies */\n  .cs-wrap{\n    padding:100px 0 40px;\n    background:\n      radial-gradient(1200px 400px at 50% -100px, rgba(12,83,216,.08), transparent 60%),\n      linear-gradient(180deg,#ffffff 0%, #f7f9ff 100%);\n  }\n  .cs-wrap .cs-head{max-width:95%;margin:0 auto 28px auto;padding:0 16px}\n  .cs-hero{\n    position:relative;\n    background:linear-gradient(#ffffff,#ffffff) padding-box,\n               linear-gradient(135deg,#cfe0ff,#dfe7ff) border-box;\n    border:1px solid transparent;\n    border-radius:18px;\n    box-shadow:0 20px 50px rgba(12,83,216,.10);\n    padding:28px 24px;\n    text-align:center;\n  }\n  .cs-eyebrow{\n    display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;\n    color:#0c53d8;background:linear-gradient(135deg,#eef3ff,#ffffff);\n    border:1px solid #e6ecff;border-radius:999px;padding:8px 14px;margin-bottom:12px\n  }\n  .cs-wrap h2{\n    font-size:36px;line-height:1.18;margin:0;\n    font-weight:900;\n    background:linear-gradient(135deg,#0c53d8,#3257db);\n    -webkit-background-clip:text;background-clip:text;color:transparent;\n  }\n  .cs-divider{\n    width:120px;height:4px;margin:14px auto 14px auto;border-radius:999px;\n    background:linear-gradient(135deg,#0c53d8,#3257db);\n    box-shadow:0 6px 14px rgba(12,83,216,.25);\n  }\n  .cs-wrap p.lead{margin:0 auto;max-width:860px;color:#2b3345;opacity:.95;font-size:15.5px;line-height:1.75}\n\n  .cs-grid{max-width:98%;width:100%;margin:26px auto 0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:0 16px}\n  .cs-card{background:#fff;border:1px solid #e7ecff;border-radius:16px;box-shadow:0 10px 24px rgba(12,83,216,.06);display:flex;flex-direction:column;overflow:hidden;transition:transform .25s ease, box-shadow .25s ease}\n  .cs-card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(12,83,216,.10)}\n\n  .cs-figure{position:relative;aspect-ratio:16/10;background:linear-gradient(135deg,#f6f9ff,#eef3ff)}\n  .cs-figure{margin-bottom:4px;}\n  .cs-figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}\n\n  .cs-body{padding:4px 14px 6px 14px;flex:1}\n  .cs-title{font-size:16px;font-weight:800;margin:0 0 2px 0;color:#0c53d8}\n  .cs-desc{font-size:14px;line-height:1.5;color:#2b3345;opacity:.9;margin:0}\n\n  .cs-footer{display:flex;justify-content:center;align-items:center;padding:8px 14px 10px 14px}\n  .cs-btn{\n    display:inline-flex;align-items:center;justify-content:center;\n    width:350px;height:30px;line-height:30px;\n    background:linear-gradient(135deg,#0c53d8,#3257db);\n    color:#fff;font-weight:700;border-radius:10px;text-decoration:none;\n    border:1px solid rgba(12,83,216,.24); box-shadow:0 8px 18px rgba(12,83,216,.18);\n    transition:transform .18s ease, box-shadow .18s ease;\n  }\n  .cs-btn:hover{transform:translateY(-1px);color:#fff;box-shadow:0 10px 22px rgba(12,83,216,.26)}\n  .cs-btn:active{transform:translateY(0)}\n\n  /* Responsive grid */\n  @media (max-width: 1200px){ .cs-grid{grid-template-columns:repeat(3,1fr);} }\n  @media (max-width: 992px){ .cs-grid{grid-template-columns:repeat(2,1fr);} }\n  @media (max-width: 560px){\n    .cs-grid{grid-template-columns:1fr;}\n    .cs-btn{width:100%;height:34px;line-height:34px;}\n  }\n",
+    "\n#cta-consult {\n  position: relative;\n  width: 100%;\n  overflow: hidden;\n  padding: 40px 0;\n  background: linear-gradient(135deg, #f8fbff 0%, #e9f2ff 40%, #dbe8ff 100%);\n  box-shadow: inset 0 8px 22px rgba(12,83,216,0.06);\n  font-family: \"Inter\", sans-serif;\n}\n.cta-bg .glow-circle {\n  position: absolute;\n  border-radius: 50%;\n  filter: blur(80px);\n  opacity: 0.45;\n  animation: pulse 8s ease-in-out infinite alternate;\n}\n.g1 { width: 420px; height: 420px; background: #0c53d833; top: -100px; left: -100px; }\n.g2 { width: 360px; height: 360px; background: #3257db44; bottom: -100px; right: -100px; animation-delay: 2s; }\n@keyframes pulse { 0%,100% { transform: scale(1); opacity: .45; } 50% { transform: scale(1.2); opacity: .7; } }\n\n.cta-container { max-width: 95%; margin: 0 auto; padding: 0 20px; position: relative; z-index: 5; }\n.cta-inner { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; row-gap: 16px; }\n@media (max-width: 992px){ .cta-inner{ grid-template-columns: 1fr; text-align:center; } }\n\n.cta-left h2.cta-heading {\n  font-size: 32px;\n  font-weight: 900;\n  color: #0e1630;\n  margin-bottom: 14px;\n  line-height: 1.2;\n}\n.cta-left h2 span {\n  background: linear-gradient(90deg, #0c53d8, #3257db);\n  -webkit-background-clip: text;\n  color: transparent;\n}\n.cta-sub { font-size: 16px; color: #2a3342; margin-bottom: 16px; max-width: 560px; }\n\n.cta-feature-list { list-style: none; padding: 0; margin: 0 0 24px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; }\n.cta-feature-list li {\n  font-size: 13px;\n  font-weight: 600;\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  background: #fff;\n  border: 1px dashed #dbe6ff;\n  padding: 8px 12px;\n  border-radius: 12px;\n  box-shadow: 0 8px 18px rgba(12,83,216,0.06);\n}\n.cta-feature-list i { color: #0c53d8; }\n\n .cta-btns { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 10px; }\n .btn-primary, .btn-outline, .btn-wa {\n   display: inline-flex; align-items: center; gap: 10px;\n   padding: 6px 14px;\n   border-radius: 999px;\n   text-decoration: none;\n   font-weight: 800;\n   border: 1px solid transparent;\n   letter-spacing: 0.3px;\n   font-size: 12.5px;\n   box-shadow: 0 6px 16px rgba(12,83,216,.2);\n   transition: all .25s ease, transform .25s ease;\n }\n .btn-primary {\n   background: linear-gradient(135deg,#0c53d8 0%,#2a4ed9 40%,#3257db 100%);\n   color: #fff;\n   box-shadow: 0 10px 22px rgba(12,83,216,.3);\n   border-radius: 999px;\n   font-weight: 800;\n }\n .btn-outline {\n   background: rgba(255,255,255,.7);\n   border: 1px solid #cddaff;\n   color: #0c53d8;\n   backdrop-filter: blur(10px);\n   box-shadow: 0 4px 14px rgba(12,83,216,.1);\n   border-radius: 999px;\n   font-weight: 800;\n }\n\n.btn-wa {\n  background: linear-gradient(135deg,#25D366,#128C7E);\n  color: #fff;\n  box-shadow: 0 6px 16px rgba(37,211,102,.35);\n  border-radius: 999px;\n  font-weight: 800;\n}\n.btn-primary:hover,\n.btn-outline:hover,\n.btn-wa:hover {\n  transform: translateY(-2px);\n  filter: brightness(1.08);\n  box-shadow: 0 10px 26px rgba(12,83,216,.3);\n}\n\n/* --- Horizontal premium WhatsApp button --- */\n.btn-wa-horizontal {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 12px;\n  background: linear-gradient(135deg,#25D366,#128C7E);\n  color: #fff;\n  font-weight: 900;\n  text-decoration: none;\n  padding: 10px 22px;\n  border-radius: 14px;\n  box-shadow: 0 8px 22px rgba(37,211,102,.35);\n  font-size: 14px;\n  letter-spacing: 0.4px;\n  transition: all .25s ease;\n}\n.btn-wa-horizontal:hover {\n  transform: translateY(-2px);\n  filter: brightness(1.05);\n  box-shadow: 0 12px 28px rgba(37,211,102,.4);\n}\n.btn-wa-horizontal i {\n  font-size: 18px;\n}\n\n.cta-badges { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }\n.badge {\n  background: linear-gradient(180deg,#f7faff,#eaf0ff);\n  border: 1px solid #dbe6ff;\n  padding: 8px 14px; border-radius: 999px;\n  font-size: 12px; font-weight: 700; color: #0e1630;\n}\n\n.cta-right .cta-glass {\n  border-radius: 20px;\n  padding: 28px 22px;\n  background: rgba(255,255,255,0.75);\n  backdrop-filter: blur(10px) saturate(120%);\n  box-shadow: 0 24px 64px rgba(12,83,216,.15);\n  text-align: center;\n  border: 1px solid #e5ebff;\n}\n.cta-icon {\n  font-size: 34px;\n  color: #0c53d8;\n  margin-bottom: 12px;\n  animation: float 3s ease-in-out infinite;\n}\n@keyframes float { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-10px);} }\n.cta-glass h3 { font-size: 20px; font-weight: 900; color: #0e1630; margin-bottom: 8px; }\n.cta-glass p { font-size: 14px; color: #2a3342; margin-bottom: 12px; }\n.cta-stats { display: flex; justify-content: center; gap: 18px; }\n.cta-stats div { background:#f6f9ff; border-radius:12px; padding:8px 12px; font-size:14px; box-shadow: inset 0 0 0 1px #dbe6ff; }\n.cta-stats strong { display:block; color:#0c53d8; font-size:20px; font-weight:900; }\n.cta-stats span { font-size:12px; color:#41506a; }\n\n",
+    "\n  .cta-buttons {\n    display: flex;\n    flex-direction: column;\n    gap: 12px;\n    align-items: center;\n    margin-top: 10px;\n  }\n  .cta-btn {\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    gap: 10px;\n    padding: 10px 22px;\n    border-radius: 14px;\n    font-weight: 800;\n    text-decoration: none;\n    width: 100%;\n    max-width: 250px;\n    transition: all .3s ease;\n  }\n  .call-btn {\n    background: linear-gradient(135deg,#0c53d8,#3257db);\n    color: #fff;\n    box-shadow: 0 8px 22px rgba(12,83,216,.3);\n  }\n  .whatsapp-btn {\n    background: linear-gradient(135deg,#28a71a,#28a71a);\n    color: #fff;\n    box-shadow: 0 8px 22px rgba(37,211,102,.35);\n  }\n  .cta-btn:hover {\n    transform: translateY(-2px);\n    filter: brightness(1.05);\n    color: #ffffff;\n  }\n  .cta-btn i {\n    font-size: 18px;\n  }\n  ",
+    "\n  #whatsapp-float {\n    position: fixed;\n    bottom: 80px;   /* Desktop view */\n    right: 20px;\n    z-index: 9999;\n  }\n\n  /* Mobile view adjustment */\n  @media (max-width: 768px) {\n    #whatsapp-float {\n      bottom: 134px;\n      right: 4px;\n    }\n  }\n",
+    "\n/* ===== MOBILE EMI LOCKER PREMIUM SIDE MENU (FIXED) ===== */\n\n.premium-mobile-menu{\n  width:100vw!important;\n  max-width:100vw!important;\n  background:linear-gradient(180deg,#f9fbff,#eef3ff);\n  border-right:1px solid rgba(15,45,90,.08);\n  overflow-y:auto;\n}\n\n/* Header */\n.premium-menu-header{\n  padding:16px!important;\n  border-bottom:1px solid rgba(0,0,0,.06);\n}\n.premium-menu-header .btn-close{\n  background:#eef2ff;\n  border-radius:50%;\n  padding:8px;\n}\n\n/* Body */\n.premium-menu-body{\n  padding:16px!important;\n}\n\n/* Profile Card */\n.premium-menu-body .profile-box{\n  background:#ffffff;\n  border-radius:20px;\n  padding:16px;\n  box-shadow:0 20px 45px rgba(15,45,90,.08);\n}\n.premium-menu-body .profile-box img{\n  width:96px;\n  height:96px;\n  border-radius:50%;\n  border:3px solid #e6ecff;\n}\n.premium-menu-body .profile-box h5{\n  margin-top:10px;\n  font-size:20px;\n  font-weight:900;\n  color:#081a3a;\n}\n\n/* Connect Box */\n\n/* MENU LIST FIX (NO CUTTING / NO OVERFLOW) */\n.premium-menu-body .phoneurlbox{\n  margin-top:18px;\n}\n.premium-menu-body .phoneurlbox .nav-item{\n  margin-bottom:10px;\n}\n.premium-menu-body .phoneurlbox .nav-link{\n  display:flex;\n  align-items:center;\n  justify-content:space-between;\n  background:#ffffff;\n  border-radius:10px;\n  padding:10px 16px;\n  box-shadow:0 14px 36px rgba(15,45,90,.06);\n}\n.premium-menu-body .phoneurlbox .nav-link span{\n  font-weight:800;\n  font-size:15px;\n  color:#081a3a;\n  white-space:normal;\n}\n.premium-menu-body .phoneurlbox img.urlicon{\n  width:22px;\n  opacity:.55;\n}\n.premium-menu-body .phoneurlbox .arrow-icon-set{\n  width:14px;\n  opacity:.6;\n}\n\n/* Section separation */\n.premium-menu-body ul.navbar-nav{\n  margin-bottom:22px;\n}\n\n/* Footer */\n.premium-menu-body .copyrightfooter{\n  margin-top:24px;\n  text-align:center;\n  font-size:12px;\n  font-weight:700;\n  color:#475569;\n}\n\n/* MOBILE FIXES */\n@media (max-width:480px){\n  .premium-mobile-menu{\n    width:100vw!important;\n    max-width:100vw!important;\n  }\n  .premium-menu-body{\n    padding:14px!important;\n  }\n}\n",
+    "\n/* ---------- Premium Center Modal (scoped) ---------- */\n#aditya-premium2-backdrop{\n  position:fixed; inset:0; background:rgba(6,18,48,0.45); backdrop-filter: blur(6px) saturate(120%);\n  display:none; align-items:center; justify-content:center; z-index:999999;\n}\n#aditya-premium2-backdrop.show{ display:flex; animation:ap-fade .36s ease-out; }\n\n@keyframes ap-fade { from {opacity:0; transform:translateY(10px)} to {opacity:1; transform:translateY(0)} }\n\n/* Modal card */\n#aditya-premium2 {\n  width:920px; max-width:94vw; border-radius:18px; overflow:hidden;\n  display:grid; grid-template-columns:420px 1fr; gap:0; box-shadow: 0 30px 80px rgba(8,25,70,0.36);\n  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,252,255,0.98));\n  border: 1px solid rgba(255,255,255,0.12);\n  transform-origin:center center;\n}\n\n/* Left visual panel */\n#aditya-premium2 .left {\n  background: linear-gradient(170deg,#071a45 0%, #0b5bd8 100%);\n  color:#fff; padding:24px; display:flex; flex-direction:column; justify-content:center; gap:12px;\n  position:relative; overflow:hidden;\n}\n#aditya-premium2 .left .logo { display:flex; gap:10px; align-items:center; }\n#aditya-premium2 .left .logo .dot { width:44px; height:44px; border-radius:8px; background:rgba(255,255,255,0.12); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; }\n#aditya-premium2 .left h3{ margin:0; font-size:20px; letter-spacing:0.2px; }\n#aditya-premium2 .left p{ margin:0; color:rgba(255,255,255,0.92); opacity:0.95; font-size:13px; line-height:1.35; }\n\n/* Left image */\n#aditya-premium2 .left .illustration{\n  position:absolute; right:-10px; bottom:-8px; width:260px; opacity:0.16; pointer-events:none;\n}\n#aditya-premium2 .left .ill-img{\n  width:260px; height:auto; object-fit:contain; display:block; filter: drop-shadow(0 14px 40px rgba(2,6,23,0.18));\n}\n\n/* Right form panel */\n#aditya-premium2 .right { padding:20px 22px; display:flex; flex-direction:column; gap:10px; position:relative; }\n#aditya-premium2 .hdr { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }\n#aditya-premium2 .hdr h4{ margin:0; font-size:18px; color:#071a45; letter-spacing:0.2px; }\n#aditya-premium2 .hdr p{ margin:0; color:#6b7280; font-size:13px; }\n\n.close2 { position:absolute; right:14px; top:12px; border:0; background:transparent; font-size:20px; color:#334155; cursor:pointer; padding:6px; border-radius:8px; }\n.close2:hover{ background:rgba(10,20,48,0.04); }\n\n/* form inputs */\n.ap-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }\n.ap-field{ display:flex; flex-direction:column; gap:6px; }\n.ap-field label{ font-size:12px; color:#475569; font-weight:700; letter-spacing:0.2px; }\n.ap-field input, .ap-field textarea, .ap-select {\n  padding:11px 12px; border-radius:10px; border:1px solid rgba(15,45,90,0.06);\n  font-size:14px; outline:none; background:#fff;\n  box-shadow: 0 8px 22px rgba(15,45,90,0.03);\n}\n.ap-field input:focus, .ap-field textarea:focus, .ap-select:focus { box-shadow: 0 14px 40px rgba(11,78,215,0.08); border-color: rgba(11,78,215,0.18); }\n\n.ap-field textarea{ min-height:84px; resize:vertical; }\n\n.select-inline{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:6px; }\n\n/* actions */\n.actions { display:flex; gap:10px; align-items:center; margin-top:6px; }\n.btn2 { padding:12px 14px; border-radius:12px; font-weight:800; cursor:pointer; border:0; }\n.btn-primary2 { background: linear-gradient(90deg,#0b63df,#0f6ee6); color:#fff; box-shadow: 0 18px 48px rgba(11,78,215,0.12); }\n.btn-light2 { background:transparent; color:#0b63df; border:1px solid rgba(11,78,215,0.08); min-width:110px; }\n\n/* small footer note */\n.ap-note{ font-size:12px; color:#64748b; margin-top:6px; }\n\n/* success screen */\n.ap-success { display:none; padding:22px; text-align:center; }\n.ap-success.show { display:block; }\n\n/* small responsive */\n@media (max-width:880px){\n  #aditya-premium2 { width:96vw; grid-template-columns:1fr; border-radius:14px; }\n  #aditya-premium2 .left{ padding:18px; min-height:120px; display:flex; align-items:flex-start; }\n  #aditya-premium2 .left .illustration{ position:absolute; right:6px; bottom:6px; width:160px; opacity:0.12; }\n  #aditya-premium2 .right{ padding:16px; }\n  .ap-row{ grid-template-columns:1fr; }\n  .select-inline{ grid-template-columns:1fr; }\n  #aditya-premium2 .left {\n    display: none;\n}\n  div#aditya-premium2 {\n        height: 85vh;\n        overflow: auto;\n        padding: 15px 0;\n        margin-top: 20px;\n}\n}\n  #aditya-premium2 .left {\n    background-image: url(https://mobileemilocker.com/images/aditya-crm-ads-image.svg) !important;\n    background-size: cover;\n  }\n"
+  ]
+}

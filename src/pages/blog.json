@@ -1,0 +1,1594 @@
+{
+  "title": "Mobile EMI Locker App Development | White‑Label EMI Locker System (Android, iOS & Admin)",
+  "links": [
+    { "rel": "canonical", "href": "/" },
+    { "href": "/aditya-crm-fav-icon.svg", "rel": "icon", "type": "image/png" },
+    { "href": "/css/bootstrap.min.css", "rel": "stylesheet" },
+    { "href": "/css/plugin.min.css", "rel": "stylesheet" },
+    {
+      "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css",
+      "rel": "stylesheet"
+    },
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap",
+      "rel": "stylesheet"
+    },
+    { "href": "/css/style.css?v=1", "rel": "stylesheet" },
+    { "href": "/css/responsive.css", "rel": "stylesheet" },
+    { "href": "/css/darkmode.css", "rel": "stylesheet" },
+    {
+      "rel": "stylesheet",
+      "href": "https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css",
+      "integrity": "sha512-yHknP1/AwR+yx26cB1y0cjvQUMvEa2PFzt1c9LlS4pRQ5NOTZFWbhBig+X9G9eYW/8m0/4OXNx8pxJ6z57x0dw==",
+      "crossorigin": "anonymous",
+      "referrerpolicy": "no-referrer"
+    }
+  ],
+  "meta": [
+    { "charset": "utf-8" },
+    {
+      "name": "description",
+      "content": "Get Mobile EMI Locker App Development for your EMI / lending business. Build a white‑label EMI Locker ecosystem with Distributor, Retailer & Customer Apps, Super Admin Panel, recovery‑first lock/unlock control, running phone activation, and secure integrations like ZTE & eMandate — by Devolyt Technologies."
+    },
+    {
+      "name": "keywords",
+      "content": "Mobile EMI Locker App Development, EMI Locker App, EMI Locking System, White Label EMI Locker, EMI Recovery App, Lock Unlock Control, Running Phone Activation, Distributor App, Retailer App, Customer App, Super Admin Panel, ZTE Zero Touch Enrollment, eMandate Integration, IMEI Binding, Devolyt Technologies, Aditya Gupta"
+    },
+    { "name": "author", "content": "Devolyt Technologies Private Limited" },
+    { "name": "viewport", "content": "width=device-width, initial-scale=1.0" },
+    { "http-equiv": "X-UA-Compatible", "content": "IE=edge" },
+    { "name": "theme-color", "content": "#0c53d8" },
+    {
+      "property": "og:title",
+      "content": "Mobile EMI Locker App Development | White‑Label EMI Locker Ecosystem"
+    },
+    {
+      "property": "og:description",
+      "content": "Launch your own Mobile EMI Locker platform with Distributor, Retailer & Customer Apps plus Super Admin Panel. Recovery‑first locking, running phone activation, and secure integrations (ZTE, eMandate, IMEI binding)."
+    },
+    { "property": "og:type", "content": "website" },
+    { "property": "og:url", "content": "https://mobileemilocker.com/" },
+    {
+      "property": "og:image",
+      "content": "https://mobileemilocker.com/assets/images/mobile-emi-locker-banner.jpg"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Mobile EMI Locker | Devolyt Technologies"
+    },
+    { "name": "twitter:card", "content": "summary_large_image" },
+    {
+      "name": "twitter:title",
+      "content": "Mobile EMI Locker App Development | White‑Label EMI Locker System"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Recovery‑first EMI Locker ecosystem with Apps + Admin Panel, running phone activation, and secure integrations (ZTE, eMandate, IMEI binding)."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://mobileemilocker.com/assets/images/mobile-emi-locker-banner.jpg"
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    },
+    { "name": "googlebot", "content": "index, follow" },
+    { "name": "bingbot", "content": "index, follow" }
+  ],
+  "scripts": [
+    {
+      "schema": "\n  {\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"Organization\",\n        \"@id\": \"https://mobileemilocker.com/#organization\",\n        \"name\": \"Devolyt Technologies Private Limited\",\n        \"url\": \"https://mobileemilocker.com/\",\n        \"telephone\": \"+91-8882653043\"\n      },\n      {\n        \"@type\": \"WebSite\",\n        \"@id\": \"https://mobileemilocker.com/#website\",\n        \"url\": \"https://mobileemilocker.com/\",\n        \"name\": \"Mobile EMI Locker\",\n        \"publisher\": { \"@id\": \"https://mobileemilocker.com/#organization\" },\n        \"inLanguage\": \"en\"\n      },\n      {\n        \"@type\": \"SoftwareApplication\",\n        \"@id\": \"https://mobileemilocker.com/#software\",\n        \"name\": \"Mobile EMI Locker App\",\n        \"applicationCategory\": \"FinanceApplication\",\n        \"operatingSystem\": \"Android, iOS, Web\",\n        \"url\": \"https://mobileemilocker.com/\",\n        \"description\": \"A white‑label Mobile EMI Locker ecosystem for EMI recovery operations — Distributor, Retailer & Customer Apps plus Super Admin Panel, recovery‑first lock/unlock workflows, running phone activation, and secure integrations (ZTE, eMandate, IMEI binding).\",\n        \"publisher\": { \"@id\": \"https://mobileemilocker.com/#organization\" }\n      }\n    ]\n  }\n  "
+    },
+    {
+      "schema": "\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Aditya CRM\",\n  \"url\": \"https://mobileemilocker.com.com\",\n  \"logo\": \"https://mobileemilocker.com.com/images/aditya-crm-logo.png\",\n  \"description\": \"Aditya CRM is a ready-to-deploy CRM platform tailored for Indian businesses. One-time payment, complete customization, and full support included.\",\n  \"founder\": {\n    \"@type\": \"Person\",\n    \"name\": \"Aditya Gupta\",\n    \"jobTitle\": \"Founder & CEO\"\n  },\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"Sector 62\",\n    \"addressLocality\": \"Noida\",\n    \"addressRegion\": \"Uttar Pradesh\",\n    \"postalCode\": \"201301\",\n    \"addressCountry\": \"IN\"\n  },\n  \"contactPoint\": {\n    \"@type\": \"ContactPoint\",\n    \"telephone\": \"+91 8882653043\",\n    \"contactType\": \"Customer Service\",\n    \"availableLanguage\": [\"English\", \"Hindi\"],\n    \"email\": \"info@mobileemilocker.com.com\"\n  },\n  \"sameAs\": [\n    \"https://www.linkedin.com/company/aditya-crm\",\n    \"https://www.instagram.com/aditya.crm/\",\n    \"https://www.facebook.com/mobileemilocker.com.official/\",\n    \"https://www.linkedin.com/in/aditya-gupta\",\n    \"https://twitter.com/aditya_gupta\"\n  ]\n}\n"
+    },
+    {
+      "code": "\n  (function(){\n    const sec = document.getElementById('blog-section');\n    if(!sec) return;\n    const io = new IntersectionObserver((ents)=>{\n      ents.forEach(e=>{\n        if(e.isIntersecting){\n          sec.classList.add('in');\n          io.disconnect();\n        }\n      });\n    }, {threshold:0.16});\n    io.observe(sec);\n  })();\n"
+    },
+    {
+      "code": "\n/* Reveal on scroll + subtle tilt */\n(() => {\n  const cards = document.querySelectorAll('.emi-card');\n\n  // Reveal\n  const io = new IntersectionObserver((ents)=>{\n    ents.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });\n  }, {threshold:.18});\n  cards.forEach(c=>io.observe(c));\n\n  // Tilt (subtle)\n  cards.forEach(card=>{\n    let rAF;\n    const onMove = (e)=>{\n      const r = card.getBoundingClientRect();\n      const x = (e.clientX - r.left) / r.width - .5;\n      const y = (e.clientY - r.top)  / r.height - .5;\n      cancelAnimationFrame(rAF);\n      rAF = requestAnimationFrame(()=>{\n        card.style.transform = `rotateX(${(-y*2)}deg) rotateY(${(x*3)}deg) translateY(0)`;\n      });\n    };\n    const reset = ()=>{ card.style.transform='translateY(0)'; };\n    card.addEventListener('mousemove', onMove);\n    card.addEventListener('mouseleave', reset);\n  });\n})();\n"
+    },
+    {
+      "code": "\n  // WHY CHOOSE US — reveal + premium micro-interactions\n  (() => {\n    const sec = document.querySelector('#why-choose-us');\n    if (!sec) return;\n\n    // Reveal on scroll\n    const io = new IntersectionObserver((ents) => {\n      ents.forEach((e) => {\n        if (e.isIntersecting) {\n          sec.classList.add('in');\n          io.disconnect();\n        }\n      });\n    }, { threshold: 0.18 });\n    io.observe(sec);\n\n    // Card tilt (desktop) — subtle\n    const cards = sec.querySelectorAll('.wcu-feature-grid li');\n    cards.forEach((card) => {\n      let raf;\n      const onMove = (ev) => {\n        const r = card.getBoundingClientRect();\n        const x = (ev.clientX - r.left) / r.width - 0.5;\n        const y = (ev.clientY - r.top) / r.height - 0.5;\n        cancelAnimationFrame(raf);\n        raf = requestAnimationFrame(() => {\n          card.style.transform = `translateY(-4px) rotateX(${(-y * 3)}deg) rotateY(${(x * 5)}deg)`;\n        });\n      };\n      const reset = () => {\n        card.style.transform = '';\n      };\n      card.addEventListener('mousemove', onMove);\n      card.addEventListener('mouseleave', reset);\n    });\n\n  })();\n"
+    },
+    {
+      "code": "\ndocument.addEventListener('DOMContentLoaded', function () {\n  const root = document.querySelector('.faq-ultra');\n  const acc = document.getElementById('faqAcc');\n\n  // Accordion logic\n  if (acc) {\n    acc.addEventListener('click', function (e) {\n      const btn = e.target.closest('.faq-q');\n      if (!btn) return;\n\n      const item = btn.parentElement;\n      const panel = item.querySelector('.faq-a');\n      const isOpen = item.classList.contains('open');\n\n      if (isOpen) {\n        panel.style.height = panel.scrollHeight + 'px';\n        requestAnimationFrame(() => {\n          panel.style.height = '0px';\n        });\n        item.classList.remove('open');\n        return;\n      }\n\n      panel.style.height = '0px';\n      item.classList.add('open');\n      requestAnimationFrame(() => {\n        panel.style.height = panel.scrollHeight + 'px';\n      });\n\n      panel.addEventListener(\n        'transitionend',\n        function () {\n          if (item.classList.contains('open')) panel.style.height = 'auto';\n        },\n        { once: true }\n      );\n    });\n  }\n\n  // Scroll reveal animation\n  if (root) {\n    const io = new IntersectionObserver(\n      function (entries) {\n        entries.forEach(function (en) {\n          if (en.isIntersecting) {\n            root.classList.add('in');\n            io.disconnect();\n          }\n        });\n      },\n      { threshold: 0.18 }\n    );\n    io.observe(root);\n  }\n});\n"
+    },
+    {
+      "code": "\n/* reveal on scroll (no library) */\n(function(){\n  const sec = document.getElementById('cta-consult');\n  if(!sec) return;\n  const io = new IntersectionObserver((e)=>{\n    e.forEach(x=>{\n      if(x.isIntersecting){ sec.classList.add('in'); io.unobserve(sec); }\n    });\n  }, {threshold:.2});\n  io.observe(sec);\n})();\n"
+    },
+    {
+      "src": "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"
+    },
+    {
+      "src": "https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"
+    },
+    { "src": "/js/swiper.min.js" },
+    {
+      "code": "\n        document.addEventListener(\"DOMContentLoaded\", function() {\n            const tabs = document.querySelectorAll(\".nav-link\");\n            const tabWork = document.querySelector(\".tab-work\");\n\n            // Function to update the gradient background\n            function updateGradientBackground(tabId) {\n                // Remove any existing gradient background classes\n                tabWork.className = \"tab-work\"; // Reset to default class\n\n                // Add the appropriate gradient background class\n                if (tabId === \"tab1\") {\n                    tabWork.classList.add(\"gradient-1\"); // Gradient for Tab 1\n                } else if (tabId === \"tab2\") {\n                    tabWork.classList.add(\"gradient-2\"); // Gradient for Tab 2\n                } else if (tabId === \"tab3\") {\n                    tabWork.classList.add(\"gradient-3\"); // Gradient for Tab 3\n                } else if (tabId === \"tab4\") {\n                    tabWork.classList.add(\"gradient-4\"); // Gradient for Tab 4\n                } else if (tabId === \"tab5\") {\n                    tabWork.classList.add(\"gradient-5\"); // Gradient for Tab 5\n                } else if (tabId === \"tab6\") {\n                    tabWork.classList.add(\"gradient-6\"); // Gradient for Tab 6\n                } else if (tabId === \"tab7\") {\n                    tabWork.classList.add(\"gradient-7\"); // Gradient for Tab 7\n                }\n            }\n\n            // Add click event listeners to tabs\n            tabs.forEach((tab) => {\n                tab.addEventListener(\"click\", function() {\n                    updateGradientBackground(tab.id);\n                });\n            });\n\n            // Set the initial gradient background for the default active tab\n            const activeTab = document.querySelector(\".nav-link.active\");\n            if (activeTab) {\n                updateGradientBackground(activeTab.id);\n            }\n        });\n\n        function scrollTabs(direction) {\n            const tabContainer = document.querySelector('.nav-tabs');\n            const scrollAmount = 200; // Amount to scroll each time\n\n            if (direction === 'left') {\n                tabContainer.scrollBy({\n                    left: -scrollAmount,\n                    behavior: 'smooth',\n                });\n            } else if (direction === 'right') {\n                tabContainer.scrollBy({\n                    left: scrollAmount,\n                    behavior: 'smooth',\n                });\n            }\n        }\n    "
+    }
+  ],
+  "nodes": [
+    "\n",
+    "\n",
+    ["react-header", {}, []],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    [
+      "section",
+      {
+        "id": "blog-section",
+        "class": "blogz in",
+        "aria-label": "Latest Blogs",
+        "style": "\n    padding-top: 100px;\n"
+      },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "blogz-wrap" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "blogz-head" },
+              [
+                "\n",
+                [
+                  "div",
+                  {},
+                  [
+                    "\n",
+                    [
+                      "h2",
+                      { "class": "blogz-title" },
+                      [
+                        "Mobile EMI Locker - ",
+                        ["span", {}, ["Blogs"]],
+                        " ",
+                        [
+                          "span",
+                          { "style": "font-weight:900;" },
+                          ["Insights, Trends, Tips"]
+                        ]
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "blogz-grid", "aria-label": "Blog cards" },
+              [
+                "\n",
+                "\n",
+                [
+                  "article",
+                  { "class": "blogz-card" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      {
+                        "class": "blogz-media",
+                        "href": "#",
+                        "aria-label": "Read blog"
+                      },
+                      [
+                        "\n",
+                        [
+                          "img",
+                          {
+                            "src": "/images/EMI-Locker-App-Business-Growth-in-India-Market.webp",
+                            "alt": "EMI Locker App Business Growth in India Market",
+                            "loading": "lazy"
+                          },
+                          []
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "blogz-body" },
+                      [
+                        "\n",
+                        [
+                          "h3",
+                          { "class": "blogz-h" },
+                          ["EMI Locker App Business Growth in India Market"]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "blogz-d" },
+                          [
+                            "See why EMI Locker adoption is rising in India—higher loan volume, faster recovery, and stronger device control that improves collections and reduces defaults."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "a",
+                          { "class": "blogz-btn", "href": "#" },
+                          ["Read More"]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                "\n",
+                [
+                  "article",
+                  { "class": "blogz-card" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      {
+                        "class": "blogz-media",
+                        "href": "#",
+                        "aria-label": "Read blog"
+                      },
+                      [
+                        "\n",
+                        [
+                          "img",
+                          {
+                            "src": "/images/Who-Uses-EMI-Locker-Apps-in-Real-Business-Operations.webp",
+                            "alt": "Who Uses EMI Locker Apps in Real Business Operations",
+                            "loading": "lazy"
+                          },
+                          []
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "blogz-body" },
+                      [
+                        "\n",
+                        [
+                          "h3",
+                          { "class": "blogz-h" },
+                          [
+                            "Who Uses EMI Locker Apps in Real Business Operations"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "blogz-d" },
+                          [
+                            "Know who uses EMI Locker daily: retailers, distributors, NBFCs, and financiers—how each role manages customers, devices, payments, and collections at scale."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "a",
+                          { "class": "blogz-btn", "href": "#" },
+                          ["Read More"]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                "\n",
+                [
+                  "article",
+                  { "class": "blogz-card" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      {
+                        "class": "blogz-media",
+                        "href": "#",
+                        "aria-label": "Read blog"
+                      },
+                      [
+                        "\n",
+                        [
+                          "img",
+                          {
+                            "src": "/images/EMI-Locker-App-Revenue-Model-Explained-Clearly.webp",
+                            "alt": "EMI Locker App Revenue Model Explained Clearly",
+                            "loading": "lazy"
+                          },
+                          []
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "blogz-body" },
+                      [
+                        "\n",
+                        [
+                          "h3",
+                          { "class": "blogz-h" },
+                          ["EMI Locker App Revenue Model Explained Clearly"]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "blogz-d" },
+                          [
+                            "Learn common EMI Locker revenue models—setup fee, per‑device keys, monthly support, and add‑ons—so you can price smartly and grow profitably."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "a",
+                          { "class": "blogz-btn", "href": "#" },
+                          ["Read More"]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                "\n",
+                [
+                  "article",
+                  { "class": "blogz-card" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      {
+                        "class": "blogz-media",
+                        "href": "#",
+                        "aria-label": "Read blog"
+                      },
+                      [
+                        "\n",
+                        [
+                          "img",
+                          {
+                            "src": "/images/Why-EMI-Locker-Apps-Are-Essential-Today-Businesses-image.webp.webp",
+                            "alt": "Why EMI Locker Apps Are Essential Today Businessess",
+                            "loading": "lazy"
+                          },
+                          []
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "blogz-body" },
+                      [
+                        "\n",
+                        [
+                          "h3",
+                          { "class": "blogz-h" },
+                          ["Why EMI Locker Apps Are Essential Today Businesses"]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "blogz-d" },
+                          [
+                            "Understand why EMI Locker is essential today—risk control, payment discipline, automation, and secure locking workflows that protect lenders and retailers."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "a",
+                          { "class": "blogz-btn", "href": "#" },
+                          ["Read More"]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    [
+      "section",
+      { "id": "why-choose-us", "class": "wcu", "aria-label": "Why Choose Us" },
+      [
+        "\n",
+        "\n",
+        [
+          "div",
+          { "class": "wcu-orbs", "aria-hidden": "true" },
+          [
+            "\n",
+            ["span", { "class": "orb o1" }, []],
+            "\n",
+            ["span", { "class": "orb o2" }, []],
+            "\n",
+            ["span", { "class": "orb o3" }, []],
+            "\n",
+            ["span", { "class": "orb o4" }, []],
+            "\n"
+          ]
+        ],
+        "\n",
+        [
+          "div",
+          { "class": "wcu-wrap" },
+          [
+            "\n",
+            [
+              "header",
+              { "class": "wcu-head" },
+              [
+                "\n",
+                [
+                  "h2",
+                  { "class": "wcu-title" },
+                  [
+                    "Why Choose ",
+                    ["span", {}, ["Devolyt"]],
+                    " for ",
+                    ["span", { "class": "alt" }, ["Mobile EMI Locker"]]
+                  ]
+                ],
+                "\n",
+                [
+                  "p",
+                  { "class": "wcu-sub" },
+                  [
+                    "Devolyt Technologies Private Limited builds ",
+                    [
+                      "b",
+                      {},
+                      ["white‑label Mobile EMI Locker App Development"]
+                    ],
+                    " ecosystems designed for real EMI recovery operations—Distributor, Retailer & Customer Apps plus a powerful Super Admin Panel. Led by ",
+                    ["b", {}, ["Aditya Gupta (Founder & CEO)"]],
+                    ", our solutions focus on recovery‑first locking, running phone activation, IMEI binding, secure integrations, and scalable architecture so EMI and lending brands can launch faster and grow with confidence."
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "div",
+              {
+                "class": "wcu-stats",
+                "aria-label": "Devolyt performance stats"
+              },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "wcu-stat" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "wcu-num" },
+                      [
+                        ["span", { "class": "counter" }, ["6"]],
+                        ["span", { "class": "wcu-suf" }, ["+"]]
+                      ]
+                    ],
+                    "\n",
+                    ["div", { "class": "wcu-lbl" }, ["Years Experience"]],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "wcu-stat" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "wcu-num" },
+                      [
+                        ["span", { "class": "counter" }, ["22"]],
+                        ["span", { "class": "wcu-suf" }, ["+"]]
+                      ]
+                    ],
+                    "\n",
+                    ["div", { "class": "wcu-lbl" }, ["Tech Specialists"]],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "wcu-stat" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "wcu-num" },
+                      [
+                        ["span", { "class": "counter" }, ["37"]],
+                        ["span", { "class": "wcu-suf" }, ["+"]]
+                      ]
+                    ],
+                    "\n",
+                    ["div", { "class": "wcu-lbl" }, ["EMI App Delivered"]],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "wcu-stat" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "wcu-num" },
+                      [
+                        ["span", { "class": "counter" }, ["7"]],
+                        ["span", { "class": "wcu-suf" }, ["+"]]
+                      ]
+                    ],
+                    "\n",
+                    ["div", { "class": "wcu-lbl" }, ["Countries Served"]],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "wcu-stat" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "wcu-num" },
+                      [
+                        ["span", { "class": "counter" }, ["100"]],
+                        ["span", { "class": "wcu-suf" }, ["%"]]
+                      ]
+                    ],
+                    "\n",
+                    ["div", { "class": "wcu-lbl" }, ["Projects Delivered"]],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "wcu-stat wcu-desktop-only" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "wcu-num" },
+                      [
+                        ["span", { "class": "counter" }, ["100"]],
+                        ["span", { "class": "wcu-suf" }, ["%"]]
+                      ]
+                    ],
+                    "\n",
+                    ["div", { "class": "wcu-lbl" }, ["Client Satisfaction"]],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "wcu-grid" },
+              [
+                "\n",
+                "\n",
+                [
+                  "div",
+                  { "class": "wcu-media", "aria-hidden": "true" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "wcu-frame" },
+                      [
+                        "\n",
+                        "\n",
+                        [
+                          "img",
+                          {
+                            "src": "/images/why-choose-us.webp",
+                            "alt": "",
+                            "loading": "lazy"
+                          },
+                          []
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                "\n",
+                [
+                  "div",
+                  { "class": "wcu-content" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "wcu-right" },
+                      [
+                        "\n",
+                        "\n",
+                        [
+                          "div",
+                          { "class": "wcu-right-left" },
+                          [
+                            "\n",
+                            [
+                              "ul",
+                              {
+                                "class": "wcu-feature-grid",
+                                "aria-label": "Why Choose Us highlights"
+                              },
+                              [
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    ["i", { "class": "fas fa-shield-alt" }, []],
+                                    " Recovery-First Locking : Lock / Unlock Control"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    ["i", { "class": "fas fa-bolt" }, []],
+                                    " Fast Deployment : Ready Modules & Quick Go-Live"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    ["i", { "class": "fas fa-crown" }, []],
+                                    " 100% White-Label : Your Brand, Your Ownership"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    ["i", { "class": "fas fa-chart-line" }, []],
+                                    " Dashboard & Reports : Collections & EMI Insights"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    ["i", { "class": "fas fa-mobile-alt" }, []],
+                                    " Running Phone Activation : No Reset Required"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    ["i", { "class": "fas fa-lock" }, []],
+                                    " Secure Integrations : ZTE, eMandate & IMEI Binding"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "i",
+                                      { "class": "fas fa-user-shield" },
+                                      []
+                                    ],
+                                    " Retailer-Level Control : Device & EMI Management"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    ["i", { "class": "fas fa-bell" }, []],
+                                    " Auto EMI Reminders : SMS / App Notifications"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    ["i", { "class": "fas fa-users-cog" }, []],
+                                    " Role-Based Access : Admin, Distributor & Retailer"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "i",
+                                      { "class": "fas fa-layer-group" },
+                                      []
+                                    ],
+                                    " Scalable Architecture : Multi-Branch Ready"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "i",
+                                      { "class": "fas fa-shield-virus" },
+                                      []
+                                    ],
+                                    " High Security : Encrypted APIs & Data Protection"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    ["i", { "class": "fas fa-headset" }, []],
+                                    " Post-Launch Support : 1-Year Maintenance Included"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    [
+      "section",
+      {
+        "id": "cta-consult",
+        "class": "cta-premium",
+        "aria-label": "Mobile EMI Locker — Expert Consultation"
+      },
+      [
+        "\n",
+        "\n",
+        [
+          "div",
+          { "class": "cta-bg", "aria-hidden": "true" },
+          [
+            "\n",
+            ["div", { "class": "glow-circle g1" }, []],
+            "\n",
+            ["div", { "class": "glow-circle g2" }, []],
+            "\n"
+          ]
+        ],
+        "\n",
+        [
+          "div",
+          { "class": "cta-container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "cta-inner" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "cta-left" },
+                  [
+                    "\n",
+                    [
+                      "h2",
+                      { "class": "cta-heading" },
+                      [
+                        "\n          Start Your ",
+                        ["span", {}, ["Mobile EMI Locker"]],
+                        " Journey\n        "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      { "class": "cta-feature-list" },
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-android" }, []],
+                            " Customer Android App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-apple" }, []],
+                            " Customer iOS App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-android" }, []],
+                            " Retailer Android App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-apple" }, []],
+                            " Retailer iOS App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-android" }, []],
+                            " Distributor Android App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-apple" }, []],
+                            " Distributor iOS App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-desktop" }, []],
+                            " Distributor Web-Panel Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-desktop" }, []],
+                            " Retailer Web-Panel Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-globe" }, []],
+                            " Premium Website Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-crown" }, []],
+                            " Super Admin Panel Development"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cta-right" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "cta-glass" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "cta-icon" },
+                          [["i", { "class": "fas fa-headset" }, []]]
+                        ],
+                        "\n",
+                        ["h3", {}, ["Contact Our Team"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "\n            Need help or have questions about your EMI Locker App? Connect with us instantly — our team is ready to assist you.\n          "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "cta-buttons" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "href": "tel:+918882653043",
+                                "class": "cta-btn call-btn"
+                              },
+                              [
+                                "\n",
+                                ["i", { "class": "fas fa-phone-alt" }, []],
+                                " Call: +91 8882653043\n            "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "href": "https://wa.me/918882653043",
+                                "target": "_blank",
+                                "rel": "noopener",
+                                "class": "cta-btn whatsapp-btn"
+                              },
+                              [
+                                "\n",
+                                ["i", { "class": "fab fa-whatsapp" }, []],
+                                " Chat on WhatsApp\n            "
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    ["react-footer", {}, []],
+    "\n",
+    "\n",
+    [
+      "div",
+      {
+        "class": "modal fade",
+        "id": "exampleModal",
+        "tabindex": "-1",
+        "aria-labelledby": "exampleModalLabel",
+        "aria-hidden": "true"
+      },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "modal-dialog modal-lg" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "modal-content" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "modal-header border-0" },
+                  [
+                    "\n",
+                    [
+                      "h5",
+                      { "class": "modal-title", "id": "exampleModalLabel" },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "modal-body p-0" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "btn-popup-wrapper" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "app_form_wrap" },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "flex_wrapper" },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "app_form_left" },
+                                  [
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "heading2" },
+                                      [
+                                        "Giving your ",
+                                        ["span", {}, ["vision"]],
+                                        ["br", {}, []],
+                                        " a smooth transition",
+                                        ["br", {}, []],
+                                        " to reality"
+                                      ]
+                                    ],
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "heading6" },
+                                      [
+                                        "By enabling an innovative digital experience",
+                                        ["br", {}, []],
+                                        " that fulfills new-age demands."
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "app_form_rght" },
+                                  [
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "contact_form_wrap" },
+                                      [
+                                        "\n",
+                                        [
+                                          "button",
+                                          {
+                                            "type": "button",
+                                            "class": "btn-close",
+                                            "data-bs-dismiss": "modal",
+                                            "aria-label": "Close"
+                                          },
+                                          []
+                                        ],
+                                        "\n",
+                                        [
+                                          "div",
+                                          {
+                                            "class": "cont_form_group",
+                                            "id": "footer_name_div"
+                                          },
+                                          [
+                                            "\n",
+                                            [
+                                              "input",
+                                              {
+                                                "type": "text",
+                                                "class": "typedtext",
+                                                "placeholder": "Full name*",
+                                                "id": "footer_name1",
+                                                "name": "footer_name1",
+                                                "maxlength": "50",
+                                                "value": ""
+                                              },
+                                              []
+                                            ],
+                                            "\n",
+                                            ["label", {}, ["Full name"]],
+                                            "\n"
+                                          ]
+                                        ],
+                                        "\n",
+                                        [
+                                          "div",
+                                          {
+                                            "class": "cont_form_group",
+                                            "id": "footer_mail_div"
+                                          },
+                                          [
+                                            "\n",
+                                            [
+                                              "input",
+                                              {
+                                                "type": "email",
+                                                "id": "footer_mail1",
+                                                "placeholder": "E-Mail ID*",
+                                                "class": "typedtext",
+                                                "name": "footer_mail1",
+                                                "maxlength": "50",
+                                                "autocomplete": "off"
+                                              },
+                                              []
+                                            ],
+                                            "\n",
+                                            ["label", {}, ["E-Mail ID"]],
+                                            "\n"
+                                          ]
+                                        ],
+                                        "\n",
+                                        [
+                                          "div",
+                                          {
+                                            "class": "cont_form_group",
+                                            "id": "footer_contact_div"
+                                          },
+                                          [
+                                            "\n",
+                                            [
+                                              "input",
+                                              {
+                                                "type": "text",
+                                                "class": "typedtext",
+                                                "placeholder": "Contact Number*",
+                                                "maxlength": "15",
+                                                "id": "footer_phonenumber1",
+                                                "name": "footer_phonenumber1",
+                                                "value": ""
+                                              },
+                                              []
+                                            ],
+                                            "\n",
+                                            ["label", {}, ["Contact Number"]],
+                                            "\n"
+                                          ]
+                                        ],
+                                        "\n",
+                                        [
+                                          "div",
+                                          {
+                                            "class": "cont_form_group txtarea"
+                                          },
+                                          [
+                                            "\n",
+                                            [
+                                              "textarea",
+                                              {
+                                                "name": "footer_message1",
+                                                "class": "typedtext",
+                                                "id": "footer_message1",
+                                                "placeholder": "Message(Optional)",
+                                                "value": ""
+                                              },
+                                              []
+                                            ],
+                                            "\n",
+                                            [
+                                              "label",
+                                              {},
+                                              ["Message(Optional)"]
+                                            ],
+                                            "\n"
+                                          ]
+                                        ],
+                                        "\n",
+                                        [
+                                          "div",
+                                          {
+                                            "class": "cont_form_group btn_sec",
+                                            "id": "footer_capt_div"
+                                          },
+                                          [
+                                            "\n",
+                                            [
+                                              "div",
+                                              {
+                                                "class": "flex_wrapper align_center space_between"
+                                              },
+                                              [
+                                                "\n",
+                                                [
+                                                  "div",
+                                                  { "class": "form_captcha" },
+                                                  [
+                                                    "\n",
+                                                    [
+                                                      "div",
+                                                      { "class": "captcha" },
+                                                      [
+                                                        " ",
+                                                        [
+                                                          "span",
+                                                          {
+                                                            "class": "captchtext captcha-num"
+                                                          },
+                                                          ["5 + 4 = "]
+                                                        ],
+                                                        "\n",
+                                                        [
+                                                          "input",
+                                                          {
+                                                            "autocomplete": "off",
+                                                            "class": "type_text",
+                                                            "type": "number",
+                                                            "id": "captcha",
+                                                            "name": "capt",
+                                                            "maxlength": "2"
+                                                          },
+                                                          []
+                                                        ],
+                                                        "\n"
+                                                      ]
+                                                    ],
+                                                    "\n"
+                                                  ]
+                                                ],
+                                                "\n"
+                                              ]
+                                            ],
+                                            "\n",
+                                            [
+                                              "div",
+                                              {
+                                                "class": "cont_form_group bottom_sec"
+                                              },
+                                              [
+                                                "\n",
+                                                [
+                                                  "div",
+                                                  {
+                                                    "class": "common__btn blue_btn contact_form_btn"
+                                                  },
+                                                  [
+                                                    "\n",
+                                                    [
+                                                      "button",
+                                                      {
+                                                        "class": "btn_line btn-effect",
+                                                        "id": "footer_form_btn2"
+                                                      },
+                                                      [
+                                                        [
+                                                          "span",
+                                                          {},
+                                                          ["Submit"]
+                                                        ],
+                                                        " "
+                                                      ]
+                                                    ],
+                                                    "\n"
+                                                  ]
+                                                ],
+                                                "\n",
+                                                [
+                                                  "div",
+                                                  { "class": "our_response" },
+                                                  [
+                                                    "In Just ",
+                                                    ["strong", {}, ["10 min"]],
+                                                    " You Will Get A Response"
+                                                  ]
+                                                ],
+                                                "\n"
+                                              ]
+                                            ],
+                                            "\n",
+                                            [
+                                              "div",
+                                              { "id": "add_cta_field" },
+                                              []
+                                            ],
+                                            "\n"
+                                          ]
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "cont_formbtm" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "flex_wrapper align_center space_between" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "delivered_products" },
+                      [
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            " ",
+                            ["span", {}, ["1600+ "]],
+                            "transformation engineers delivered"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            " ",
+                            ["span", {}, ["3000+"]],
+                            " game-changing products."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "app_badges" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "flex_wrapper align_center space_between"
+                          },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "badge_col" },
+                              [
+                                "\n",
+                                [
+                                  "figure",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "img",
+                                      {
+                                        "src": "https://appinventiv.com/wp-content/themes/twentynineteen-child/new-images/entrepreneur-form-logo.svg",
+                                        "alt": "App Development Company Of The Year"
+                                      },
+                                      []
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "span",
+                                  {},
+                                  [
+                                    "App Development",
+                                    ["br", {}, []],
+                                    " Company Of The Year"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "badge_col" },
+                              [
+                                "\n",
+                                [
+                                  "figure",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "img",
+                                      {
+                                        "src": "https://appinventiv.com/wp-content/themes/twentynineteen-child/new-images/deloitte-icon.svg",
+                                        "alt": "Most Promising Mobile App Solution Provider"
+                                      },
+                                      []
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "span",
+                                  {},
+                                  [
+                                    "Technology Fast 50",
+                                    ["br", {}, []],
+                                    " 2023"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "badge_col" },
+                              [
+                                "\n",
+                                [
+                                  "figure",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "img",
+                                      {
+                                        "src": "https://appinventiv.com/wp-content/themes/twentynineteen-child/new-images/statista-form-logo.svg",
+                                        "alt": "India's Growth Champions in IT"
+                                      },
+                                      []
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "span",
+                                  {},
+                                  [
+                                    "India's Growth",
+                                    ["br", {}, []],
+                                    " Champions in IT"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n"
+  ],
+  "styles": [
+    "\n  /* FIX: stop left-right page sliding (horizontal scroll) */\n  html, body{max-width:100%; width:100%; overflow-x:hidden;}\n  *, *::before, *::after{box-sizing:border-box;}\n  img, svg, video, canvas{max-width:100%; height:auto;}\n\n  /* Extra safety for full-width sections/sliders */\n  #fsHero, #creativeSlider, #why-choose-us, #emi-suite{max-width:100%; overflow:hidden;}\n",
+    "\n  /* ===================================== */\n  /*  BLOGS — Different look than Case Study */\n  /*  Warm gradient • angled cards • clean   */\n  /* ===================================== */\n  #blog-section.blogz{\n    --bzA:#ff7a18;\n    --bzB:#ff2e63;\n    --bzInk:#111827;\n    --bzMuted:#374151;\n    --bzCard:#ffffff;\n\n    position:relative;\n    padding:52px 0;\n    background:#000 !important;\n    /* Old gradients removed for solid black background */\n    overflow:hidden;\n    isolation:isolate;\n    font-family:\"Inter\",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;\n  }\n\n  #blog-section .blogz-wrap{\n    width:100%;\n    max-width:none;\n    margin:0 auto;\n    padding:0 34px;\n    position:relative;\n    z-index:1;\n  }\n\n  #blog-section .blogz-head{\n    display:flex;\n    align-items:flex-end;\n    justify-content:space-between;\n    gap:14px;\n    flex-wrap:wrap;\n    margin-bottom:22px;\n  }\n\n  #blog-section .blogz-kicker{\n    display:inline-flex;\n    align-items:center;\n    gap:10px;\n    padding:10px 14px;\n    border-radius:999px;\n    font-weight:900;\n    letter-spacing:.18em;\n    text-transform:uppercase;\n    font-size:11px;\n    color:var(--bzInk);\n    background:rgba(255,122,24,.10);\n    border:1px solid rgba(255,122,24,.18);\n    box-shadow:0 10px 24px rgba(255,122,24,.12);\n  }\n  #blog-section .blogz-kicker::before{\n    content:\"\";\n    width:10px;\n    height:10px;\n    border-radius:999px;\n    background:linear-gradient(135deg,var(--bzA),var(--bzB));\n    box-shadow:0 10px 22px rgba(255,46,99,.18);\n  }\n\n  #blog-section .blogz-title{\n    margin:10px 0 6px;\n    font-size:32px;\n    line-height:1.12;\n    font-weight:950;\n    letter-spacing:-.02em;\n    color:#ffffff;\n  }\n  #blog-section .blogz-title span{\n    color:#ffffff;\n    background:none;\n    -webkit-background-clip:initial;\n    background-clip:initial;\n  }\n\n  #blog-section .blogz-sub{\n    margin:0;\n    color:var(--bzMuted);\n    font-size:15px;\n    line-height:1.75;\n    max-width:900px;\n  }\n\n  #blog-section .blogz-all{\n    font-size:14px;\n    font-weight:950;\n    text-decoration:none;\n    color:#0c53d9;\n    padding:10px 16px;\n    border-radius:14px;\n    background:#ffffff;\n    border:1px solid rgba(255,255,255,.22);\n    transition:transform .2s ease, box-shadow .2s ease, filter .2s ease;\n    white-space:nowrap;\n  }\n  #blog-section .blogz-all:hover{\n    transform:translateY(-2px);\n    box-shadow:0 16px 36px rgba(0,0,0,.25);\n    filter:brightness(.98);\n  }\n\n  #blog-section .blogz-grid{\n    display:grid;\n    grid-template-columns:repeat(4, minmax(0,1fr));\n    gap:18px;\n    align-items:stretch;\n  }\n\n  #blog-section .blogz-card{\n    background:var(--bzCard);\n    border-radius:10px;\n    border:1px solid rgba(17,24,39,.10);\n    box-shadow:0 18px 55px rgba(17,24,39,.08);\n    overflow:hidden;\n    transform:translateY(10px) rotate(-.15deg);\n    opacity:0;\n    transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;\n    position:relative;\n  }\n\n  /* angled accent corner (different from case study) */\n  #blog-section .blogz-card::before{\n    content:\"\";\n    position:absolute;\n    right:-46px;\n    top:-46px;\n    width:120px;\n    height:120px;\n    transform:rotate(25deg);\n    background:linear-gradient(135deg, rgba(255,122,24,.22), rgba(255,46,99,.18));\n    filter:blur(.2px);\n  }\n\n  #blog-section .blogz-card:hover{\n    transform:translateY(-4px) rotate(0deg);\n    box-shadow:0 26px 80px rgba(17,24,39,.12);\n    border-color:rgba(255,122,24,.30);\n  }\n\n  #blog-section .blogz-media{\n    display:block;\n    position:relative;\n    overflow:hidden;\n    background:#111827;\n    aspect-ratio: 16 / 10;\n  }\n  #blog-section .blogz-media img{\n    width:100%;\n    height:100%;\n    object-fit:cover;\n    display:block;\n    transform:scale(1.04);\n    transition:transform .7s ease;\n  }\n  #blog-section .blogz-card:hover .blogz-media img{transform:scale(1.10)}\n\n  #blog-section .blogz-body{\n    padding:16px 16px 18px;\n    display:flex;\n    flex-direction:column;\n    gap:10px;\n  }\n\n  #blog-section .blogz-h{\n    margin:0;\n    font-size:16.5px;\n    font-weight:950;\n    color:#0c53d8;\n    line-height:1.35;\n    display:-webkit-box;\n    -webkit-line-clamp:2;\n    -webkit-box-orient:vertical;\n    overflow:hidden;\n    min-height:44px;\n  }\n\n  #blog-section .blogz-d{\n    margin:0;\n    color:#000000;\n    font-size:13.8px;\n    line-height:1.75;\n    display:-webkit-box;\n    -webkit-line-clamp:3;\n    -webkit-box-orient:vertical;\n    overflow:hidden;\n    min-height:78px;\n  }\n\n  #blog-section .blogz-btn{\n    margin-top:6px;\n    display:inline-flex;\n    align-items:center;\n    justify-content:center;\n    gap:10px;\n    width:100%;\n    text-align:center;\n    text-decoration:none;\n    font-weight:950;\n    font-size:13.5px;\n    padding:11px 14px;\n    border-radius:14px;\n    background:linear-gradient(90deg,#0c53d8,#000);\n    color:#fff;\n    border:none;\n    box-shadow:0 16px 40px rgba(12,83,216,.18);\n    transition:transform .2s ease, box-shadow .2s ease, filter .2s ease, background .2s ease;\n  }\n  #blog-section .blogz-btn:hover{\n    background:linear-gradient(90deg,#000,#0c53d8);\n    transform:translateY(-2px);\n    box-shadow:0 12px 28px rgba(12,83,216,.35);\n  }\n\n  /* reveal */\n  @keyframes blogzUp{from{opacity:0;transform:translateY(12px) rotate(-.25deg)}to{opacity:1;transform:none}}\n  #blog-section.in .blogz-card{animation:blogzUp .65s ease forwards;}\n  #blog-section.in .blogz-card:nth-child(1){animation-delay:.06s}\n  #blog-section.in .blogz-card:nth-child(2){animation-delay:.12s}\n  #blog-section.in .blogz-card:nth-child(3){animation-delay:.18s}\n  #blog-section.in .blogz-card:nth-child(4){animation-delay:.24s}\n\n  /* Responsive */\n  @media (max-width:1200px){\n    #blog-section .blogz-wrap{padding:0 22px;}\n    #blog-section .blogz-grid{grid-template-columns:repeat(3, minmax(0,1fr));}\n    #blog-section .blogz-title{font-size:30px;}\n  }\n  @media (max-width:900px){\n    #blog-section .blogz-grid{grid-template-columns:repeat(2, minmax(0,1fr));}\n  }\n  @media (max-width:768px){\n    #blog-section.blogz{padding:40px 0;}\n    #blog-section .blogz-wrap{padding:0 16px;}\n    #blog-section .blogz-head{justify-content:center;text-align:center;}\n    #blog-section .blogz-all{margin:6px auto 0;}\n    #blog-section .blogz-sub{margin:0 auto;}\n  }\n  @media (max-width:560px){\n    #blog-section .blogz-grid{grid-template-columns:1fr;}\n    #blog-section .blogz-title{font-size:26px;}\n  }\n",
+    "\n/* ====== Scope ====== */\n.emi-suite{\n  background:\n    radial-gradient(1200px 520px at 10% 6%, rgba(12,83,216,.10), transparent 62%),\n    radial-gradient(900px 420px at 88% 18%, rgba(50,87,219,.08), transparent 60%),\n    linear-gradient(180deg,#ffffff 0%,#f6f9ff 100%);\n  padding:34px 0;\n  position:relative;\n  overflow:hidden;\n}\n.emi-wrap{max-width:95%;margin:0 auto;width:95%}\n.emi-title{\n  text-align:center;margin:0 0 8px;font-size:34px;font-weight:900;\n  font-family:\"Arial\",sans-serif;color:#0c53d8;letter-spacing:.2px\n}\n.emi-sub{\n  text-align:center;max-width:820px;margin:0 auto 26px;\n  color:#33415c;font-size:15px;line-height:1.7\n}\n.emi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}\n\n/* ====== Card ====== */\n.emi-card{\n  position:relative;display:flex;flex-direction:column;gap:14px;height:100%;\n  background:rgba(255,255,255,.92);\n  border-radius:10px;\n  border:1px solid #0050ff;\n  box-shadow:0 14px 44px rgba(12,83,216,.10);\n  padding:14px;\n  overflow:hidden;\n  transform:translateY(8px);\n  opacity:0;\n  transition:transform .6s ease,opacity .6s ease,box-shadow .25s ease,border-color .25s ease;\n}\n.emi-card.in{transform:none;opacity:1}\n.emi-card::before{\n  content:\"\";position:absolute;inset:-40% -40% auto auto;height:180px;width:180px;border-radius:50%;\n  background:radial-gradient(circle at 30% 30%, var(--accent, #dbe7ff), transparent 60%);\n  filter:blur(20px);opacity:.6;pointer-events:none\n}\n.emi-card::after{\n  content:\"\";\n  position:absolute;\n  inset:-1px;\n  border-radius:22px;\n  background:linear-gradient(135deg, rgba(12,83,216,.22), rgba(50,87,219,.14), transparent 60%);\n  opacity:.22;\n  pointer-events:none;\n}\n.emi-card:hover{\n  box-shadow:0 18px 56px rgba(12,83,216,.16);\n  border-color:rgba(160,190,255,.95);\n}\n\n.emi-media{position:relative;border-radius:14px;overflow:hidden}\n.emi-media img{width:100%;height:170px;object-fit:cover;display:block;transform:scale(1.02);transition:transform .6s ease}\n.emi-card:hover .emi-media img{transform:scale(1.06)}\n.emi-ribbon{\n  position:absolute;left:10px;top:10px;font-size:12px;font-weight:800;color:#0c53d8;\n  background:#fff;border:1px solid #e8eefc;border-radius:999px;padding:6px 10px;box-shadow:0 6px 16px rgba(0,0,0,.06)\n}\n\n .emi-head h3{\n  margin: 2px 0 2px;   /* reduced top-bottom gap */\n  padding: 0;         /* remove extra padding */\n  font-weight: 900;\n  font-size: 19px;\n  letter-spacing: -0.2px;\n  text-align: center;\n  color: #0e1630;\n  line-height: 1.25;  /* tighter vertical spacing */\n}\n\n/* gradient underline */\n.emi-head h3::after{\n  display:none !important;\n  content:none !important;\n}\n\n/* subtle glow */\n.emi-head h3::before{\n  display:none !important;\n  content:none !important;\n}\n\n/* ====== Feature list (premium pills) ====== */\n.emi-list{\n  margin:10px 0 0;\n  padding:0;\n  list-style:none;\n  display:grid;\n  gap:10px;\n}\n\n.emi-list li{\n  position:relative;\n  display:flex;\n  align-items:center;\n  justify-content:flex-start;\n  gap:10px;\n  padding:10px 12px;\n  border-radius:10px;\n  background:linear-gradient(180deg,#ffffff 0%, #f3f7ff 100%);\n  border:1px solid rgba(0, 0, 0, 0.95);\n  box-shadow:0 10px 26px rgba(12,83,216,.08);\n  color:#0f172a;\n  font-size:13.5px;\n  font-weight:650;\n  line-height:1.35;\n  transform:translateY(6px);\n  opacity:0;\n  transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease;\n  overflow:hidden;\n}\n\n/* subtle moving shine */\n.emi-list li::after{\n  content:\"\";\n  position:absolute;\n  top:-30%;\n  left:-60%;\n  width:60%;\n  height:160%;\n  background:linear-gradient(90deg, transparent, rgba(255,255,255,.55), transparent);\n  transform:skewX(-18deg);\n  opacity:.55;\n  pointer-events:none;\n}\n\n.emi-card:hover .emi-list li::after{\n  animation:emiShine 1.35s ease forwards;\n}\n\n@keyframes emiShine{\n  from{left:-60%}\n  to{left:120%}\n}\n\n.emi-list li b{font-weight:900}\n\n.emi-list li:hover{\n  transform:translateY(-2px);\n  border-color:rgba(160,190,255,1);\n  box-shadow:0 16px 44px rgba(12,83,216,.14);\n}\n\n/* reveal animation (when card gets .in from existing JS) */\n.emi-card.in .emi-list li{animation:emiPop .55s ease forwards;}\n@keyframes emiPop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n\n.emi-card.in .emi-list li:nth-child(1){animation-delay:.04s}\n.emi-card.in .emi-list li:nth-child(2){animation-delay:.08s}\n.emi-card.in .emi-list li:nth-child(3){animation-delay:.12s}\n.emi-card.in .emi-list li:nth-child(4){animation-delay:.16s}\n.emi-card.in .emi-list li:nth-child(5){animation-delay:.20s}\n.emi-card.in .emi-list li:nth-child(6){animation-delay:.24s}\n.emi-card.in .emi-list li:nth-child(7){animation-delay:.28s}\n.emi-card.in .emi-list li:nth-child(8){animation-delay:.32s}\n.emi-card.in .emi-list li:nth-child(9){animation-delay:.36s}\n\n/* Single centered CTA */\n.emi-center-cta{display:flex;justify-content:center;margin-top:26px}\n.emi-big-cta{\n  display:inline-block;background:linear-gradient(90deg,#0c53d8,#3257db);\n  color:#fff;text-decoration:none;font-weight:800;border-radius:12px;\n  padding:12px 22px;box-shadow:0 12px 28px rgba(12,83,216,.22);\n  transition:transform .2s ease, box-shadow .2s ease\n}\n.emi-big-cta:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(12,83,216,.3)}\n\n/* ====== Responsive ====== */\n@media (max-width:1200px){ .emi-grid{grid-template-columns:repeat(3,minmax(0,1fr))} }\n@media (max-width:900px){ .emi-grid{grid-template-columns:repeat(2,minmax(0,1fr))} .emi-media img{height:160px} }\n@media (max-width:560px){\n  .emi-grid{grid-template-columns:1fr}\n  .emi-title{font-size:26px}\n  .emi-media img{height:150px}\n  .emi-list{gap:9px}\n  .emi-list li{font-size:13px;padding:10px 12px;border-radius:14px}\n}\n  .emi-card-link{\n    display:block;\n    text-decoration:none;\n    color:inherit;\n  }\n\n  .emi-card-link:hover{\n    text-decoration:none;\n  }\n\n  .emi-card{\n    cursor:pointer;\n  }\n",
+    "\n/* =============================== */\n/*  TRUSTED BY LEADING BRANDS      */\n/*  Ultra‑Premium Creative Design  */\n/* =============================== */\n.brands-premium{\n  position:relative;\n  padding:20px 0;\n  overflow:hidden;\n  /* existing code remains */\n  background:#ffffff !important;\n  background-image:none !important;\n}\n\n/* floating glow orbs */\n.brands-premium::before,\n.brands-premium::after{\n  content:\"\";\n  position:absolute;\n  width:380px;\n  height:380px;\n  border-radius:50%;\n  filter:blur(80px);\n  opacity:.35;\n  z-index:0;\n}\n.brands-premium::before{\n  left:-120px;\n  top:-120px;\n  /* background removed */\n}\n.brands-premium::after{\n  right:-140px;\n  bottom:-160px;\n  /* background removed */\n}\n\n.brands-head{\n  position:relative;\n  z-index:1;\n  text-align:center;\n  margin-bottom:18px;\n}\n\n.brands-title{\n  font-size:34px;\n  font-weight:900;\n  letter-spacing:-0.6px;\n  color:#0e1630;\n  display:inline-block;\n  position:relative;\n}\n\n.brands-title::after{\n  display:none !important;\n  content:none !important;\n}\n\n.brands-glow{\n  position:absolute;\n  left:50%;\n  top:50%;\n  transform:translate(-50%,-50%);\n  width:260px;\n  height:90px;\n  background:radial-gradient(circle, rgba(12,83,216,.35), transparent 70%);\n  filter:blur(22px);\n  z-index:-1;\n  animation:brandGlow 6s ease-in-out infinite;\n}\n\n@keyframes brandGlow{\n  0%,100%{transform:translate(-50%,-50%) scale(1)}\n  50%{transform:translate(-50%,-56%) scale(1.08)}\n}\n\n.brands-premium p{\n  position:relative;\n  z-index:1;\n  font-size:15px;\n  color:#33415c;\n  margin-bottom:42px;\n}\n\n/* client logos */\n.clients-slider{\n  position:relative;\n  z-index:1;\n}\n\n.client img{\n  height:62px;\n  transition:all .35s ease;\n  filter:grayscale(100%) opacity(.7);\n}\n\n.client img:hover{\n  filter:none;\n  opacity:1;\n  transform:scale(1.08);\n}\n\n/* mobile */\n@media(max-width:768px){\n  .brands-title{font-size:26px}\n  .client img{height:48px}\n}\n",
+    "\n  .brands-head{\n    position:relative;\n    text-align:center;\n    margin-bottom:1px;\n  }\n\n  .brands-title{\n    font-size:28px;\n    font-weight:900;\n    letter-spacing:-0.4px;\n    color:#0e1630;\n    display:inline-block;\n    position:relative;\n    z-index:2;\n  }\n\n  .brands-title::after{\n    display:none !important;\n    content:none !important;\n  }\n\n  .brands-glow{\n    position:absolute;\n    left:50%;\n    top:50%;\n    transform:translate(-50%,-50%);\n    width:240px;\n    height:80px;\n    background:radial-gradient(circle, rgba(12,83,216,.25), transparent 70%);\n    filter:blur(18px);\n    z-index:1;\n    animation:brandFloat 6s ease-in-out infinite;\n  }\n\n  @keyframes brandFloat{\n    0%,100%{transform:translate(-50%,-50%) scale(1)}\n    50%{transform:translate(-50%,-54%) scale(1.04)}\n  }\n\n  @media(max-width:768px){\n    .brands-title{font-size:22px}\n  }\n\n  .clients-slider {\n    overflow: hidden;\n    position: relative;\n    width: 100%;\n    height: 100px;\n    padding: 20px 0;\n  }\n  .clients-track {\n    display: flex;\n    width: max-content;\n    animation: scroll 35s linear infinite;\n  }\n  .client {\n    flex: 0 0 auto;\n    padding: 0 30px;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n  }\n  .client img {\n    height: 60px;\n    width: auto;\n    filter: none;\n    opacity: 1;\n    transition: all .3s ease;\n  }\n  .client img:hover {\n    transform: scale(1.05);\n  }\n  @keyframes scroll {\n    from { transform: translateX(0); }\n    to { transform: translateX(-50%); }\n  }\n\n  /* Responsive */\n  @media(max-width:768px){\n    .client img { height: 48px; }\n  }\n",
+    "\n  /* ===================================== */\n  /*  WHY CHOOSE US — CREATIVE (Scoped)     */\n  /*  Full-width • premium • animated       */\n  /* ===================================== */\n  /* Hide selected stats on mobile */\n  @media (max-width: 768px){\n    .wcu-desktop-only{\n      display: none !important;\n    }\n  }\n  #why-choose-us.wcu{\n    --brandA:#0c53d8;\n    --brandB:#3257db;\n    --ink:#0e1630;\n    --muted:#2a3342;\n    --cardBorder:rgba(210,224,255,.85);\n    --glass: rgba(255,255,255,.72);\n\n    padding:30px 0;\n    position:relative;\n    overflow:hidden;\n    isolation:isolate;\n    font-family:\"Inter\",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;\n\n    background:\n      radial-gradient(1200px 520px at 12% 6%, rgba(12,83,216,.16), transparent 62%),\n      radial-gradient(1000px 420px at 88% 18%, rgba(50,87,219,.12), transparent 60%),\n      linear-gradient(180deg,#ffffff 0%, #f6f9ff 100%);\n  }\n\n  /* animated mesh + subtle noise */\n  #why-choose-us.wcu::before{\n    content:\"\";\n    position:absolute;\n    inset:-1px;\n    z-index:0;\n    background:\n      radial-gradient(circle at 18% 10%, rgba(12,83,216,.14), transparent 36%),\n      radial-gradient(circle at 85% 14%, rgba(50,87,219,.12), transparent 42%),\n      radial-gradient(circle at 55% 92%, rgba(12,83,216,.08), transparent 44%),\n      linear-gradient(to right, rgba(12,83,216,.05) 1px, transparent 1px),\n      linear-gradient(to bottom, rgba(12,83,216,.045) 1px, transparent 1px);\n    background-size:auto, auto, auto, 58px 58px, 58px 58px;\n    opacity:.75;\n    pointer-events:none;\n    animation:wcuMesh 14s ease-in-out infinite;\n  }\n  @keyframes wcuMesh{\n    0%,100%{transform:translate3d(0,0,0) scale(1)}\n    50%{transform:translate3d(0,-10px,0) scale(1.01)}\n  }\n\n  /* animated orbs */\n  #why-choose-us .wcu-orbs{position:absolute; inset:0; z-index:0; pointer-events:none;}\n  #why-choose-us .wcu-orbs .orb{\n    position:absolute;\n    width:36vmax;\n    height:36vmax;\n    border-radius:999px;\n    filter:blur(18px);\n    opacity:.55;\n    mix-blend-mode:multiply;\n    background:radial-gradient(circle at 30% 30%, rgba(12,83,216,.24), rgba(50,87,219,.10) 42%, transparent 66%);\n    animation:wcuOrb 16s ease-in-out infinite;\n  }\n  #why-choose-us .wcu-orbs .o1{left:-18vmax; top:-18vmax; animation-duration:18s;}\n  #why-choose-us .wcu-orbs .o2{right:-20vmax; top:-10vmax; animation-duration:20s; opacity:.45;}\n  #why-choose-us .wcu-orbs .o3{left:-10vmax; bottom:-22vmax; animation-duration:22s; opacity:.42;}\n  #why-choose-us .wcu-orbs .o4{right:-18vmax; bottom:-24vmax; animation-duration:24s; opacity:.40;}\n  @keyframes wcuOrb{\n    0%,100%{transform:translate3d(0,0,0) scale(1)}\n    50%{transform:translate3d(18px,-22px,0) scale(1.05)}\n  }\n\n  /* full-width wrap */\n  #why-choose-us .wcu-wrap{\n    width:100%;\n    max-width:none;\n    margin:0 auto;\n    padding:0 34px;\n    position:relative;\n    z-index:1;\n  }\n\n  #why-choose-us .wcu-head{\n    text-align:center;\n    max-width:1020px;\n    margin:0 auto 28px;\n    opacity:0;\n    transform:translateY(14px);\n  }\n  #why-choose-us .wcu-kicker{\n    display:inline-flex;\n    align-items:center;\n    gap:10px;\n    font-size:12px;\n    font-weight:950;\n    letter-spacing:.18em;\n    text-transform:uppercase;\n    color:var(--brandA);\n    background:rgba(12,83,216,.08);\n    border:1px solid rgba(12,83,216,.18);\n    padding:10px 14px;\n    border-radius:999px;\n    box-shadow:0 12px 26px rgba(12,83,216,.12);\n  }\n  #why-choose-us .wcu-kicker::before{\n    content:\"\";\n    width:10px;\n    height:10px;\n    border-radius:999px;\n    background:linear-gradient(135deg,var(--brandA),var(--brandB));\n    box-shadow:0 10px 22px rgba(12,83,216,.25);\n    animation:wcuPulse 2.2s ease-in-out infinite;\n  }\n  @keyframes wcuPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}\n\n  #why-choose-us .wcu-title{\n    margin:12px 0 10px;\n    font-size:34px;\n    font-weight:950;\n    color:var(--ink);\n    line-height:1.12;\n    letter-spacing:-.015em;\n  }\n  #why-choose-us .wcu-title span{\n    background:linear-gradient(90deg,var(--brandA),var(--brandB));\n    -webkit-background-clip:text;\n    background-clip:text;\n    color:transparent;\n  }\n  #why-choose-us .wcu-title .alt{\n    color:var(--ink);\n    background:none;\n    -webkit-background-clip:initial;\n    background-clip:initial;\n  }\n  #why-choose-us .wcu-sub{margin:0;color:var(--muted);font-size:14.6px;line-height:1.8}\n\n  /* Stats row (matches current design) */\n  #why-choose-us .wcu-stats{\n    display:grid;\n    grid-template-columns:repeat(6, minmax(0,1fr));\n    gap:12px;\n    margin:18px auto 26px;\n    max-width:1180px;\n    padding:0 6px;\n    position:relative;\n    z-index:1;\n  }\n  #why-choose-us .wcu-stat{\n    background:rgba(255,255,255,.72);\n    backdrop-filter: blur(12px) saturate(145%);\n    border:1px solid rgba(210,224,255,.85);\n    border-radius:16px;\n    padding:12px 10px;\n    text-align:center;\n    box-shadow:0 16px 46px rgba(12,83,216,.10);\n    overflow:hidden;\n    position:relative;\n  }\n  #why-choose-us .wcu-stat::before{\n    content:\"\";\n    position:absolute;\n    inset:-1px;\n    border-radius:16px;\n    background:linear-gradient(135deg,rgba(12,83,216,.16),rgba(50,87,219,.10),transparent);\n    opacity:.35;\n    pointer-events:none;\n  }\n  #why-choose-us .wcu-num{\n    position:relative;\n    z-index:1;\n    font-weight:950;\n    font-size:22px;\n    line-height:1;\n    color:var(--ink);\n    letter-spacing:-.02em;\n  }\n  #why-choose-us .wcu-num .counter{font-weight:950;}\n  #why-choose-us .wcu-suf{margin-left:2px;color:var(--brandA);}\n  #why-choose-us .wcu-lbl{\n    position:relative;\n    z-index:1;\n    margin-top:8px;\n    font-size:12.5px;\n    line-height:1.25;\n    font-weight:850;\n    color:#2a3342;\n  }\n\n  @media (max-width:1200px){\n    #why-choose-us .wcu-stats{grid-template-columns:repeat(3, minmax(0,1fr));}\n  }\n  @media (max-width:768px){\n    #why-choose-us .wcu-stats{grid-template-columns:repeat(2, minmax(0,1fr)); margin:14px auto 18px;}\n    #why-choose-us .wcu-num{font-size:20px;}\n  }\n\n  #why-choose-us .wcu-grid{\n    display:grid;\n    grid-template-columns: 0.8fr 1.7fr;\n    gap:28px;\n    align-items:stretch;\n  }\n\n  /* Left media — floating premium frame */\n  #why-choose-us .wcu-frame{\n    position:relative;\n    height:100%;\n    min-height:300px;\n    max-height:340px;\n    border-radius:24px;\n    overflow:hidden;\n    border:1px solid rgba(230,235,252,.95);\n    background:\n      radial-gradient(900px 420px at 0% 100%, rgba(12,83,216,.18), transparent 60%),\n      linear-gradient(135deg, rgba(12,83,216,.10), rgba(50,87,219,.06));\n    box-shadow:0 34px 96px rgba(12,83,216,.18);\n    transform:none;\n    opacity:1;\n  }\n\n  #why-choose-us .wcu-frame::before{\n    content:\"\";\n    position:absolute;\n    inset:-2px;\n    border-radius:30px;\n    /* removed animated conic overlay */\n    background:none;\n    opacity:0;\n    pointer-events:none;\n    z-index:1;\n  }\n\n  #why-choose-us .wcu-frame img{\n    width:100%;height:100%;object-fit:cover;display:block;\n    filter:saturate(1.08) contrast(1.05);\n    transform:scale(1.04);\n    transition:transform .9s ease;\n  }\n  #why-choose-us .wcu-frame:hover img{transform:scale(1.08)}\n\n  #why-choose-us .wcu-frame::after{\n    content:\"\";\n    position:absolute;\n    inset:0;\n    background:\n      radial-gradient(900px 360px at 12% 88%, rgba(12,83,216,.34), transparent 62%),\n      linear-gradient(180deg, rgba(0,0,0,.06), rgba(0,0,0,.18));\n    pointer-events:none;\n    z-index:2;\n  }\n\n  #why-choose-us .wcu-badge{\n    position:absolute;\n    left:18px;\n    bottom:18px;\n    z-index:3;\n    background:var(--glass);\n    backdrop-filter: blur(12px) saturate(145%);\n    border:1px solid rgba(229,235,255,.95);\n    border-radius:18px;\n    padding:12px 14px;\n    box-shadow:0 24px 70px rgba(12,83,216,.22);\n  }\n  #why-choose-us .wcu-badge-title{font-weight:950;color:var(--ink);font-size:14px;}\n  #why-choose-us .wcu-badge-sub{margin-top:2px;color:#2a3342;font-size:12px;font-weight:850;opacity:.92;}\n\n  /* Right content */\n  /* Right side: pills + contact card (like footer CTA) */\n  #why-choose-us .wcu-content{display:block;}\n\n  #why-choose-us .wcu-right{\n    display:block;\n    width:100%;\n  }\n\n  #why-choose-us .wcu-right-left{\n    width:100%;\n    max-width:none;\n    background:rgba(255,255,255,.72);\n    backdrop-filter:blur(12px) saturate(145%);\n    border:1px solid rgba(210,224,255,.85);\n    border-radius:22px;\n    padding:18px;\n    box-shadow:0 20px 60px rgba(12,83,216,.10);\n    position:relative;\n    overflow:hidden;\n  }\n\n  #why-choose-us .wcu-right-left::before{\n    content:\"\";\n    position:absolute;\n    inset:-1px;\n    border-radius:22px;\n    background:linear-gradient(135deg,rgba(12,83,216,.22),rgba(50,87,219,.16),transparent);\n    opacity:.28;\n    pointer-events:none;\n  }\n\n  #why-choose-us .wcu-right-title{\n    margin:0 0 16px;\n    font-size:44px;\n    font-weight:950;\n    letter-spacing:-.02em;\n    color:#0e1630;\n    line-height:1.08;\n    position:relative;\n    z-index:1;\n  }\n  #why-choose-us .wcu-right-title span{\n    background:linear-gradient(90deg,var(--brandA),var(--brandB));\n    -webkit-background-clip:text;\n    background-clip:text;\n    color:transparent;\n  }\n\n  #why-choose-us .wcu-feature-grid{\n    list-style:none;\n    margin:0;\n    padding:0;\n    display:grid;\n    grid-template-columns:repeat(2, minmax(0,1fr));\n    gap:8px 22px;\n    position:relative;\n    z-index:1;\n  }\n\n  #why-choose-us .wcu-feature-grid li{\n    display:flex;\n    align-items:center;\n    gap:10px;\n    padding:10px 12px;        /* ↓ reduced padding */\n    border-radius:14px;       /* slightly tighter */\n    background:rgba(255,255,255,.92);\n    border:2px dashed rgba(198,214,255,.95);\n    box-shadow:\n      0 12px 30px rgba(12,83,216,.08),\n      inset 0 0 0 1px rgba(255,255,255,.75);\n    font-weight:600;\n    font-size:13px;\n    color:#0f172a;\n    line-height:1.4;          /* ↓ reduced line spacing */\n    transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;\n  }\n\n  #why-choose-us .wcu-feature-grid li i{\n    font-size:14px;\n    color:#0f172a;\n    width:22px;              /* ↓ reduced icon width */\n    min-width:22px;\n    display:inline-flex;\n    align-items:center;\n    justify-content:center;\n  }\n\n  #why-choose-us .wcu-feature-grid li:hover{\n    transform:translateY(-2px);\n    border-color:rgba(160,190,255,1);\n    box-shadow:\n      0 26px 60px rgba(12,83,216,.14),\n      inset 0 0 0 1px rgba(255,255,255,.82);\n  }\n\n  /* Contact card (right side) */\n  #why-choose-us .wcu-right-card{\n    display:flex;\n    align-items:stretch;\n  }\n\n  #why-choose-us .wcu-contact-card{\n    width:100%;\n    background:#fff;\n    border:1px solid rgba(210,224,255,.85);\n    border-radius:22px;\n    padding:22px 20px;\n    box-shadow:0 20px 60px rgba(12,83,216,.10);\n    display:flex;\n    flex-direction:column;\n    align-items:center;\n    justify-content:center;\n    text-align:center;\n    position:relative;\n    overflow:hidden;\n  }\n\n  #why-choose-us .wcu-contact-card::before{\n    content:\"\";\n    position:absolute;\n    inset:-1px;\n    border-radius:22px;\n    background:linear-gradient(135deg,rgba(12,83,216,.14),rgba(50,87,219,.10),transparent);\n    opacity:.45;\n    pointer-events:none;\n  }\n\n  #why-choose-us .wcu-contact-icon{\n    width:54px;\n    height:54px;\n    border-radius:16px;\n    display:grid;\n    place-items:center;\n    background:rgba(12,83,216,.08);\n    border:1px solid rgba(12,83,216,.18);\n    margin-bottom:12px;\n    position:relative;\n    z-index:1;\n  }\n  #why-choose-us .wcu-contact-icon i{font-size:22px;color:var(--brandA);}\n\n  #why-choose-us .wcu-contact-card h3{\n    margin:0 0 8px;\n    font-weight:950;\n    color:#0e1630;\n    position:relative;\n    z-index:1;\n  }\n\n  #why-choose-us .wcu-contact-card p{\n    margin:0 0 16px;\n    color:#2a3342;\n    line-height:1.7;\n    font-size:14px;\n    max-width:340px;\n    position:relative;\n    z-index:1;\n  }\n\n  #why-choose-us .wcu-actions{\n    width:100%;\n    display:flex;\n    flex-direction:column;\n    gap:12px;\n    position:relative;\n    z-index:1;\n  }\n\n  #why-choose-us .wcu-btn{\n    width:100%;\n    display:flex;\n    align-items:center;\n    justify-content:center;\n    gap:10px;\n    padding:12px 14px;\n    border-radius:14px;\n    text-decoration:none;\n    font-weight:900;\n    border:0;\n    transition:transform .2s ease, box-shadow .2s ease;\n  }\n\n  #why-choose-us .wcu-btn-call{\n    color:#fff;\n    background:linear-gradient(90deg,var(--brandA),var(--brandB));\n    box-shadow:0 14px 30px rgba(12,83,216,.22);\n  }\n\n  #why-choose-us .wcu-btn-wa{\n    color:#fff;\n    background:linear-gradient(90deg,#24b85b,#1aa34d);\n    box-shadow:0 14px 30px rgba(36,184,91,.18);\n  }\n\n  #why-choose-us .wcu-btn:hover{transform:translateY(-2px)}\n\n  /* Reveal */\n  @keyframes wcuUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}\n  #why-choose-us.in .wcu-head{animation:wcuUp .55s ease forwards;}\n  #why-choose-us.in .wcu-frame{animation:wcuUp .75s ease forwards;animation-delay:.08s}\n  #why-choose-us.in .wcu-card{animation:wcuUp .68s ease forwards;}\n  #why-choose-us.in .wcu-card:nth-child(1){animation-delay:.10s}\n  #why-choose-us.in .wcu-card:nth-child(2){animation-delay:.18s}\n  #why-choose-us.in .wcu-card:nth-child(3){animation-delay:.26s}\n  #why-choose-us.in .wcu-card:nth-child(4){animation-delay:.34s}\n  #why-choose-us.in .wcu-card:nth-child(5){animation-delay:.42s}\n  #why-choose-us.in .wcu-card:nth-child(6){animation-delay:.50s}\n\n  /* Responsive */\n  @media (max-width:1200px){#why-choose-us .wcu-wrap{padding:0 22px;}}\n  @media (max-width:992px){\n    #why-choose-us .wcu-grid{grid-template-columns:1fr;}\n    #why-choose-us .wcu-frame{min-height:300px;}\n    #why-choose-us .wcu-right{grid-template-columns:1fr;}\n  }\n  @media (max-width:640px){\n    #why-choose-us.wcu{padding:54px 0;}\n    #why-choose-us .wcu-title{font-size:26px;}\n    #why-choose-us .wcu-feature-grid{grid-template-columns:1fr;}\n    #why-choose-us .wcu-right-title{font-size:34px;}\n    #why-choose-us .wcu-wrap{padding:0 16px;}\n    #why-choose-us .wcu-frame{border-radius:18px;}\n  }\n\n  /* Reduce motion */\n  @media (prefers-reduced-motion: reduce){\n    #why-choose-us.wcu::before,\n    #why-choose-us .wcu-orbs .orb,\n    #why-choose-us .wcu-frame{animation:none;}\n  }\n",
+    "\n/* ============ Scope & Theme ============ */\n.faq-ultra {\n  width: 100%;\n  padding: 80px 0;\n  background: linear-gradient(180deg, #ffffff 0%, #f6f8ff 100%);\n  font-family: \"Inter\", \"Arial\", sans-serif;\n}\n\n.faq-ultra .faq-wrap {\n  max-width: 1200px;\n  margin: 0 auto;\n  padding: 0 18px;\n}\n\n.faq-head {\n  text-align: center;\n  margin-bottom: 40px;\n  opacity: 0;\n  transform: translateY(12px);\n}\n\n.faq-kicker {\n  display: inline-block;\n  font-size: 13px;\n  letter-spacing: 0.16em;\n  color: #0c53d8;\n  font-weight: 700;\n  text-transform: uppercase;\n}\n\n.faq-title {\n  margin: 6px 0 10px;\n  font-size: 34px;\n  font-weight: 800;\n  color: #0c53d8;\n}\n\n.faq-sub {\n  max-width: 760px;\n  margin: 0 auto;\n  color: #2a3342;\n  font-size: 15px;\n  line-height: 1.7;\n}\n\n/* Accordion cards */\n.faq-acc {\n  display: grid;\n  gap: 14px;\n}\n\n.faq-item {\n  position: relative;\n  border-radius: 18px;\n  background: #fff;\n  border: 1px solid #e6ebfc;\n  box-shadow: 0 10px 25px rgba(12, 83, 216, 0.06);\n  overflow: hidden;\n  transform: translateY(10px);\n  opacity: 0;\n  transition: all 0.3s ease;\n}\n\n/* Decorative gradient border */\n.faq-item::before {\n  content: \"\";\n  position: absolute;\n  inset: -1px;\n  border-radius: 18px;\n  background: linear-gradient(135deg, #0c53d8, #3257db, transparent);\n  opacity: 0.2;\n  z-index: 1;\n  pointer-events: none;\n}\n\n.faq-q {\n  width: 100%;\n  text-align: left;\n  background: transparent;\n  border: 0;\n  outline: 0;\n  cursor: pointer;\n  padding: 20px 60px 20px 20px;\n  font-size: 16px;\n  font-weight: 700;\n  color: #0c53d8;\n  display: flex;\n  align-items: center;\n  z-index: 2;\n  position: relative;\n}\n\n.q-text {\n  flex: 1;\n}\n\n.q-ico {\n  width: 28px;\n  height: 28px;\n  border-radius: 50%;\n  margin-left: 12px;\n  flex-shrink: 0;\n  background: linear-gradient(135deg, #0c53d8, #3257db);\n  position: relative;\n  box-shadow: 0 10px 20px rgba(12, 83, 216, 0.25);\n}\n\n.q-ico::before,\n.q-ico::after {\n  content: \"\";\n  position: absolute;\n  background: #fff;\n  left: 7px;\n  right: 7px;\n  height: 2px;\n  top: 13px;\n  border-radius: 2px;\n}\n\n.q-ico::after {\n  transform: rotate(90deg);\n  transition: transform 0.25s ease;\n}\n\n.faq-a {\n  height: 0;\n  overflow: hidden;\n  transition: height 0.35s ease;\n}\n\n.a-inner {\n  padding: 0 20px 18px;\n  color: #2a3342;\n  line-height: 1.8;\n  font-size: 15px;\n}\n\n/* Open state */\n.faq-item.open .faq-a {\n  height: auto;\n}\n\n.faq-item.open .q-ico::after {\n  transform: rotate(0deg);\n}\n\n/* Hover */\n.faq-item:hover {\n  box-shadow: 0 18px 44px rgba(12, 83, 216, 0.12);\n}\n\n/* Reveal animations */\n@keyframes faqFade {\n  from {\n    opacity: 0;\n    transform: translateY(14px);\n  }\n  to {\n    opacity: 1;\n    transform: none;\n  }\n}\n\n.faq-ultra.in .faq-head {\n  animation: faqFade 0.5s ease forwards;\n}\n\n.faq-ultra.in .faq-item {\n  animation: faqFade 0.6s ease forwards;\n}\n\n.faq-ultra.in .faq-item:nth-child(1) {\n  animation-delay: 0.05s;\n}\n\n.faq-ultra.in .faq-item:nth-child(2) {\n  animation-delay: 0.1s;\n}\n\n.faq-ultra.in .faq-item:nth-child(3) {\n  animation-delay: 0.15s;\n}\n\n.faq-ultra.in .faq-item:nth-child(4) {\n  animation-delay: 0.2s;\n}\n\n.faq-ultra.in .faq-item:nth-child(5) {\n  animation-delay: 0.25s;\n}\n\n/* Mobile */\n@media (max-width: 560px) {\n  .faq-title {\n    font-size: 26px;\n  }\n}\n",
+    "\n  /* ===== CTA: Full width premium strip (Scoped) ===== */\n  #cta-consult{\n    position:relative;\n    width:100%;\n    overflow:hidden;\n    padding:40px 0;\n    background:linear-gradient(135deg,#f8fbff 0%, #e9f2ff 40%, #dbe8ff 100%);\n    box-shadow: inset 0 8px 22px rgba(12,83,216,0.06);\n    font-family:\"Inter\",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;\n  }\n\n  #cta-consult .cta-bg .glow-circle{\n    position:absolute;\n    border-radius:50%;\n    filter:blur(80px);\n    opacity:.45;\n    animation:pulse 8s ease-in-out infinite alternate;\n  }\n  #cta-consult .g1{ width:420px; height:420px; background:#0c53d833; top:-100px; left:-100px; }\n  #cta-consult .g2{ width:360px; height:360px; background:#3257db44; bottom:-100px; right:-100px; animation-delay:2s; }\n\n  @keyframes pulse{\n    0%,100%{ transform:scale(1); opacity:.45; }\n    50%{ transform:scale(1.2); opacity:.7; }\n  }\n\n  #cta-consult .cta-container{ max-width:95%; margin:0 auto; padding:0 20px; position:relative; z-index:5; }\n  #cta-consult .cta-inner{\n    display:grid;\n    grid-template-columns: 1.1fr .9fr;\n    gap:40px;\n    align-items:center;\n    row-gap:16px;\n  }\n  @media (max-width:992px){\n    #cta-consult .cta-inner{ grid-template-columns:1fr; text-align:center; }\n  }\n\n  #cta-consult .cta-heading{\n    font-size:32px;\n    font-weight:900;\n    color:#0e1630;\n    margin:0 0 14px;\n    line-height:1.2;\n  }\n  #cta-consult .cta-heading span{\n    background:linear-gradient(90deg,#0c53d8,#3257db);\n    -webkit-background-clip:text;\n    background-clip:text;\n    color:transparent;\n  }\n\n  #cta-consult .cta-feature-list{\n    list-style:none;\n    padding:0;\n    margin:0;\n    display:grid;\n    grid-template-columns:repeat(2, minmax(0,1fr));\n    gap:10px 14px;\n  }\n  #cta-consult .cta-feature-list li{\n    font-size:13px;\n    font-weight:600;\n    display:flex;\n    align-items:center;\n    gap:10px;\n    background:#fff;\n    border:1px dashed #dbe6ff;\n    padding:8px 12px;\n    border-radius:12px;\n    box-shadow:0 8px 18px rgba(12,83,216,0.06);\n  }\n  #cta-consult .cta-feature-list i{ color:#0c53d8; }\n\n  @media (max-width:992px){\n    #cta-consult .cta-feature-list{ grid-template-columns:1fr; }\n    #cta-consult .cta-feature-list li{ justify-content:center; }\n  }\n\n  #cta-consult .cta-glass{\n    border-radius:20px;\n    padding:28px 22px;\n    background:rgba(255,255,255,0.75);\n    backdrop-filter: blur(10px) saturate(120%);\n    box-shadow:0 24px 64px rgba(12,83,216,.15);\n    text-align:center;\n    border:1px solid #e5ebff;\n  }\n\n  #cta-consult .cta-icon{\n    font-size:34px;\n    color:#0c53d8;\n    margin-bottom:12px;\n    animation:float 3s ease-in-out infinite;\n  }\n  @keyframes float{\n    0%,100%{ transform:translateY(0); }\n    50%{ transform:translateY(-10px); }\n  }\n\n  #cta-consult .cta-glass h3{\n    font-size:20px;\n    font-weight:900;\n    color:#0e1630;\n    margin:0 0 8px;\n  }\n  #cta-consult .cta-glass p{\n    font-size:14px;\n    color:#2a3342;\n    margin:0 0 12px;\n  }\n\n  #cta-consult .cta-buttons{\n    display:flex;\n    flex-direction:column;\n    gap:12px;\n    align-items:center;\n    margin-top:10px;\n  }\n\n  #cta-consult .cta-btn{\n    display:inline-flex;\n    align-items:center;\n    justify-content:center;\n    gap:10px;\n    padding:10px 22px;\n    border-radius:14px;\n    font-weight:800;\n    text-decoration:none;\n    width:100%;\n    max-width:250px;\n    transition:all .3s ease;\n  }\n  #cta-consult .call-btn{\n    background:linear-gradient(135deg,#0c53d8,#3257db);\n    color:#fff;\n    box-shadow:0 8px 22px rgba(12,83,216,.3);\n  }\n  #cta-consult .whatsapp-btn{\n    background:linear-gradient(135deg,#28a71a,#28a71a);\n    color:#fff;\n    box-shadow:0 8px 22px rgba(37,211,102,.35);\n  }\n  #cta-consult .cta-btn:hover{\n    transform:translateY(-2px);\n    filter:brightness(1.05);\n    color:#fff;\n  }\n  #cta-consult .cta-btn i{ font-size:18px; }\n",
+    "\n/* ---------- Section ---------- */\n#cta-consult.cta-premium{\n  width:100%;\n  position:relative;\n  padding:20px 0;\n  background:linear-gradient(180deg,#f7f9ff 0%, #eef3ff 100%);\n  overflow:hidden;\n  font-family:\"Arial\",sans-serif;\n}\n\n/* Background ornaments (pure CSS) */\n.cta-bg{position:absolute;pointer-events:none;opacity:.6;filter:blur(0.2px)}\n.ring{\n  width:520px;height:520px;border-radius:50%;\n  background:radial-gradient(closest-side, rgba(12,83,216,.18), transparent 70%);\n  animation:floatRing 14s ease-in-out infinite;\n}\n.ring-1{right:-140px;top:-120px}\n.ring-2{left:-180px;bottom:-160px;animation-delay:2s}\n.blob{\n  width:420px;height:420px;border-radius:50%;\n  background:radial-gradient(circle at 30% 30%, rgba(50,87,219,.22), rgba(12,83,216,.08) 40%, transparent 60%);\n  animation:floatBlob 16s ease-in-out infinite;\n}\n.blob-1{left:8%;top:6%}\n.blob-2{right:10%;bottom:8%;animation-delay:3s}\n\n@keyframes floatRing{0%,100%{transform:translateY(0)}50%{transform:translateY(14px)}}\n@keyframes floatBlob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}\n\n/* ---------- Container ---------- */\n.cta-wrap{max-width:1150px;margin:0 auto;padding:0 18px}\n\n/* ---------- Card ---------- */\n.cta-card{\n  position:relative;isolation:isolate;\n  border-radius:22px;\n  border:1px solid #e5ebff;\n  background:rgba(255,255,255,.72);\n  backdrop-filter:saturate(120%) blur(6px);\n  box-shadow:0 24px 60px rgba(12,83,216,.12);\n}\n.cta-card::before{\n  /* fine gradient border */\n  content:\"\"; position:absolute; inset:0; border-radius:22px; padding:1px;\n  background:linear-gradient(135deg,#0c53d8,#3257db,#0c53d8);\n  -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);\n          mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);\n  -webkit-mask-composite:xor; mask-composite:exclude; opacity:.18; pointer-events:none;\n}\n.cta-copy{padding:40px 28px;text-align:center}\n.cta-kicker{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;\n  color:#0c53d8;font-weight:800;margin-bottom:6px}\n.cta-title{margin:8px 0 10px;font-size:36px;line-height:1.15;font-weight:900;color:#0e1630}\n.cta-title span{color:#0c53d8}\n.cta-desc{max-width:840px;margin:0 auto 18px;color:#2a3342;font-size:15px;line-height:1.8}\n\n/* ---------- Actions ---------- */\n.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:6px}\n.btn-call,.btn-wa{\n  display:inline-flex;align-items:center;gap:10px;\n  padding:12px 18px;border-radius:999px;font-weight:800;text-decoration:none;\n  transition:transform .2s ease, box-shadow .2s ease;\n}\n.btn-call{\n  background:#0c53d8;color:#fff;\n  box-shadow:0 14px 28px rgba(12,83,216,.22);\n}\n.btn-call:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(12,83,216,.28)}\n.btn-wa{\n  background:linear-gradient(135deg,#25D366,#128C7E);color:#fff;\n  box-shadow:0 14px 28px rgba(37,211,102,.22);\n}\n.btn-wa:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(37,211,102,.28)}\n\n/* ---------- Entrance animation ---------- */\n#cta-consult .cta-card{opacity:0;transform:translateY(14px)}\n#cta-consult.in .cta-card{animation:ctaIn .6s ease forwards}\n@keyframes ctaIn{to{opacity:1;transform:none}}\n\n/* ---------- Responsive ---------- */\n@media (max-width:992px){ .cta-title{font-size:30px} }\n@media (max-width:560px){\n  .cta-title{font-size:26px}\n  .cta-copy{padding:30px 18px}\n}\n",
+    "\n  #whatsapp-float {\n    position: fixed;\n    bottom: 80px;   /* Desktop view */\n    right: 20px;\n    z-index: 9999;\n  }\n\n  /* Mobile view adjustment */\n  @media (max-width: 768px) {\n    #whatsapp-float {\n      bottom: 134px;\n      right: 4px;\n    }\n  }\n",
+    "\n/* ===== MOBILE EMI LOCKER PREMIUM SIDE MENU (FIXED) ===== */\n\n.premium-mobile-menu{\n  width:100vw!important;\n  max-width:100vw!important;\n  background:linear-gradient(180deg,#f9fbff,#eef3ff);\n  border-right:1px solid rgba(15,45,90,.08);\n  overflow-y:auto;\n}\n\n/* Header */\n.premium-menu-header{\n  padding:16px!important;\n  border-bottom:1px solid rgba(0,0,0,.06);\n}\n.premium-menu-header .btn-close{\n  background:#eef2ff;\n  border-radius:50%;\n  padding:8px;\n}\n\n/* Body */\n.premium-menu-body{\n  padding:16px!important;\n}\n\n/* Profile Card */\n.premium-menu-body .profile-box{\n  background:#ffffff;\n  border-radius:20px;\n  padding:16px;\n  box-shadow:0 20px 45px rgba(15,45,90,.08);\n}\n.premium-menu-body .profile-box img{\n  width:96px;\n  height:96px;\n  border-radius:50%;\n  border:3px solid #e6ecff;\n}\n.premium-menu-body .profile-box h5{\n  margin-top:10px;\n  font-size:20px;\n  font-weight:900;\n  color:#081a3a;\n}\n\n/* Connect Box */\n\n/* MENU LIST FIX (NO CUTTING / NO OVERFLOW) */\n.premium-menu-body .phoneurlbox{\n  margin-top:18px;\n}\n.premium-menu-body .phoneurlbox .nav-item{\n  margin-bottom:10px;\n}\n.premium-menu-body .phoneurlbox .nav-link{\n  display:flex;\n  align-items:center;\n  justify-content:space-between;\n  background:#ffffff;\n  border-radius:10px;\n  padding:10px 16px;\n  box-shadow:0 14px 36px rgba(15,45,90,.06);\n}\n.premium-menu-body .phoneurlbox .nav-link span{\n  font-weight:800;\n  font-size:15px;\n  color:#081a3a;\n  white-space:normal;\n}\n.premium-menu-body .phoneurlbox img.urlicon{\n  width:22px;\n  opacity:.55;\n}\n.premium-menu-body .phoneurlbox .arrow-icon-set{\n  width:14px;\n  opacity:.6;\n}\n\n/* Section separation */\n.premium-menu-body ul.navbar-nav{\n  margin-bottom:22px;\n}\n\n/* Footer */\n.premium-menu-body .copyrightfooter{\n  margin-top:24px;\n  text-align:center;\n  font-size:12px;\n  font-weight:700;\n  color:#475569;\n}\n\n/* MOBILE FIXES */\n@media (max-width:480px){\n  .premium-mobile-menu{\n    width:100vw!important;\n    max-width:100vw!important;\n  }\n  .premium-menu-body{\n    padding:14px!important;\n  }\n}\n",
+    "\n/* ---------- Premium Center Modal (scoped) ---------- */\n#aditya-premium2-backdrop{\n  position:fixed; inset:0; background:rgba(6,18,48,0.45); backdrop-filter: blur(6px) saturate(120%);\n  display:none; align-items:center; justify-content:center; z-index:999999;\n}\n#aditya-premium2-backdrop.show{ display:flex; animation:ap-fade .36s ease-out; }\n\n@keyframes ap-fade { from {opacity:0; transform:translateY(10px)} to {opacity:1; transform:translateY(0)} }\n\n/* Modal card */\n#aditya-premium2 {\n  width:920px; max-width:94vw; border-radius:18px; overflow:hidden;\n  display:grid; grid-template-columns:420px 1fr; gap:0; box-shadow: 0 30px 80px rgba(8,25,70,0.36);\n  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,252,255,0.98));\n  border: 1px solid rgba(255,255,255,0.12);\n  transform-origin:center center;\n}\n\n/* Left visual panel */\n#aditya-premium2 .left {\n  background: linear-gradient(170deg,#071a45 0%, #0b5bd8 100%);\n  color:#fff; padding:24px; display:flex; flex-direction:column; justify-content:center; gap:12px;\n  position:relative; overflow:hidden;\n}\n#aditya-premium2 .left .logo { display:flex; gap:10px; align-items:center; }\n#aditya-premium2 .left .logo .dot { width:44px; height:44px; border-radius:8px; background:rgba(255,255,255,0.12); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; }\n#aditya-premium2 .left h3{ margin:0; font-size:20px; letter-spacing:0.2px; }\n#aditya-premium2 .left p{ margin:0; color:rgba(255,255,255,0.92); opacity:0.95; font-size:13px; line-height:1.35; }\n\n/* Left image */\n#aditya-premium2 .left .illustration{\n  position:absolute; right:-10px; bottom:-8px; width:260px; opacity:0.16; pointer-events:none;\n}\n#aditya-premium2 .left .ill-img{\n  width:260px; height:auto; object-fit:contain; display:block; filter: drop-shadow(0 14px 40px rgba(2,6,23,0.18));\n}\n\n/* Right form panel */\n#aditya-premium2 .right { padding:20px 22px; display:flex; flex-direction:column; gap:10px; position:relative; }\n#aditya-premium2 .hdr { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }\n#aditya-premium2 .hdr h4{ margin:0; font-size:18px; color:#071a45; letter-spacing:0.2px; }\n#aditya-premium2 .hdr p{ margin:0; color:#6b7280; font-size:13px; }\n\n.close2 { position:absolute; right:14px; top:12px; border:0; background:transparent; font-size:20px; color:#334155; cursor:pointer; padding:6px; border-radius:8px; }\n.close2:hover{ background:rgba(10,20,48,0.04); }\n\n/* form inputs */\n.ap-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }\n.ap-field{ display:flex; flex-direction:column; gap:6px; }\n.ap-field label{ font-size:12px; color:#475569; font-weight:700; letter-spacing:0.2px; }\n.ap-field input, .ap-field textarea, .ap-select {\n  padding:11px 12px; border-radius:10px; border:1px solid rgba(15,45,90,0.06);\n  font-size:14px; outline:none; background:#fff;\n  box-shadow: 0 8px 22px rgba(15,45,90,0.03);\n}\n.ap-field input:focus, .ap-field textarea:focus, .ap-select:focus { box-shadow: 0 14px 40px rgba(11,78,215,0.08); border-color: rgba(11,78,215,0.18); }\n\n.ap-field textarea{ min-height:84px; resize:vertical; }\n\n.select-inline{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:6px; }\n\n/* actions */\n.actions { display:flex; gap:10px; align-items:center; margin-top:6px; }\n.btn2 { padding:12px 14px; border-radius:12px; font-weight:800; cursor:pointer; border:0; }\n.btn-primary2 { background: linear-gradient(90deg,#0b63df,#0f6ee6); color:#fff; box-shadow: 0 18px 48px rgba(11,78,215,0.12); }\n.btn-light2 { background:transparent; color:#0b63df; border:1px solid rgba(11,78,215,0.08); min-width:110px; }\n\n/* small footer note */\n.ap-note{ font-size:12px; color:#64748b; margin-top:6px; }\n\n/* success screen */\n.ap-success { display:none; padding:22px; text-align:center; }\n.ap-success.show { display:block; }\n\n/* small responsive */\n@media (max-width:880px){\n  #aditya-premium2 { width:96vw; grid-template-columns:1fr; border-radius:14px; }\n  #aditya-premium2 .left{ padding:18px; min-height:120px; display:flex; align-items:flex-start; }\n  #aditya-premium2 .left .illustration{ position:absolute; right:6px; bottom:6px; width:160px; opacity:0.12; }\n  #aditya-premium2 .right{ padding:16px; }\n  .ap-row{ grid-template-columns:1fr; }\n  .select-inline{ grid-template-columns:1fr; }\n  #aditya-premium2 .left {\n    display: none;\n}\n  div#aditya-premium2 {\n        height: 85vh;\n        overflow: auto;\n        padding: 15px 0;\n        margin-top: 20px;\n}\n}\n  #aditya-premium2 .left {\n    background-image: url(https://mobileemilocker.com/images/aditya-crm-ads-image.svg) !important;\n    background-size: cover;\n  }\n",
+    "\n/* PREMIUM INSTAGRAM VIEW PROFILE BUTTON */\n#video-gallery .ig-view-profile{\n  position:absolute;\n  top:12px;\n  right:12px;\n  z-index:6;\n\n  display:flex;\n  align-items:center;\n  gap:8px;\n\n  padding:8px 14px;\n  font-size:12px;\n  font-weight:800;\n  letter-spacing:.2px;\n\n  color:#fff;\n  text-decoration:none;\n\n  background:linear-gradient(135deg,#fd5949,#d6249f,#285AEB);\n  border-radius:999px;\n\n  box-shadow:\n    0 10px 24px rgba(214,36,159,.35),\n    inset 0 0 0 1px rgba(255,255,255,.35);\n\n  backdrop-filter:blur(6px);\n  transition:all .25s ease;\n}\n\n#video-gallery .ig-view-profile i{\n  font-size:14px;\n}\n\n#video-gallery .ig-view-profile:hover{\n  transform:translateY(-2px) scale(1.04);\n  box-shadow:\n    0 16px 36px rgba(214,36,159,.45),\n    inset 0 0 0 1px rgba(255,255,255,.6);\n}"
+  ]
+}

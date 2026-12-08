@@ -1,0 +1,2224 @@
+{
+  "title": "Aditya CRM — Contact & Demo Request",
+  "links": [
+    { "href": "/css/bootstrap.min.css", "rel": "stylesheet" },
+    { "href": "/css/plugin.min.css", "rel": "stylesheet" },
+    { "href": "/css/style.css?v=1", "rel": "stylesheet" },
+    { "href": "/css/responsive.css", "rel": "stylesheet" },
+    { "href": "/css/darkmode.css", "rel": "stylesheet" },
+    {
+      "href": "/images/aditya-crm-logo.png",
+      "rel": "icon",
+      "type": "image/png"
+    },
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap",
+      "rel": "stylesheet"
+    }
+  ],
+  "meta": [
+    { "charset": "utf-8" },
+    {
+      "name": "description",
+      "content": "Contact Aditya CRM for CRM, ERP, HRMS, custom modules, partnerships and careers. Quick response by the sales & support team."
+    },
+    { "name": "viewport", "content": "width=device-width, initial-scale=1" },
+    { "name": "theme-color", "content": "#0b2547" }
+  ],
+  "scripts": [
+    {
+      "code": "\n  (function(){\n    const $ = (s,root=document)=>root.querySelector(s);\n    const $$ = (s,root=document)=>[...root.querySelectorAll(s)];\n\n    const form = $('#contactForm');\n    const statusEl = $('#formStatus');\n    const overlay = $('#overlay');\n    const toast = $('#toast');\n\n    const blocks = {\n      crm: $('#crm-block'),\n      legal: $('#legal-block'),\n      career: $('#career-block'),\n      partnership: $('#partnership-block'),\n      other: $('#other-block'),\n    };\n\n    const purpose = $('#purpose');\n    const cvInput = $('#cv');\n\n    function showBlock(key){\n      Object.values(blocks).forEach(b=>b.style.display='none');\n      if(blocks[key]) blocks[key].style.display='block';\n    }\n\n    purpose.addEventListener('change', e=>{\n      showBlock(e.target.value);\n      statusEl.textContent = 'Ready';\n    });\n\n    // CV limit\n    if(cvInput){\n      cvInput.addEventListener('change', ()=>{\n        const f = cvInput.files[0];\n        if(!f) return;\n        if(f.size > 5*1024*1024){\n          alert('CV size exceeds 5MB. Please upload a smaller file.');\n          cvInput.value = '';\n        }\n      });\n    }\n\n    // Reset\n    $('#formReset').addEventListener('click', ()=>{\n      showBlock(null);\n      statusEl.textContent = 'Ready';\n    });\n\n    function toastMsg(msg, ok=false){\n      toast.textContent = msg;\n      toast.style.background = ok ? '#0c2a55' : '#0f1b36';\n      toast.classList.add('show');\n      setTimeout(()=>toast.classList.remove('show'), 2200);\n    }\n\n    form.addEventListener('submit', (e)=>{\n      e.preventDefault();\n\n      // basic validations\n      const name = $('#name').value.trim();\n      const phone = $('#phone').value.trim();\n      const email = $('#email').value.trim();\n      const purposeVal = purpose.value.trim();\n      const emailOk = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);\n      const phoneOk = /^[0-9+\\-\\s]{7,16}$/.test(phone);\n\n      if(!name || !phoneOk || !emailOk || !purposeVal){\n        statusEl.textContent = 'Please fix the highlighted fields';\n        toastMsg('Please fill valid Name, Phone, Email & Purpose');\n        return;\n      }\n\n      // Build payload (demo)\n      const fd = new FormData(form);\n      fd.append('timestamp', new Date().toISOString());\n\n      // Debug log (replace with fetch)\n      for(const [k,v] of fd.entries()){ console.log(k, v); }\n\n      statusEl.textContent = 'Submitting...';\n\n      // Simulate server\n      setTimeout(()=>{\n        statusEl.textContent = 'Submitted';\n        overlay.classList.add('show');\n        overlay.setAttribute('aria-hidden','false');\n        toastMsg('Request submitted successfully ✅', true);\n        form.reset(); showBlock(null);\n\n        setTimeout(()=>{ overlay.classList.remove('show'); overlay.setAttribute('aria-hidden','true'); }, 2800);\n      }, 700);\n    });\n  })();\n  "
+    },
+    {
+      "code": "\nconst emiSlides = document.querySelectorAll('.emi-creative-slider .emi-slide');\nlet i3 = 0;\nfunction showSlide3(n){\n  emiSlides.forEach(s=>s.classList.remove('active'));\n  emiSlides[n].classList.add('active');\n}\ndocument.querySelector('.emi-creative-slider .next').addEventListener('click',()=>{\n  i3=(i3+1)%emiSlides.length; showSlide3(i3);\n});\ndocument.querySelector('.emi-creative-slider .prev').addEventListener('click',()=>{\n  i3=(i3-1+emiSlides.length)%emiSlides.length; showSlide3(i3);\n});\nsetInterval(()=>{i3=(i3+1)%emiSlides.length;showSlide3(i3);},7000);\n"
+    }
+  ],
+  "nodes": [
+    "\n",
+    ["react-header", {}, []],
+    "\n",
+    "\n",
+    [
+      "section",
+      { "class": "hero", "role": "banner", "aria-label": "Contact Aditya CRM" },
+      [
+        "\n",
+        ["div", { "class": "bg", "aria-hidden": "true" }, []],
+        "\n",
+        [
+          "div",
+          { "class": "hero-inner" },
+          [
+            "\n",
+            [
+              "span",
+              { "class": "eyebrow" },
+              [
+                "\n",
+                [
+                  "svg",
+                  {
+                    "width": "18",
+                    "height": "18",
+                    "viewbox": "0 0 24 24",
+                    "fill": "none",
+                    "aria-hidden": "true"
+                  },
+                  [
+                    [
+                      "path",
+                      {
+                        "d": "M3 12h18M12 3v18",
+                        "stroke": "#fff",
+                        "stroke-width": "2",
+                        "stroke-linecap": "round"
+                      },
+                      []
+                    ]
+                  ]
+                ],
+                "\n        Talk to our team\n      "
+              ]
+            ],
+            "\n",
+            [
+              "h1",
+              { "style": "\n    color: #ffffff;\n" },
+              ["Request a Demo / Contact Sales"]
+            ],
+            "\n",
+            [
+              "p",
+              {},
+              ["Enterprise-grade CRM · ERP · HRMS · Custom Development"]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    [
+      "div",
+      { "class": "wrap" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "layout" },
+          [
+            "\n",
+            "\n",
+            [
+              "section",
+              { "class": "card", "aria-labelledby": "form-title" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "head" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "marker" },
+                      [
+                        "\n",
+                        [
+                          "svg",
+                          {
+                            "width": "18",
+                            "height": "18",
+                            "viewbox": "0 0 24 24",
+                            "fill": "none",
+                            "aria-hidden": "true"
+                          },
+                          [
+                            [
+                              "path",
+                              {
+                                "d": "M21 10v6a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-6",
+                                "stroke": "currentColor",
+                                "stroke-width": "1.8",
+                                "stroke-linecap": "round"
+                              },
+                              []
+                            ],
+                            [
+                              "path",
+                              {
+                                "d": "M3 7l9 6 9-6",
+                                "stroke": "currentColor",
+                                "stroke-width": "1.8",
+                                "stroke-linecap": "round"
+                              },
+                              []
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h2", { "id": "form-title" }, ["Request a Demo"]],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "p",
+                  { "class": "sub" },
+                  [
+                    "Fill the form — we’ll log your request and connect you quickly."
+                  ]
+                ],
+                "\n",
+                [
+                  "form",
+                  {
+                    "id": "contactForm",
+                    "enctype": "multipart/form-data",
+                    "novalidate": ""
+                  },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "grid-2" },
+                      [
+                        "\n",
+                        [
+                          "label",
+                          { "class": "field" },
+                          [
+                            "\n",
+                            ["span", { "class": "label" }, ["Full Name *"]],
+                            "\n",
+                            [
+                              "input",
+                              {
+                                "class": "input",
+                                "type": "text",
+                                "name": "name",
+                                "id": "name",
+                                "placeholder": "Your name",
+                                "required": ""
+                              },
+                              []
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "label",
+                          { "class": "field" },
+                          [
+                            "\n",
+                            ["span", { "class": "label" }, ["Mobile Number *"]],
+                            "\n",
+                            [
+                              "input",
+                              {
+                                "class": "input",
+                                "type": "tel",
+                                "name": "phone",
+                                "id": "phone",
+                                "placeholder": "+91 98XXXXXX",
+                                "required": ""
+                              },
+                              []
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "label",
+                          { "class": "field" },
+                          [
+                            "\n",
+                            ["span", { "class": "label" }, ["Email Address *"]],
+                            "\n",
+                            [
+                              "input",
+                              {
+                                "class": "input",
+                                "type": "email",
+                                "name": "email",
+                                "id": "email",
+                                "placeholder": "name@company.com",
+                                "required": ""
+                              },
+                              []
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "label",
+                          { "class": "field" },
+                          [
+                            "\n",
+                            [
+                              "span",
+                              { "class": "label" },
+                              ["Select Country *"]
+                            ],
+                            "\n",
+                            [
+                              "select",
+                              {
+                                "class": "select",
+                                "name": "country",
+                                "id": "countrySelect",
+                                "required": ""
+                              },
+                              [
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "" },
+                                  ["-- Select Country --"]
+                                ],
+                                "\n",
+                                "\n",
+                                ["option", { "value": "India" }, ["India"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "United States" },
+                                  ["United States"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "United Kingdom" },
+                                  ["United Kingdom"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Singapore" },
+                                  ["Singapore"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "United Arab Emirates" },
+                                  ["United Arab Emirates"]
+                                ],
+                                "\n",
+                                ["option", { "disabled": "" }, ["──────────"]],
+                                "\n",
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Afghanistan" },
+                                  ["Afghanistan"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Albania" }, ["Albania"]],
+                                "\n",
+                                ["option", { "value": "Algeria" }, ["Algeria"]],
+                                "\n",
+                                ["option", { "value": "Andorra" }, ["Andorra"]],
+                                "\n",
+                                ["option", { "value": "Angola" }, ["Angola"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Antigua and Barbuda" },
+                                  ["Antigua and Barbuda"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Argentina" },
+                                  ["Argentina"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Armenia" }, ["Armenia"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Australia" },
+                                  ["Australia"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Austria" }, ["Austria"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Azerbaijan" },
+                                  ["Azerbaijan"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Bahamas" }, ["Bahamas"]],
+                                "\n",
+                                ["option", { "value": "Bahrain" }, ["Bahrain"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Bangladesh" },
+                                  ["Bangladesh"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Barbados" },
+                                  ["Barbados"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Belarus" }, ["Belarus"]],
+                                "\n",
+                                ["option", { "value": "Belgium" }, ["Belgium"]],
+                                "\n",
+                                ["option", { "value": "Belize" }, ["Belize"]],
+                                "\n",
+                                ["option", { "value": "Benin" }, ["Benin"]],
+                                "\n",
+                                ["option", { "value": "Bhutan" }, ["Bhutan"]],
+                                "\n",
+                                ["option", { "value": "Bolivia" }, ["Bolivia"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Bosnia and Herzegovina" },
+                                  ["Bosnia and Herzegovina"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Botswana" },
+                                  ["Botswana"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Brazil" }, ["Brazil"]],
+                                "\n",
+                                ["option", { "value": "Brunei" }, ["Brunei"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Bulgaria" },
+                                  ["Bulgaria"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Burkina Faso" },
+                                  ["Burkina Faso"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Burundi" }, ["Burundi"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Cabo Verde" },
+                                  ["Cabo Verde"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Cambodia" },
+                                  ["Cambodia"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Cameroon" },
+                                  ["Cameroon"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Canada" }, ["Canada"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Central African Republic" },
+                                  ["Central African Republic"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Chad" }, ["Chad"]],
+                                "\n",
+                                ["option", { "value": "Chile" }, ["Chile"]],
+                                "\n",
+                                ["option", { "value": "China" }, ["China"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Colombia" },
+                                  ["Colombia"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Comoros" }, ["Comoros"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Costa Rica" },
+                                  ["Costa Rica"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Croatia" }, ["Croatia"]],
+                                "\n",
+                                ["option", { "value": "Cuba" }, ["Cuba"]],
+                                "\n",
+                                ["option", { "value": "Cyprus" }, ["Cyprus"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Czech Republic" },
+                                  ["Czech Republic"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  {
+                                    "value": "Democratic Republic of the Congo"
+                                  },
+                                  ["Democratic Republic of the Congo"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Denmark" }, ["Denmark"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Djibouti" },
+                                  ["Djibouti"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Dominica" },
+                                  ["Dominica"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Dominican Republic" },
+                                  ["Dominican Republic"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Ecuador" }, ["Ecuador"]],
+                                "\n",
+                                ["option", { "value": "Egypt" }, ["Egypt"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "El Salvador" },
+                                  ["El Salvador"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Equatorial Guinea" },
+                                  ["Equatorial Guinea"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Eritrea" }, ["Eritrea"]],
+                                "\n",
+                                ["option", { "value": "Estonia" }, ["Estonia"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Eswatini" },
+                                  ["Eswatini"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Ethiopia" },
+                                  ["Ethiopia"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Fiji" }, ["Fiji"]],
+                                "\n",
+                                ["option", { "value": "Finland" }, ["Finland"]],
+                                "\n",
+                                ["option", { "value": "France" }, ["France"]],
+                                "\n",
+                                ["option", { "value": "Gabon" }, ["Gabon"]],
+                                "\n",
+                                ["option", { "value": "Gambia" }, ["Gambia"]],
+                                "\n",
+                                ["option", { "value": "Georgia" }, ["Georgia"]],
+                                "\n",
+                                ["option", { "value": "Germany" }, ["Germany"]],
+                                "\n",
+                                ["option", { "value": "Ghana" }, ["Ghana"]],
+                                "\n",
+                                ["option", { "value": "Greece" }, ["Greece"]],
+                                "\n",
+                                ["option", { "value": "Grenada" }, ["Grenada"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Guatemala" },
+                                  ["Guatemala"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Guinea" }, ["Guinea"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Guinea-Bissau" },
+                                  ["Guinea-Bissau"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Guyana" }, ["Guyana"]],
+                                "\n",
+                                ["option", { "value": "Haiti" }, ["Haiti"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Honduras" },
+                                  ["Honduras"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Hungary" }, ["Hungary"]],
+                                "\n",
+                                ["option", { "value": "Iceland" }, ["Iceland"]],
+                                "\n",
+                                ["option", { "value": "India" }, ["India"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Indonesia" },
+                                  ["Indonesia"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Iran" }, ["Iran"]],
+                                "\n",
+                                ["option", { "value": "Iraq" }, ["Iraq"]],
+                                "\n",
+                                ["option", { "value": "Ireland" }, ["Ireland"]],
+                                "\n",
+                                ["option", { "value": "Israel" }, ["Israel"]],
+                                "\n",
+                                ["option", { "value": "Italy" }, ["Italy"]],
+                                "\n",
+                                ["option", { "value": "Jamaica" }, ["Jamaica"]],
+                                "\n",
+                                ["option", { "value": "Japan" }, ["Japan"]],
+                                "\n",
+                                ["option", { "value": "Jordan" }, ["Jordan"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Kazakhstan" },
+                                  ["Kazakhstan"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Kenya" }, ["Kenya"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Kiribati" },
+                                  ["Kiribati"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Kuwait" }, ["Kuwait"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Kyrgyzstan" },
+                                  ["Kyrgyzstan"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Laos" }, ["Laos"]],
+                                "\n",
+                                ["option", { "value": "Latvia" }, ["Latvia"]],
+                                "\n",
+                                ["option", { "value": "Lebanon" }, ["Lebanon"]],
+                                "\n",
+                                ["option", { "value": "Lesotho" }, ["Lesotho"]],
+                                "\n",
+                                ["option", { "value": "Liberia" }, ["Liberia"]],
+                                "\n",
+                                ["option", { "value": "Libya" }, ["Libya"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Liechtenstein" },
+                                  ["Liechtenstein"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Lithuania" },
+                                  ["Lithuania"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Luxembourg" },
+                                  ["Luxembourg"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Madagascar" },
+                                  ["Madagascar"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Malawi" }, ["Malawi"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Malaysia" },
+                                  ["Malaysia"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Maldives" },
+                                  ["Maldives"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Mali" }, ["Mali"]],
+                                "\n",
+                                ["option", { "value": "Malta" }, ["Malta"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Marshall Islands" },
+                                  ["Marshall Islands"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Mauritania" },
+                                  ["Mauritania"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Mauritius" },
+                                  ["Mauritius"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Mexico" }, ["Mexico"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Micronesia" },
+                                  ["Micronesia"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Moldova" }, ["Moldova"]],
+                                "\n",
+                                ["option", { "value": "Monaco" }, ["Monaco"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Mongolia" },
+                                  ["Mongolia"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Montenegro" },
+                                  ["Montenegro"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Morocco" }, ["Morocco"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Mozambique" },
+                                  ["Mozambique"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Myanmar" }, ["Myanmar"]],
+                                "\n",
+                                ["option", { "value": "Namibia" }, ["Namibia"]],
+                                "\n",
+                                ["option", { "value": "Nauru" }, ["Nauru"]],
+                                "\n",
+                                ["option", { "value": "Nepal" }, ["Nepal"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Netherlands" },
+                                  ["Netherlands"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "New Zealand" },
+                                  ["New Zealand"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Nicaragua" },
+                                  ["Nicaragua"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Niger" }, ["Niger"]],
+                                "\n",
+                                ["option", { "value": "Nigeria" }, ["Nigeria"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "North Korea" },
+                                  ["North Korea"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "North Macedonia" },
+                                  ["North Macedonia"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Norway" }, ["Norway"]],
+                                "\n",
+                                ["option", { "value": "Oman" }, ["Oman"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Pakistan" },
+                                  ["Pakistan"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Palau" }, ["Palau"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Palestine" },
+                                  ["Palestine"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Panama" }, ["Panama"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Papua New Guinea" },
+                                  ["Papua New Guinea"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Paraguay" },
+                                  ["Paraguay"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Peru" }, ["Peru"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Philippines" },
+                                  ["Philippines"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Poland" }, ["Poland"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Portugal" },
+                                  ["Portugal"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Qatar" }, ["Qatar"]],
+                                "\n",
+                                ["option", { "value": "Romania" }, ["Romania"]],
+                                "\n",
+                                ["option", { "value": "Russia" }, ["Russia"]],
+                                "\n",
+                                ["option", { "value": "Rwanda" }, ["Rwanda"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Saint Kitts and Nevis" },
+                                  ["Saint Kitts and Nevis"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Saint Lucia" },
+                                  ["Saint Lucia"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  {
+                                    "value": "Saint Vincent and the Grenadines"
+                                  },
+                                  ["Saint Vincent and the Grenadines"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Samoa" }, ["Samoa"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "San Marino" },
+                                  ["San Marino"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Sao Tome and Principe" },
+                                  ["Sao Tome and Principe"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Saudi Arabia" },
+                                  ["Saudi Arabia"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Senegal" }, ["Senegal"]],
+                                "\n",
+                                ["option", { "value": "Serbia" }, ["Serbia"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Seychelles" },
+                                  ["Seychelles"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Sierra Leone" },
+                                  ["Sierra Leone"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Singapore" },
+                                  ["Singapore"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Slovakia" },
+                                  ["Slovakia"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Slovenia" },
+                                  ["Slovenia"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Solomon Islands" },
+                                  ["Solomon Islands"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Somalia" }, ["Somalia"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "South Africa" },
+                                  ["South Africa"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "South Korea" },
+                                  ["South Korea"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "South Sudan" },
+                                  ["South Sudan"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Spain" }, ["Spain"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Sri Lanka" },
+                                  ["Sri Lanka"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Sudan" }, ["Sudan"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Suriname" },
+                                  ["Suriname"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Sweden" }, ["Sweden"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Switzerland" },
+                                  ["Switzerland"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Syria" }, ["Syria"]],
+                                "\n",
+                                ["option", { "value": "Taiwan" }, ["Taiwan"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Tajikistan" },
+                                  ["Tajikistan"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Tanzania" },
+                                  ["Tanzania"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Thailand" },
+                                  ["Thailand"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Timor-Leste" },
+                                  ["Timor-Leste"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Togo" }, ["Togo"]],
+                                "\n",
+                                ["option", { "value": "Tonga" }, ["Tonga"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Trinidad and Tobago" },
+                                  ["Trinidad and Tobago"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Tunisia" }, ["Tunisia"]],
+                                "\n",
+                                ["option", { "value": "Turkey" }, ["Turkey"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Turkmenistan" },
+                                  ["Turkmenistan"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Tuvalu" }, ["Tuvalu"]],
+                                "\n",
+                                ["option", { "value": "Uganda" }, ["Uganda"]],
+                                "\n",
+                                ["option", { "value": "Ukraine" }, ["Ukraine"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "United Arab Emirates" },
+                                  ["United Arab Emirates"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "United Kingdom" },
+                                  ["United Kingdom"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "United States" },
+                                  ["United States"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Uruguay" }, ["Uruguay"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Uzbekistan" },
+                                  ["Uzbekistan"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Vanuatu" }, ["Vanuatu"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Vatican City" },
+                                  ["Vatican City"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Venezuela" },
+                                  ["Venezuela"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Vietnam" }, ["Vietnam"]],
+                                "\n",
+                                ["option", { "value": "Yemen" }, ["Yemen"]],
+                                "\n",
+                                ["option", { "value": "Zambia" }, ["Zambia"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Zimbabwe" },
+                                  ["Zimbabwe"]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "label",
+                      { "class": "field", "style": "margin-top:10px" },
+                      [
+                        "\n",
+                        ["span", { "class": "label" }, ["Contact Purpose *"]],
+                        "\n",
+                        [
+                          "select",
+                          {
+                            "class": "select",
+                            "name": "purpose",
+                            "id": "purpose",
+                            "required": ""
+                          },
+                          [
+                            "\n",
+                            [
+                              "option",
+                              { "value": "" },
+                              ["-- Select Purpose --"]
+                            ],
+                            "\n",
+                            ["option", { "value": "crm" }, ["CRM Related"]],
+                            "\n",
+                            ["option", { "value": "legal" }, ["Legal"]],
+                            "\n",
+                            ["option", { "value": "career" }, ["Career & Job"]],
+                            "\n",
+                            [
+                              "option",
+                              { "value": "partnership" },
+                              ["Partnership"]
+                            ],
+                            "\n",
+                            ["option", { "value": "other" }, ["Other"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    "\n",
+                    [
+                      "div",
+                      {
+                        "id": "crm-block",
+                        "class": "block",
+                        "aria-live": "polite"
+                      },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "grid-2" },
+                          [
+                            "\n",
+                            [
+                              "label",
+                              { "class": "field" },
+                              [
+                                "\n",
+                                [
+                                  "span",
+                                  { "class": "label" },
+                                  ["Select Service"]
+                                ],
+                                "\n",
+                                [
+                                  "select",
+                                  {
+                                    "class": "select",
+                                    "name": "crm_service",
+                                    "id": "crm_service"
+                                  },
+                                  [
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "" },
+                                      ["-- Choose service --"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "crm" },
+                                      ["CRM Development"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "erp" },
+                                      ["ERP Development"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "hrms" },
+                                      ["HRMS Development "]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "custom" },
+                                      ["Custom CRM / Module"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "integration" },
+                                      ["Integration / API"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "whitelabel" },
+                                      ["Whitelabel System"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "software_development" },
+                                      ["Software Development"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "website_development" },
+                                      ["Website Development"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "app_development" },
+                                      ["Mobile App Development"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "server_hosting" },
+                                      ["Server & Hosting"]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "label",
+                              { "class": "field" },
+                              [
+                                "\n",
+                                ["span", { "class": "label" }, ["Team Size"]],
+                                "\n",
+                                [
+                                  "select",
+                                  {
+                                    "class": "select",
+                                    "name": "team",
+                                    "id": "team"
+                                  },
+                                  [
+                                    "\n",
+                                    ["option", { "value": "" }, ["Team Size"]],
+                                    "\n",
+                                    ["option", {}, ["1–5"]],
+                                    ["option", {}, ["6–20"]],
+                                    ["option", {}, ["21–50"]],
+                                    ["option", {}, ["51–200"]],
+                                    ["option", {}, ["200+"]],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "grid-2", "style": "margin-top:10px" },
+                          [
+                            "\n",
+                            [
+                              "label",
+                              { "class": "field" },
+                              [
+                                "\n",
+                                [
+                                  "span",
+                                  { "class": "label" },
+                                  ["Company Name"]
+                                ],
+                                "\n",
+                                [
+                                  "input",
+                                  {
+                                    "class": "input",
+                                    "type": "text",
+                                    "name": "company",
+                                    "id": "company",
+                                    "placeholder": "Your company"
+                                  },
+                                  []
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "label",
+                              { "class": "field" },
+                              [
+                                "\n",
+                                ["span", { "class": "label" }, ["Country"]],
+                                "\n",
+                                [
+                                  "input",
+                                  {
+                                    "class": "input",
+                                    "type": "text",
+                                    "name": "country2",
+                                    "id": "country",
+                                    "placeholder": "e.g., India"
+                                  },
+                                  []
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    "\n",
+                    [
+                      "div",
+                      { "id": "legal-block", "class": "block" },
+                      [
+                        "\n",
+                        [
+                          "label",
+                          { "class": "field" },
+                          [
+                            "\n",
+                            [
+                              "span",
+                              { "class": "label" },
+                              ["Message / Purpose (Legal)"]
+                            ],
+                            "\n",
+                            [
+                              "textarea",
+                              {
+                                "class": "textarea",
+                                "name": "legal_message",
+                                "id": "legal_message",
+                                "placeholder": "Describe your legal inquiry..."
+                              },
+                              []
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    "\n",
+                    [
+                      "div",
+                      { "id": "career-block", "class": "block" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "grid-2" },
+                          [
+                            "\n",
+                            [
+                              "label",
+                              { "class": "field" },
+                              [
+                                "\n",
+                                [
+                                  "span",
+                                  { "class": "label" },
+                                  ["Select Job Role"]
+                                ],
+                                "\n",
+                                [
+                                  "select",
+                                  {
+                                    "class": "select",
+                                    "name": "job_role",
+                                    "id": "job_role"
+                                  },
+                                  [
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "" },
+                                      ["-- Choose role --"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "php_developer" },
+                                      ["PHP Developer"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "flutter_developer" },
+                                      ["Flutter Developer"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "android_developer" },
+                                      ["Android Developer"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "ios_developer" },
+                                      ["iOS Developer"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "frontend_developer" },
+                                      ["Frontend Developer"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      { "value": "backend_developer" },
+                                      ["Backend Developer"]
+                                    ],
+                                    "\n",
+                                    [
+                                      "option",
+                                      {
+                                        "value": "business_development_executive"
+                                      },
+                                      ["Business Development Executive"]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "label",
+                              { "class": "field" },
+                              [
+                                "\n",
+                                [
+                                  "span",
+                                  { "class": "label" },
+                                  ["Upload CV (PDF/DOC) — max 5MB"]
+                                ],
+                                "\n",
+                                [
+                                  "input",
+                                  {
+                                    "class": "input",
+                                    "type": "file",
+                                    "name": "cv",
+                                    "id": "cv",
+                                    "accept": ".pdf,.doc,.docx"
+                                  },
+                                  []
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "span",
+                          { "class": "hint" },
+                          ["We accept PDF or DOC files only."]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    "\n",
+                    [
+                      "div",
+                      { "id": "partnership-block", "class": "block" },
+                      [
+                        "\n",
+                        [
+                          "label",
+                          { "class": "field" },
+                          [
+                            "\n",
+                            [
+                              "span",
+                              { "class": "label" },
+                              ["Message (Partnership)"]
+                            ],
+                            "\n",
+                            [
+                              "textarea",
+                              {
+                                "class": "textarea",
+                                "name": "partnership_message",
+                                "id": "partnership_message",
+                                "placeholder": "Tell us about partnership interest..."
+                              },
+                              []
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    "\n",
+                    [
+                      "div",
+                      { "id": "other-block", "class": "block" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "grid-2" },
+                          [
+                            "\n",
+                            [
+                              "label",
+                              { "class": "field" },
+                              [
+                                "\n",
+                                ["span", { "class": "label" }, ["Subject"]],
+                                "\n",
+                                [
+                                  "input",
+                                  {
+                                    "class": "input",
+                                    "type": "text",
+                                    "name": "other_subject",
+                                    "id": "other_subject",
+                                    "placeholder": "Subject"
+                                  },
+                                  []
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            ["div", {}, []],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "label",
+                          { "class": "field", "style": "margin-top:10px" },
+                          [
+                            "\n",
+                            ["span", { "class": "label" }, ["Message"]],
+                            "\n",
+                            [
+                              "textarea",
+                              {
+                                "class": "textarea",
+                                "name": "other_message",
+                                "id": "other_message",
+                                "placeholder": "Write your message..."
+                              },
+                              []
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "inline", "style": "margin-top:14px" },
+                      [
+                        "\n",
+                        [
+                          "button",
+                          { "type": "submit", "class": "btn btn-primary" },
+                          ["Submit Request"]
+                        ],
+                        "\n",
+                        [
+                          "button",
+                          {
+                            "type": "reset",
+                            "id": "formReset",
+                            "class": "btn btn-ghost"
+                          },
+                          ["Reset"]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "aside",
+              { "class": "side", "aria-label": "Contact info" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "info" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "row" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "icon", "aria-hidden": "true" },
+                          [
+                            "\n",
+                            [
+                              "svg",
+                              {
+                                "width": "18",
+                                "height": "18",
+                                "viewbox": "0 0 24 24",
+                                "fill": "none"
+                              },
+                              [
+                                [
+                                  "path",
+                                  {
+                                    "d": "M3 8v10a2 2 0 0 0 2 2h14",
+                                    "stroke": "currentColor",
+                                    "stroke-width": "1.5"
+                                  },
+                                  []
+                                ],
+                                [
+                                  "path",
+                                  {
+                                    "d": "M22 6L12 13 2 6",
+                                    "stroke": "currentColor",
+                                    "stroke-width": "1.5"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "meta" },
+                          [
+                            "\n",
+                            ["strong", {}, ["Email"]],
+                            "\n",
+                            ["span", {}, ["info@adityacrm.com"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "info" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "row" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "icon", "aria-hidden": "true" },
+                          [
+                            "\n",
+                            [
+                              "svg",
+                              {
+                                "width": "18",
+                                "height": "18",
+                                "viewbox": "0 0 24 24",
+                                "fill": "none"
+                              },
+                              [
+                                [
+                                  "path",
+                                  {
+                                    "d": "M22 2L11 13",
+                                    "stroke": "currentColor",
+                                    "stroke-width": "1.5"
+                                  },
+                                  []
+                                ],
+                                [
+                                  "path",
+                                  {
+                                    "d": "M22 2l-7 20-3-9-9-3 19-8z",
+                                    "stroke": "currentColor",
+                                    "stroke-width": "1.2"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "meta" },
+                          [
+                            "\n",
+                            ["strong", {}, ["Phone"]],
+                            "\n",
+                            ["span", {}, ["+91 8882653043"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "info map" },
+                  [
+                    "\n",
+                    [
+                      "iframe",
+                      {
+                        "src": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30773064.05684503!2d61.04182762828652!3d19.69228278198373!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xc8a817a997fee11%3A0x9856beabd5c00c8b!2sAditya%20CRM%20-%20Multi-Industry%20CRM%20Software!5e0!3m2!1sen!2sin!4v1758193507565!5m2!1sen!2sin",
+                        "width": "100%",
+                        "height": "260",
+                        "style": "border:0",
+                        "loading": "lazy",
+                        "referrerpolicy": "no-referrer-when-downgrade",
+                        "allowfullscreen": ""
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    [
+      "div",
+      { "class": "overlay", "id": "overlay", "aria-hidden": "true" },
+      [
+        "\n",
+        [
+          "div",
+          {
+            "class": "thank",
+            "role": "alertdialog",
+            "aria-labelledby": "thanks-title",
+            "aria-describedby": "thanks-desc"
+          },
+          [
+            "\n",
+            ["h3", { "id": "thanks-title" }, ["🎉 Thank you!"]],
+            "\n",
+            [
+              "p",
+              { "id": "thanks-desc" },
+              [
+                "Your request has been received. Our team will contact you soon."
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    [
+      "div",
+      {
+        "id": "toast",
+        "class": "toast",
+        "role": "status",
+        "aria-live": "polite"
+      },
+      ["Please fill required fields."]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    [
+      "section",
+      { "class": "emi-creative-slider" },
+      [
+        "\n",
+        "\n",
+        [
+          "div",
+          {
+            "class": "emi-slide active",
+            "style": "--bg:url('https://images.unsplash.com/photo-1605902711622-cfb43c4437b5?q=80&w=1600&auto=format&fit=crop');"
+          },
+          [
+            "\n",
+            ["div", { "class": "emi-overlay" }, []],
+            "\n",
+            [
+              "div",
+              { "class": "emi-inner" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "emi-left" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "/Mobile-EMI-Locker.svg",
+                        "alt": "Mobile EMI Locker Logo",
+                        "class": "emi-logo"
+                      },
+                      []
+                    ],
+                    "\n",
+                    ["h2", {}, ["Distributor App"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "Manage multiple retailers, monitor EMI status, and control phone locks remotely — all in one place."
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        ["li", {}, ["📲 Dashboard Overview"]],
+                        "\n",
+                        ["li", {}, ["👥 Retailer Management"]],
+                        "\n",
+                        ["li", {}, ["💰 EMI Tracking"]],
+                        "\n",
+                        ["li", {}, ["💸 Commission Report"]],
+                        "\n",
+                        ["li", {}, ["🔐 Lock / Unlock Control"]],
+                        "\n",
+                        ["li", {}, ["📦 Package Management"]],
+                        "\n",
+                        ["li", {}, ["🧾 Payment & Invoice Records"]],
+                        "\n",
+                        ["li", {}, ["📊 Analytics Dashboard"]],
+                        "\n",
+                        ["li", {}, ["🧑‍💼 Distributor Staff Login"]],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "emi-right" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://cdn.dribbble.com/users/702789/screenshots/16759635/media/9a9b9b707913929bb4ef2cb5a321d210.png",
+                        "alt": "Distributor App Mockup",
+                        "class": "emi-mockup"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        "\n",
+        [
+          "div",
+          {
+            "class": "emi-slide",
+            "style": "--bg:url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1600&auto=format&fit=crop');"
+          },
+          [
+            "\n",
+            ["div", { "class": "emi-overlay" }, []],
+            "\n",
+            [
+              "div",
+              { "class": "emi-inner" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "emi-left" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "/Mobile-EMI-Locker.svg",
+                        "alt": "Mobile EMI Locker Logo",
+                        "class": "emi-logo"
+                      },
+                      [
+                        "\n",
+                        ["h2", {}, ["Retailer App"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Track EMIs, collect payments, and instantly unlock customer devices after successful transactions."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "ul",
+                          {},
+                          [
+                            "\n",
+                            ["li", {}, ["📱 Dashboard Summary"]],
+                            "\n",
+                            ["li", {}, ["👤 Customer Management"]],
+                            "\n",
+                            ["li", {}, ["💰 EMI Tracking"]],
+                            "\n",
+                            ["li", {}, ["🔒 Remote Lock / Unlock"]],
+                            "\n",
+                            ["li", {}, ["🧾 Payment Collection"]],
+                            "\n",
+                            ["li", {}, ["📦 Plan & Package Control"]],
+                            "\n",
+                            ["li", {}, ["📈 Sales Report"]],
+                            "\n",
+                            ["li", {}, ["🔔 Smart Notifications"]],
+                            "\n",
+                            ["li", {}, ["🌐 Multi-Language Interface"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ]
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "emi-right" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://cdn.dribbble.com/users/2387891/screenshots/17117716/media/a9c6e9353db51d0d67925641eaf81418.png",
+                        "alt": "Retailer App Mockup",
+                        "class": "emi-mockup"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        "\n",
+        [
+          "div",
+          {
+            "class": "emi-slide",
+            "style": "--bg:url('https://images.unsplash.com/photo-1556761175-4b46a572b786?q=80&w=1600&auto=format&fit=crop');"
+          },
+          [
+            "\n",
+            ["div", { "class": "emi-overlay" }, []],
+            "\n",
+            [
+              "div",
+              { "class": "emi-inner" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "emi-left" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "/Mobile-EMI-Locker.svg",
+                        "alt": "Mobile EMI Locker Logo",
+                        "class": "emi-logo"
+                      },
+                      [
+                        "\n",
+                        ["h2", {}, ["Customer App"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Customers can check their EMI details, make payments, and view device lock status instantly."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "ul",
+                          {},
+                          [
+                            "\n",
+                            ["li", {}, ["📲 Login & Profile"]],
+                            "\n",
+                            ["li", {}, ["💳 EMI Status View"]],
+                            "\n",
+                            ["li", {}, ["💵 Online Payment Support"]],
+                            "\n",
+                            ["li", {}, ["🔐 Lock / Unlock Display"]],
+                            "\n",
+                            ["li", {}, ["📅 EMI Reminder Notifications"]],
+                            "\n",
+                            ["li", {}, ["🧾 Download Receipt"]],
+                            "\n",
+                            ["li", {}, ["📞 Support & Help Center"]],
+                            "\n",
+                            ["li", {}, ["🌙 Low Data & Battery Mode"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ]
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "emi-right" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://cdn.dribbble.com/users/2400293/screenshots/16594157/media/0a273777e33b5f9a81cce5d9939d9dc5.png",
+                        "alt": "Customer App Mockup",
+                        "class": "emi-mockup"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        "\n",
+        [
+          "div",
+          {
+            "class": "emi-slide",
+            "style": "--bg:url('https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=1600&auto=format&fit=crop');"
+          },
+          [
+            "\n",
+            ["div", { "class": "emi-overlay" }, []],
+            "\n",
+            [
+              "div",
+              { "class": "emi-inner" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "emi-left" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "/Mobile-EMI-Locker.svg",
+                        "alt": "Mobile EMI Locker Logo",
+                        "class": "emi-logo"
+                      },
+                      [
+                        "\n",
+                        ["h2", {}, ["Super Admin Panel"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Monitor all users, generate reports, and manage plans — complete control at your fingertips."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "ul",
+                          {},
+                          [
+                            "\n",
+                            ["li", {}, ["🧑‍💻 Multi-User Access Control"]],
+                            "\n",
+                            ["li", {}, ["📊 Analytics Dashboard"]],
+                            "\n",
+                            ["li", {}, ["🌍 Role-Based Reports"]],
+                            "\n",
+                            ["li", {}, ["💰 Payment Overview"]],
+                            "\n",
+                            ["li", {}, ["🔐 Lock System Control"]],
+                            "\n",
+                            ["li", {}, ["⚙️ Plan & Package Setup"]],
+                            "\n",
+                            ["li", {}, ["🔔 Notification Broadcast"]],
+                            "\n",
+                            ["li", {}, ["🧾 Invoice & Tax Reports"]],
+                            "\n",
+                            ["li", {}, ["🛠️ System Settings"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ]
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "emi-right" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "https://cdn.dribbble.com/users/2058950/screenshots/17614312/media/82cb41e6d8dc5a5063c2a6e3dfd81267.png",
+                        "alt": "Admin Panel Mockup",
+                        "class": "emi-mockup"
+                      },
+                      []
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        "\n",
+        [
+          "button",
+          { "class": "nav prev" },
+          [["i", { "class": "fa-solid fa-chevron-left" }, []]]
+        ],
+        "\n",
+        [
+          "button",
+          { "class": "nav next" },
+          [["i", { "class": "fa-solid fa-chevron-right" }, []]]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    ["react-footer", {}, []],
+    "\n"
+  ],
+  "styles": [
+    "\n    :root{\n      --bg:#f7f9fc;\n      --ink:#0b2547;\n      --ink-2:#163b6b;\n      --muted:#667085;\n      --card:#ffffff;\n      --glass: rgba(255,255,255,.6);\n      --br:16px;\n      --shadow: 0 20px 50px rgba(11,37,71,.12);\n      --brand:#2e2a8f;\n      --brand-2:#7c3aed;\n      --success:#0ea5e9;\n    }\n\n    *{box-sizing:border-box}\n    html,body{margin:0}\n    body{\n      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\";\n      background:\n        radial-gradient(900px 700px at 110% -10%, rgba(124,58,237,.12), transparent 60%),\n        radial-gradient(900px 700px at -10% -20%, rgba(46,42,143,.12), transparent 60%),\n        linear-gradient(180deg,#fbfcff 0%, #f5f7fb 100%);\n      color:var(--ink);\n      overflow-x:hidden;\n    }\n\n    /* ======= HEADER IS INCLUDED BY PHP ======= */\n\n    /* ======= HERO ======= */\n    .hero{\n      position:relative;\n      min-height:56vh;\n      display:grid;\n      place-items:center;\n      padding:48px 20px 32px;\n      overflow:hidden;\n      isolation:isolate;\n    }\n    .hero .bg{\n      position:absolute;inset:0;z-index:-1;\n      background:url('https://adityacrm.com/img/banner-proparty.jpeg') center/cover no-repeat;\n      filter:brightness(.55);\n    }\n    .hero::after{\n      content:\"\";\n      position:absolute;inset:0;z-index:-1;\n      background:linear-gradient(180deg, rgba(11,37,71,.35) 0%, rgba(11,37,71,.55) 100%);\n    }\n    .hero-inner{\n      width:100%;max-width:1180px;margin:0 auto;text-align:center;color:#fff;\n      animation:fadeUp .7s ease both;\n    }\n    .eyebrow{\n      display:inline-flex;gap:8px;align-items:center;\n      padding:8px 12px;border-radius:999px;\n      background:linear-gradient(180deg,rgba(255,255,255,.18),rgba(255,255,255,.12));\n      border:1px solid rgba(255,255,255,.25);\n      backdrop-filter: blur(6px);\n      font-weight:600;font-size:13px;letter-spacing:.3px\n    }\n    .hero h1{font-size:clamp(28px,4vw,48px);line-height:1.05;margin:16px 0 8px}\n    .hero p{font-size:clamp(14px,1.3vw,18px);color:#e6efff;margin:0}\n    @keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}\n\n    /* ======= MAIN LAYOUT ======= */\n    .wrap{max-width:1180px;margin:-80px auto 80px;padding:0 20px}\n    .layout{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:22px;align-items:start}\n    @media (max-width:1024px){ .layout{grid-template-columns:1fr} }\n\n    /* ======= FORM CARD ======= */\n    .card{\n      background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,.8));\n      border:1px solid rgba(11,37,71,.08);\n      box-shadow:var(--shadow);\n      border-radius:var(--br);\n      padding:22px;\n      backdrop-filter: blur(8px);\n    }\n    .card .head{\n      display:flex;align-items:center;gap:12px;margin-bottom:8px\n    }\n    .marker{\n      width:34px;height:34px;border-radius:10px;display:grid;place-items:center;\n      background:linear-gradient(180deg,#e8eaff,#f6f7ff);\n      border:1px solid #e6e9ff;\n      color:var(--brand)\n    }\n    .card h2{font-size:20px;margin:0}\n    .card p.sub{margin:2px 0 16px;color:var(--muted);font-size:14px}\n\n    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}\n    @media (max-width:680px){ .grid-2{grid-template-columns:1fr} }\n\n    .field{display:flex;flex-direction:column;gap:6px}\n    .label{font-size:13px;color:#445166;font-weight:600}\n    .input, .select, .textarea{\n      width:100%;padding:12px 14px;border-radius:12px;border:1px solid #dfe6f4;\n      background:#fff;font-size:14px;transition:.2s; outline:none;\n    }\n    .textarea{min-height:110px;resize:vertical}\n    .input:focus, .select:focus, .textarea:focus{\n      border-color:#b9c6ea; box-shadow:0 0 0 6px rgba(46,42,143,.10)\n    }\n    .hint{font-size:12px;color:#7c8aa6}\n\n    .inline{display:flex;gap:12px;align-items:center;flex-wrap:wrap}\n\n    .btn{\n      appearance:none;border:0;border-radius:12px;padding:12px 16px;font-weight:700;cursor:pointer;\n      transition:transform .15s ease, box-shadow .15s ease, background .2s ease;\n    }\n    .btn-primary{\n      background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;\n      box-shadow:0 12px 30px rgba(46,42,143,.25);\n    }\n    .btn-primary:hover{transform:translateY(-1px)}\n    .btn-ghost{\n      background:#f1f3f9;border:1px solid #e4e8f3;color:#2d3750;font-weight:600\n    }\n\n    /* blocks */\n    .block{\n      display:none;margin:10px 0 0;padding:12px;border-radius:12px;background:#fbfcff;border:1px dashed #e4ebff\n    }\n\n    /* Success Toast */\n    .toast{\n      position:fixed;right:18px;bottom:18px;z-index:70;\n      background:#0f1b36;color:#eaf2ff;border:1px solid rgba(255,255,255,.12);\n      padding:12px 14px;border-radius:12px;box-shadow:var(--shadow);\n      opacity:0;transform:translateY(8px);pointer-events:none;transition:.25s\n    }\n    .toast.show{opacity:1;transform:translateY(0)}\n\n    /* ======= SIDE PANEL ======= */\n    .side{\n      position:sticky;top:18px;display:flex;flex-direction:column;gap:14px\n    }\n    .info{\n      background:var(--card);border:1px solid rgba(11,37,71,.08);\n      border-radius:var(--br);padding:16px;box-shadow:var(--shadow)\n    }\n    .row{display:flex;gap:10px;align-items:flex-start}\n    .icon{\n      width:36px;height:36px;border-radius:10px;display:grid;place-items:center;\n      background:linear-gradient(180deg,#eaf2ff,#f6f9ff);border:1px solid #e1e9ff;color:var(--ink-2)\n    }\n    .row .meta strong{display:block;font-size:14px}\n    .row .meta span{font-size:13px;color:var(--muted)}\n    .map{border-radius:14px;overflow:hidden;border:1px solid rgba(11,37,71,.08)}\n\n    /* Progress badge */\n    .progress{\n      margin-top:6px;display:flex;gap:6px;align-items:center;font-size:12px;color:#33507b\n    }\n    .dot{width:8px;height:8px;border-radius:50%;background:linear-gradient(180deg,var(--success),#22d3ee);box-shadow:0 0 0 6px rgba(14,165,233,.15)}\n\n    /* Overlay (kept for your effect) */\n    .overlay{position:fixed;inset:0;background:rgba(0,12,32,.65);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.35s}\n    .overlay.show{opacity:1;pointer-events:auto}\n    .thank{background:#fff;border-radius:16px;padding:24px 22px;box-shadow:var(--shadow);text-align:center;max-width:420px}\n    .thank h3{margin:0 0 8px}\n    .thank p{margin:0;color:#445166}\n\n    /* a11y */\n    .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}\n  ",
+    "\n.emi-creative-slider {\n  position: relative;\n  width: 100%;\n  height: 550px;\n  overflow: hidden;\n  font-family: \"Arial\", sans-serif;\n}\n.emi-slide {\n  position: absolute;\n  inset: 0;\n  background-image: var(--bg);\n  background-size: cover;\n  background-position: center;\n  opacity: 0;\n  transform: scale(1.03);\n  transition: all 1.3s ease;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n.emi-slide.active {\n  opacity: 1;\n  transform: scale(1);\n  z-index: 2;\n}\n.emi-overlay {\n  position: absolute;\n  inset: 0;\n  background: linear-gradient(90deg, rgba(12,83,216,0.9) 20%, rgba(12,83,216,0.4) 80%);\n  z-index: 1;\n  mix-blend-mode: multiply;\n}\n\n/* Inner layout */\n.emi-inner {\n  position: relative;\n  z-index: 2;\n  width: 90%;\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  gap: 40px;\n  color: #fff;\n}\n\n/* Left content */\n.emi-left {\n  max-width: 45%;\n  background: rgba(255,255,255,0.1);\n  backdrop-filter: blur(12px);\n  border: 1px solid rgba(255,255,255,0.15);\n  border-radius: 18px;\n  padding: 30px 28px;\n  box-shadow: 0 20px 40px rgba(0,0,0,0.25);\n  animation: fadeUp 1s ease;\n}\n.emi-logo { width: 120px; margin-bottom: 10px; }\n.emi-left h2 {\n  font-size: 26px;\n  font-weight: 900;\n  margin-bottom: 10px;\n  background: linear-gradient(90deg,#fff,#dbe7ff);\n  -webkit-background-clip:text;\n  -webkit-text-fill-color:transparent;\n}\n.emi-left p { font-size: 14px; line-height: 1.6; margin-bottom: 12px; color:#eaf1ff; }\n.emi-left ul { list-style:none; padding:0; margin:0; }\n.emi-left li {\n  font-size: 14px;\n  padding: 5px 0;\n  border-bottom: 1px dashed rgba(255,255,255,0.2);\n}\n\n/* Right image */\n.emi-right { position: relative; animation: fadeRight 1s ease; }\n.emi-mockup {\n  width: 360px;\n  border-radius: 24px;\n  box-shadow: 0 25px 60px rgba(0,0,0,0.45);\n  transition: transform .6s ease;\n}\n.emi-slide.active .emi-mockup:hover { transform: scale(1.04) rotate(-2deg); }\n\n/* Navigation */\n.nav {\n  position: absolute;\n  top: 50%;\n  transform: translateY(-50%);\n  background: rgba(255,255,255,0.25);\n  border: none;\n  border-radius: 50%;\n  width: 46px;\n  height: 46px;\n  color: #fff;\n  cursor: pointer;\n  z-index: 3;\n  transition: background .3s ease;\n}\n.nav:hover { background: rgba(255,255,255,0.5); }\n.prev { left: 20px; }\n.next { right: 20px; }\n\n@keyframes fadeUp { from{opacity:0;transform:translateY(30px);} to{opacity:1;transform:translateY(0);} }\n@keyframes fadeRight { from{opacity:0;transform:translateX(40px);} to{opacity:1;transform:translateX(0);} }\n\n@media(max-width:900px){\n  .emi-inner{flex-direction:column;gap:20px;text-align:center;}\n  .emi-left{max-width:95%;}\n  .emi-mockup{width:240px;}\n}\n",
+    "\n  #whatsapp-float {\n    position: fixed;\n    bottom: 80px;   /* Desktop view */\n    right: 20px;\n    z-index: 9999;\n  }\n\n  /* Mobile view adjustment */\n  @media (max-width: 768px) {\n    #whatsapp-float {\n      bottom: 134px;\n      right: 4px;\n    }\n  }\n",
+    "\n/* ===== MOBILE EMI LOCKER PREMIUM SIDE MENU (FIXED) ===== */\n\n.premium-mobile-menu{\n  width:100vw!important;\n  max-width:100vw!important;\n  background:linear-gradient(180deg,#f9fbff,#eef3ff);\n  border-right:1px solid rgba(15,45,90,.08);\n  overflow-y:auto;\n}\n\n/* Header */\n.premium-menu-header{\n  padding:16px!important;\n  border-bottom:1px solid rgba(0,0,0,.06);\n}\n.premium-menu-header .btn-close{\n  background:#eef2ff;\n  border-radius:50%;\n  padding:8px;\n}\n\n/* Body */\n.premium-menu-body{\n  padding:16px!important;\n}\n\n/* Profile Card */\n.premium-menu-body .profile-box{\n  background:#ffffff;\n  border-radius:20px;\n  padding:16px;\n  box-shadow:0 20px 45px rgba(15,45,90,.08);\n}\n.premium-menu-body .profile-box img{\n  width:96px;\n  height:96px;\n  border-radius:50%;\n  border:3px solid #e6ecff;\n}\n.premium-menu-body .profile-box h5{\n  margin-top:10px;\n  font-size:20px;\n  font-weight:900;\n  color:#081a3a;\n}\n\n/* Connect Box */\n\n/* MENU LIST FIX (NO CUTTING / NO OVERFLOW) */\n.premium-menu-body .phoneurlbox{\n  margin-top:18px;\n}\n.premium-menu-body .phoneurlbox .nav-item{\n  margin-bottom:10px;\n}\n.premium-menu-body .phoneurlbox .nav-link{\n  display:flex;\n  align-items:center;\n  justify-content:space-between;\n  background:#ffffff;\n  border-radius:10px;\n  padding:10px 16px;\n  box-shadow:0 14px 36px rgba(15,45,90,.06);\n}\n.premium-menu-body .phoneurlbox .nav-link span{\n  font-weight:800;\n  font-size:15px;\n  color:#081a3a;\n  white-space:normal;\n}\n.premium-menu-body .phoneurlbox img.urlicon{\n  width:22px;\n  opacity:.55;\n}\n.premium-menu-body .phoneurlbox .arrow-icon-set{\n  width:14px;\n  opacity:.6;\n}\n\n/* Section separation */\n.premium-menu-body ul.navbar-nav{\n  margin-bottom:22px;\n}\n\n/* Footer */\n.premium-menu-body .copyrightfooter{\n  margin-top:24px;\n  text-align:center;\n  font-size:12px;\n  font-weight:700;\n  color:#475569;\n}\n\n/* MOBILE FIXES */\n@media (max-width:480px){\n  .premium-mobile-menu{\n    width:100vw!important;\n    max-width:100vw!important;\n  }\n  .premium-menu-body{\n    padding:14px!important;\n  }\n}\n",
+    "\n/* ---------- Premium Center Modal (scoped) ---------- */\n#aditya-premium2-backdrop{\n  position:fixed; inset:0; background:rgba(6,18,48,0.45); backdrop-filter: blur(6px) saturate(120%);\n  display:none; align-items:center; justify-content:center; z-index:999999;\n}\n#aditya-premium2-backdrop.show{ display:flex; animation:ap-fade .36s ease-out; }\n\n@keyframes ap-fade { from {opacity:0; transform:translateY(10px)} to {opacity:1; transform:translateY(0)} }\n\n/* Modal card */\n#aditya-premium2 {\n  width:920px; max-width:94vw; border-radius:18px; overflow:hidden;\n  display:grid; grid-template-columns:420px 1fr; gap:0; box-shadow: 0 30px 80px rgba(8,25,70,0.36);\n  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,252,255,0.98));\n  border: 1px solid rgba(255,255,255,0.12);\n  transform-origin:center center;\n}\n\n/* Left visual panel */\n#aditya-premium2 .left {\n  background: linear-gradient(170deg,#071a45 0%, #0b5bd8 100%);\n  color:#fff; padding:24px; display:flex; flex-direction:column; justify-content:center; gap:12px;\n  position:relative; overflow:hidden;\n}\n#aditya-premium2 .left .logo { display:flex; gap:10px; align-items:center; }\n#aditya-premium2 .left .logo .dot { width:44px; height:44px; border-radius:8px; background:rgba(255,255,255,0.12); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; }\n#aditya-premium2 .left h3{ margin:0; font-size:20px; letter-spacing:0.2px; }\n#aditya-premium2 .left p{ margin:0; color:rgba(255,255,255,0.92); opacity:0.95; font-size:13px; line-height:1.35; }\n\n/* Left image */\n#aditya-premium2 .left .illustration{\n  position:absolute; right:-10px; bottom:-8px; width:260px; opacity:0.16; pointer-events:none;\n}\n#aditya-premium2 .left .ill-img{\n  width:260px; height:auto; object-fit:contain; display:block; filter: drop-shadow(0 14px 40px rgba(2,6,23,0.18));\n}\n\n/* Right form panel */\n#aditya-premium2 .right { padding:20px 22px; display:flex; flex-direction:column; gap:10px; position:relative; }\n#aditya-premium2 .hdr { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }\n#aditya-premium2 .hdr h4{ margin:0; font-size:18px; color:#071a45; letter-spacing:0.2px; }\n#aditya-premium2 .hdr p{ margin:0; color:#6b7280; font-size:13px; }\n\n.close2 { position:absolute; right:14px; top:12px; border:0; background:transparent; font-size:20px; color:#334155; cursor:pointer; padding:6px; border-radius:8px; }\n.close2:hover{ background:rgba(10,20,48,0.04); }\n\n/* form inputs */\n.ap-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }\n.ap-field{ display:flex; flex-direction:column; gap:6px; }\n.ap-field label{ font-size:12px; color:#475569; font-weight:700; letter-spacing:0.2px; }\n.ap-field input, .ap-field textarea, .ap-select {\n  padding:11px 12px; border-radius:10px; border:1px solid rgba(15,45,90,0.06);\n  font-size:14px; outline:none; background:#fff;\n  box-shadow: 0 8px 22px rgba(15,45,90,0.03);\n}\n.ap-field input:focus, .ap-field textarea:focus, .ap-select:focus { box-shadow: 0 14px 40px rgba(11,78,215,0.08); border-color: rgba(11,78,215,0.18); }\n\n.ap-field textarea{ min-height:84px; resize:vertical; }\n\n.select-inline{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:6px; }\n\n/* actions */\n.actions { display:flex; gap:10px; align-items:center; margin-top:6px; }\n.btn2 { padding:12px 14px; border-radius:12px; font-weight:800; cursor:pointer; border:0; }\n.btn-primary2 { background: linear-gradient(90deg,#0b63df,#0f6ee6); color:#fff; box-shadow: 0 18px 48px rgba(11,78,215,0.12); }\n.btn-light2 { background:transparent; color:#0b63df; border:1px solid rgba(11,78,215,0.08); min-width:110px; }\n\n/* small footer note */\n.ap-note{ font-size:12px; color:#64748b; margin-top:6px; }\n\n/* success screen */\n.ap-success { display:none; padding:22px; text-align:center; }\n.ap-success.show { display:block; }\n\n/* small responsive */\n@media (max-width:880px){\n  #aditya-premium2 { width:96vw; grid-template-columns:1fr; border-radius:14px; }\n  #aditya-premium2 .left{ padding:18px; min-height:120px; display:flex; align-items:flex-start; }\n  #aditya-premium2 .left .illustration{ position:absolute; right:6px; bottom:6px; width:160px; opacity:0.12; }\n  #aditya-premium2 .right{ padding:16px; }\n  .ap-row{ grid-template-columns:1fr; }\n  .select-inline{ grid-template-columns:1fr; }\n  #aditya-premium2 .left {\n    display: none;\n}\n  div#aditya-premium2 {\n        height: 85vh;\n        overflow: auto;\n        padding: 15px 0;\n        margin-top: 20px;\n}\n}\n  #aditya-premium2 .left {\n    background-image: url(https://mobileemilocker.com/images/aditya-crm-ads-image.svg) !important;\n    background-size: cover;\n  }\n"
+  ]
+}

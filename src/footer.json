@@ -1,0 +1,1864 @@
+{
+  "title": "",
+  "links": [],
+  "meta": [],
+  "scripts": [
+    { "src": "/js/vendor/modernizr-3.5.0.min.js" },
+    {
+      "src": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/js/all.min.js"
+    },
+    { "src": "/js/jquery.min.js" },
+    { "src": "/js/bootstrap.bundle.min.js" },
+    { "src": "/js/plugin.min.js" },
+    { "src": "/js/preloader.js" },
+    { "src": "/js/dark-mode.js" },
+    {
+      "src": "https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"
+    },
+    { "src": "/js/main.js" },
+    { "src": "/js/progress-bar.js" },
+    {
+      "code": "\n      $(window).on('load', function() {\n         var delayMs = 4000; // delay in milliseconds\n         setTimeout(function() {\n            $('#leadModal').modal('show');\n         }, delayMs);\n      });\n   "
+    },
+    {
+      "src": "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"
+    },
+    {
+      "code": "\n  // WhatsApp number in international format\n  const whatsappNumber = \"918882653043\";  \n\n  // Current page URL\n  const currentPage = window.location.href;\n\n  // English message with spacing before URL\n  const message = `Hello, I visited the Mobile EMI Locker website.\nI am interested in Mobile EMI Locker App Development Services.\n\nPage URL: ${currentPage}`;\n\n  // Encode message\n  const encodedMessage = encodeURIComponent(message);\n\n  //Set WhatsApp link dynamically\n  document.getElementById(\"whatsapp-float\").href = \n    `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;\n"
+    },
+    {
+      "code": "\n        // JavaScript to validate form data before submission\n        function validateForm() {\n            var name = document.getElementById(\"ap2-name\").value;\n            var phone = document.getElementById(\"ap2-phone\").value;\n            var team = document.getElementById(\"ap2-team\").value;\n            var requirement = document.getElementById(\"ap2-requirement\").value;\n\n            if (name == \"\" || phone == \"\" || team == \"\" || requirement == \"\") {\n                alert(\"All fields marked with * are required!\");\n                return false; // Prevent form submission\n            }\n\n            // Optional: Additional validation like phone number format can be added here\n            return true;\n        }\n    "
+    },
+    {
+      "code": "\n(function(){\n  const backdrop = document.getElementById('aditya-premium2-backdrop');\n  const modal = document.getElementById('aditya-premium2');\n  const closeBtn = document.querySelector('.close2');\n  const dismissBtn = document.getElementById('ap2-dismiss');\n  const form = document.getElementById('ap2-form');\n  const success = document.getElementById('ap2-success');\n  const pageInput = document.getElementById('ap2-page');\n  const TEAM = document.getElementById('ap2-team');\n  const REQ = document.getElementById('ap2-requirement');\n  const REQ_KEY = 'aditya_premium2_blocked_until';\n\n  // set current page url\n  pageInput.value = window.location.href || document.location.href;\n\n  // show rules: show after user scroll or after 3 sec; block for 3 days after close/submit\n  function blockedUntil(){\n    try{\n      const v = localStorage.getItem(REQ_KEY);\n      return v ? Number(v) : 0;\n    }catch(e){ return 0; }\n  }\n  function setBlocked(days){\n    try{ localStorage.setItem(REQ_KEY, String(Date.now() + (days*24*60*60*1000))); }catch(e){}\n  }\n\n  function shouldShow(){\n    const until = blockedUntil();\n    return Date.now() > until;\n  }\n\n  function show(){\n    if(!shouldShow()) return;\n    backdrop.classList.add('show');\n    backdrop.setAttribute('aria-hidden','false');\n    setTimeout(()=> document.getElementById('ap2-name').focus(), 220);\n  }\n\n  // trigger: on scroll 200px OR after 3500ms\n  let triggered=false;\n  function onScrollShow(){\n    if(triggered) return;\n    if(window.scrollY > 200){ triggered=true; show(); window.removeEventListener('scroll', onScrollShow); }\n  }\n  window.addEventListener('scroll', onScrollShow, {passive:true});\n  setTimeout(()=> { if(!triggered) { triggered=true; show(); } }, 3500);\n\n  // close handlers\n  function hide(blockDays=3){\n    backdrop.classList.remove('show');\n    backdrop.setAttribute('aria-hidden','true');\n    if(blockDays) setBlocked(blockDays);\n    // reset form UI after hiding to allow next open\n    setTimeout(()=> {\n      form.style.display = '';\n      success.classList.remove('show');\n      form.reset();\n    }, 450);\n  }\n  closeBtn.addEventListener('click', ()=> hide(3));\n  dismissBtn.addEventListener('click', ()=> hide(3));\n  backdrop.addEventListener('click', (e)=> { if(e.target === backdrop) hide(3); });\n\n  window.addEventListener('keydown', (e)=> { if(e.key === 'Escape') hide(3); });\n\n  // validation\n  function validate(data){\n    if(!data.name || data.name.trim().length < 2) return 'Please enter your name';\n    if(!data.phone || data.phone.trim().length < 7) return 'Please enter a valid phone number';\n    if(!data.requirement) return 'Please choose a requirement';\n    return null;\n  }\n\n  // submit -> open WhatsApp with formatted message + page URL\n  form.addEventListener('submit', function(e){\n    e.preventDefault();\n    const name = document.getElementById('ap2-name').value.trim();\n    const phone = document.getElementById('ap2-phone').value.trim();\n    const company = document.getElementById('ap2-company').value.trim();\n    const team = TEAM.value || '';\n    const requirement = REQ.value || '';\n    const message = document.getElementById('ap2-msg').value.trim();\n    const page = pageInput.value || window.location.href;\n\n    const payload = { name, phone, company, message, page, requirement, team };\n    const err = validate(payload);\n    if(err){ alert(err); return; }\n\n    // prepare WhatsApp text (rich)\n    let txt = `📩 *New Lead - Aditya CRM*\\n*Name:* ${name}\\n*Phone:* ${phone}\\n*Requirement:* ${requirement}\\n`;\n    if(team) txt += `*Team Size:* ${team}\\n`;\n    if(company) txt += `*Company:* ${company}\\n`;\n    if(message) txt += `*Note:* ${message}\\n`;\n    txt += `*Page:* ${page}`;\n\n    // show success UI and mark blocked for 3 days\n    form.style.display = 'none';\n    success.classList.add('show');\n    setBlocked(3);\n\n    // open WhatsApp (use international format)\n    const waNum = '918882653043'; // +91 8882653043\n    const waUrl = `https://wa.me/${waNum}?text=${encodeURIComponent(txt)}`;\n\n    // open in new tab\n    setTimeout(()=> {\n      const w = window.open(waUrl, '_blank');\n      if(!w) window.location.href = waUrl;\n    }, 500);\n\n    // auto close after short wait\n    setTimeout(()=> hide(3), 3000);\n  });\n\n})();\n"
+    }
+  ],
+  "nodes": [
+    " ",
+    "\n",
+    "\n",
+    [
+      "div",
+      { "class": "phonefooter" },
+      [
+        "\n",
+        "\n",
+        [
+          "div",
+          {
+            "class": "offcanvas offcanvas-start premium-mobile-menu",
+            "tabindex": "-1",
+            "id": "moreoption",
+            "aria-labelledby": "moreoptionLabel"
+          },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "offcanvas-header premium-menu-header" },
+              [
+                "\n",
+                [
+                  "h5",
+                  { "class": "offcanvas-title", "id": "morelinkLabel" },
+                  []
+                ],
+                "\n",
+                [
+                  "button",
+                  {
+                    "type": "button",
+                    "class": "premium-close-btn",
+                    "data-bs-dismiss": "offcanvas",
+                    "aria-label": "Close"
+                  },
+                  ["\n", ["i", { "class": "fas fa-times" }, []], "\n"]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "offcanvas-body premium-menu-body" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "profile-box text-center" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "/images/Aditya-Gupta-Noida-photo.webp",
+                        "alt": "Aditya CRM"
+                      },
+                      []
+                    ],
+                    "\n",
+                    ["h5", {}, ["Aditya Gupta - Founder & CEO"]],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  {
+                    "class": "collapse navbar-collapse show phoneurlbox",
+                    "id": "navbarSupportedContent"
+                  },
+                  [
+                    "\n",
+                    [
+                      "ul",
+                      { "class": "navbar-nav me-auto mb-3 mb-lg-0" },
+                      [
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "class": "nav-link",
+                                "href": "/mobile-emi-locker-app-development"
+                              },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        " Mobile EMI Locker App\n                     "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              { "class": "nav-link", "href": "/pricing" },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        " EMI App - Development Cost\n                     "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "class": "nav-link",
+                                "href": "/business-case-studies"
+                              },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        " Busniess - Case Study\n                     "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              { "class": "nav-link", "href": "/blog" },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      [" Blog & News\n                     "]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        ["li", { "class": "nav-item" }, ["\n"]],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      { "class": "navbar-nav me-auto mb-3 mb-lg-0" },
+                      [
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "class": "nav-link",
+                                "href": "https://mobileemilocker.com/contact-me"
+                              },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      ["About Us\n                     "]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "class": "nav-link",
+                                "href": "/mission-vision"
+                              },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        "Our Mission & Vision\n                     "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              { "class": "nav-link", "href": "/about-us" },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      ["Why Chose Us\n                     "]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "class": "nav-link",
+                                "data-bs-toggle": "offcanvas"
+                              },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      ["Contact Us\n                     "]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "class": "nav-link",
+                                "data-bs-toggle": "offcanvas"
+                              },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        "Our Premium Clients\n                     "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              { "class": "nav-link", "href": "/faqs" },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    ["span", {}, ["FAQ\n                     "]]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      { "class": "navbar-nav me-auto mb-3 mb-lg-0" },
+                      [
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              { "class": "nav-link", "href": "/disclaimer" },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [" ", ["span", {}, ["Disclaimer"]]]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "class": "nav-link",
+                                "href": "/terms-and-conditions"
+                              },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        "Terms of Service (Tos)\n                     "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "class": "nav-link",
+                                "href": "/acceptable-use-policy"
+                              },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        "Acceptable Use Policy (AUP)\n                     "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              { "class": "nav-link", "href": "#" },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        "Developer Guidelines\n                     "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              { "class": "nav-link", "href": "#" },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        "Intellectual Property Rights\n                     "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "class": "nav-link",
+                                "href": "/privacy-policy"
+                              },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      ["Privacy Policy\n                     "]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              { "class": "nav-link", "href": "#" },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      ["Payment Policy\n                     "]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "nav-item" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              { "class": "nav-link", "href": "#" },
+                              [
+                                " ",
+                                [
+                                  "div",
+                                  {},
+                                  [
+                                    " ",
+                                    [
+                                      "span",
+                                      {},
+                                      ["Data Policy\n                     "]
+                                    ]
+                                  ]
+                                ],
+                                " ",
+                                [
+                                  "i",
+                                  {
+                                    "class": "fa fa-angle-right arrow-fa",
+                                    "aria-hidden": "true"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "copyrightfooter" },
+                  [
+                    "\n",
+                    ["span", {}, ["Copyright © 2026 Mobile EMI Locker"]],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        "\n",
+        [
+          "div",
+          {
+            "class": "offcanvas offcanvas-start",
+            "tabindex": "-1",
+            "id": "aboutoption",
+            "aria-labelledby": "aboutoptionLabel"
+          },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "offcanvas-header" },
+              [
+                "\n",
+                [
+                  "h5",
+                  { "class": "offcanvas-title", "id": "morelinkLabel" },
+                  []
+                ],
+                "\n",
+                [
+                  "button",
+                  {
+                    "type": "button",
+                    "class": "btn-close text-reset",
+                    "data-bs-dismiss": "offcanvas",
+                    "aria-label": "Close"
+                  },
+                  []
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "offcanvas-body" },
+              [
+                "\n",
+                ["h2", {}, ["Contact Us"]],
+                "\n",
+                [
+                  "div",
+                  {
+                    "class": "collapse navbar-collapse show phoneurlbox",
+                    "id": "navbarSupportedContent",
+                    "style": "\n    padding-top: 20px;\n"
+                  },
+                  [
+                    "\n",
+                    [
+                      "form",
+                      { "id": "contactForm", "class": "mb-5" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "mb-2" },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              {
+                                "class": "position-relative d-flex align-items-center bg-input-box"
+                              },
+                              [
+                                "\n",
+                                [
+                                  "i",
+                                  { "class": "contact-icons fas fa-user" },
+                                  []
+                                ],
+                                "\n",
+                                [
+                                  "input",
+                                  {
+                                    "type": "text",
+                                    "class": "form-control",
+                                    "name": "name",
+                                    "placeholder": "Enter name",
+                                    "required": ""
+                                  },
+                                  []
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "mb-2" },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              {
+                                "class": "position-relative d-flex align-items-center bg-input-box"
+                              },
+                              [
+                                "\n",
+                                [
+                                  "i",
+                                  { "class": "contact-icons fas fa-phone-alt" },
+                                  []
+                                ],
+                                "\n",
+                                [
+                                  "input",
+                                  {
+                                    "type": "text",
+                                    "class": "form-control",
+                                    "name": "number",
+                                    "placeholder": "Enter Number",
+                                    "required": ""
+                                  },
+                                  []
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "mb-2" },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              {
+                                "class": "position-relative d-flex align-items-center bg-input-box"
+                              },
+                              [
+                                "\n",
+                                [
+                                  "i",
+                                  { "class": "contact-icons fas fa-envelope" },
+                                  []
+                                ],
+                                "\n",
+                                [
+                                  "input",
+                                  {
+                                    "type": "email",
+                                    "class": "form-control",
+                                    "name": "email",
+                                    "placeholder": "Enter Email",
+                                    "required": ""
+                                  },
+                                  []
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "mb-2" },
+                          [
+                            "\n",
+                            [
+                              "select",
+                              {
+                                "class": "form-select",
+                                "name": "requirement",
+                                "required": ""
+                              },
+                              [
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "" },
+                                  ["Select Requirement"]
+                                ],
+                                "\n",
+                                ["option", {}, [" All in one Sales CRM "]],
+                                "\n",
+                                ["option", {}, [" Property Sales "]],
+                                "\n",
+                                [
+                                  "option",
+                                  {},
+                                  [" Collage & School Sales CRM "]
+                                ],
+                                "\n",
+                                ["option", {}, [" Hospital Management CRM "]],
+                                "\n",
+                                ["option", {}, [" Ed-Tech Management CRM "]],
+                                "\n",
+                                ["option", {}, [" HRMS ERP "]],
+                                "\n",
+                                ["option", {}, [" Custom CRM Development "]],
+                                "\n",
+                                ["option", {}, ["Partnership Opportunities"]],
+                                "\n",
+                                ["option", {}, ["Others"]],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "mb-2" },
+                          [
+                            "\n",
+                            [
+                              "select",
+                              {
+                                "class": "form-select",
+                                "name": "budget",
+                                "required": ""
+                              },
+                              [
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "" },
+                                  ["Your Budget Range"]
+                                ],
+                                "\n",
+                                ["option", {}, ["Rs. 50,000"]],
+                                "\n",
+                                ["option", {}, ["Rs. 50,000 - Rs. 100,000"]],
+                                "\n",
+                                ["option", {}, ["Rs. 100,000 - Rs. 200,000"]],
+                                "\n",
+                                ["option", {}, [" Rs. 200,000 +"]],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "mb-2" },
+                          [
+                            "\n",
+                            [
+                              "textarea",
+                              {
+                                "class": "form-control",
+                                "rows": "5",
+                                "name": "message",
+                                "placeholder": "Enter Your Message",
+                                "required": ""
+                              },
+                              []
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "style": "display:none;" },
+                          [
+                            "\n",
+                            [
+                              "input",
+                              {
+                                "type": "text",
+                                "name": "website",
+                                "value": ""
+                              },
+                              []
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "input",
+                          {
+                            "type": "hidden",
+                            "name": "form_token",
+                            "value": ""
+                          },
+                          []
+                        ],
+                        "\n",
+                        [
+                          "input",
+                          {
+                            "type": "hidden",
+                            "name": "device_info",
+                            "id": "deviceInfo"
+                          },
+                          []
+                        ],
+                        "\n",
+                        [
+                          "button",
+                          {
+                            "type": "submit",
+                            "class": "btn btn-primary submitbtnoff"
+                          },
+                          ["Submit"]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "copyrightfooter" },
+                  [
+                    "\n",
+                    ["span", {}, ["Copyright © 2026 Mobile EMI Locker"]],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        [
+          "ul",
+          {},
+          [
+            "\n",
+            [
+              "li",
+              {},
+              [
+                "\n",
+                [
+                  "a",
+                  { "href": "https://mobileemilocker.com" },
+                  [
+                    "\n",
+                    ["img", { "src": "/images/home-icon.png", "alt": "" }, []],
+                    "\n",
+                    ["p", { "style": "\n    font-size: 10px;\n" }, ["Home"]],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "li",
+              {},
+              [
+                "\n",
+                [
+                  "a",
+                  { "href": "/mobile-emi-locker-app-development" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "/images/it-service-icon.png",
+                        "alt": "IT Services"
+                      },
+                      []
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      { "style": "\n    font-size: 10px;\n" },
+                      ["EMI Locker"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "li",
+              {},
+              [
+                "\n",
+                [
+                  "a",
+                  { "href": "/pricing" },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      {
+                        "src": "/images/Solution-icon.png",
+                        "alt": "IT Solution"
+                      },
+                      []
+                    ],
+                    "\n",
+                    ["p", { "style": "\n    font-size: 10px;\n" }, ["Pricing"]],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "li",
+              {},
+              [
+                "\n",
+                [
+                  "a",
+                  { "href": "/about-us" },
+                  [
+                    "\n",
+                    ["img", { "src": "/images/about-icon.png", "alt": "" }, []],
+                    "\n",
+                    [
+                      "p",
+                      { "style": "\n    font-size: 10px;\n" },
+                      ["About Us "]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "li",
+              {},
+              [
+                "\n",
+                [
+                  "a",
+                  {
+                    "data-bs-toggle": "offcanvas",
+                    "href": "#aboutoption",
+                    "role": "button",
+                    "aria-controls": "aboutoption"
+                  },
+                  [
+                    "\n",
+                    [
+                      "img",
+                      { "src": "/images/contact-icon.png", "alt": "" },
+                      []
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      { "style": "\n    font-size: 10px;\n" },
+                      ["Contact "]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "li",
+              {},
+              [
+                "\n",
+                [
+                  "a",
+                  {
+                    "data-bs-toggle": "offcanvas",
+                    "href": "#moreoption",
+                    "role": "button",
+                    "aria-controls": "moreoption"
+                  },
+                  [
+                    "\n",
+                    ["img", { "src": "/images/more-icon.png", "alt": "" }, []],
+                    "\n",
+                    ["p", { "style": "font-size: 10px;" }, ["More "]],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    [
+      "footer",
+      { "class": "laptop-footer" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "footer-brands" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "container" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "row mart30 justify-content-center" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "col-sm-12 col-lg-12 ritbrd py-lg-0 py-4" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "Copyright cr" },
+                          [
+                            "\n",
+                            [
+                              "p",
+                              {},
+                              [
+                                " ",
+                                [
+                                  "b",
+                                  {},
+                                  [
+                                    "Copyright © 2026 Mobile EMI Locker - All Rights Reserved. \n                        ",
+                                    [
+                                      "a",
+                                      {
+                                        "href": "/privacy-policy",
+                                        "target": "_blank"
+                                      },
+                                      ["Privacy Policy"]
+                                    ],
+                                    " |\n                        ",
+                                    [
+                                      "a",
+                                      {
+                                        "href": "terms-conditions",
+                                        "target": "_blank"
+                                      },
+                                      ["Terms & Conditions"]
+                                    ],
+                                    " |\n                        ",
+                                    [
+                                      "a",
+                                      { "href": "sitemap", "target": "_blank" },
+                                      ["Sitemap"]
+                                    ],
+                                    "\n"
+                                  ]
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    [
+      "a",
+      { "href": "#", "id": "whatsapp-float", "target": "_blank" },
+      [
+        "\n",
+        [
+          "img",
+          {
+            "src": "/images/stickyicon/whatsapp.png",
+            "alt": "WhatsApp",
+            "style": "width:50px;height:50px;border-radius:50%;"
+          },
+          []
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    [
+      "div",
+      {
+        "id": "aditya-premium2-backdrop",
+        "role": "dialog",
+        "aria-modal": "true",
+        "aria-hidden": "true"
+      },
+      [
+        "\n",
+        [
+          "div",
+          {
+            "id": "aditya-premium2",
+            "role": "document",
+            "aria-labelledby": "ap2-title"
+          },
+          [
+            "\n",
+            ["div", { "class": "left", "aria-hidden": "true" }, ["\n"]],
+            "\n",
+            [
+              "div",
+              { "class": "right" },
+              [
+                "\n",
+                [
+                  "button",
+                  { "class": "close2", "aria-label": "Close modal" },
+                  ["✕"]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "hdr" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      {},
+                      [
+                        "\n",
+                        ["h4", {}, ["Request a Free CRM Consultation"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Share your details and our team will connect with you to discuss your business needs."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["div", { "style": "font-size:12px;color:#94a3b8" }, []],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "form",
+                  {
+                    "id": "ap2-form",
+                    "autocomplete": "on",
+                    "novalidate": "",
+                    "action": "submit_crm_form.php",
+                    "method": "POST"
+                  },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "ap-row", "style": "margin-top:8px;" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "ap-field" },
+                          [
+                            "\n",
+                            ["label", { "for": "ap2-name" }, ["Name"]],
+                            "\n",
+                            [
+                              "input",
+                              {
+                                "id": "ap2-name",
+                                "name": "name",
+                                "type": "text",
+                                "placeholder": "Your full name",
+                                "required": ""
+                              },
+                              ["\n"]
+                            ]
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "ap-field" },
+                          [
+                            "\n",
+                            ["label", { "for": "ap2-phone" }, ["Phone"]],
+                            "\n",
+                            [
+                              "input",
+                              {
+                                "id": "ap2-phone",
+                                "name": "phone",
+                                "type": "tel",
+                                "placeholder": "+91 9xxxxxxxxx",
+                                "required": ""
+                              },
+                              ["\n"]
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "ap-row", "style": "margin-top:6px;" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "ap-field",
+                            "style": "grid-column:1 / -1;"
+                          },
+                          [
+                            "\n",
+                            [
+                              "label",
+                              { "for": "ap2-company" },
+                              ["Company (optional)"]
+                            ],
+                            "\n",
+                            [
+                              "input",
+                              {
+                                "id": "ap2-company",
+                                "name": "company",
+                                "type": "text",
+                                "placeholder": "Company name"
+                              },
+                              ["\n"]
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "select-inline" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "ap-field" },
+                          [
+                            "\n",
+                            ["label", { "for": "ap2-team" }, ["Team Size"]],
+                            "\n",
+                            [
+                              "select",
+                              {
+                                "id": "ap2-team",
+                                "class": "ap-select",
+                                "name": "team"
+                              },
+                              [
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "" },
+                                  ["Select team size"]
+                                ],
+                                "\n",
+                                ["option", { "value": "1-5" }, ["1–5"]],
+                                "\n",
+                                ["option", { "value": "6-20" }, ["6–20"]],
+                                "\n",
+                                ["option", { "value": "21-50" }, ["21–50"]],
+                                "\n",
+                                ["option", { "value": "51-200" }, ["51–200"]],
+                                "\n",
+                                ["option", { "value": "201+" }, ["201+"]],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "ap-field" },
+                          [
+                            "\n",
+                            [
+                              "label",
+                              { "for": "ap2-requirement" },
+                              ["Requirement"]
+                            ],
+                            "\n",
+                            [
+                              "select",
+                              {
+                                "id": "ap2-requirement",
+                                "class": "ap-select",
+                                "name": "requirement"
+                              },
+                              [
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "" },
+                                  ["Select requirement"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Sales CRM" },
+                                  ["Sales CRM"]
+                                ],
+                                "\n",
+                                ["option", { "value": "ERP" }, ["ERP"]],
+                                "\n",
+                                ["option", { "value": "HRMS" }, ["HRMS"]],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Integrations" },
+                                  ["Integrations"]
+                                ],
+                                "\n",
+                                [
+                                  "option",
+                                  { "value": "Customization" },
+                                  ["Customization"]
+                                ],
+                                "\n",
+                                ["option", { "value": "Other" }, ["Other"]],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "ap-field", "style": "margin-top:8px;" },
+                      [
+                        "\n",
+                        ["label", { "for": "ap2-msg" }, ["Message (optional)"]],
+                        "\n",
+                        [
+                          "textarea",
+                          {
+                            "id": "ap2-msg",
+                            "name": "message",
+                            "placeholder": "Brief details, timelines or questions"
+                          },
+                          []
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "input",
+                      { "type": "hidden", "id": "ap2-page", "name": "page" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "actions mt-2 justify-content-center" },
+                          [
+                            "\n",
+                            [
+                              "button",
+                              {
+                                "type": "submit",
+                                "class": "bg-btn5 smllbtnn lnk px-4"
+                              },
+                              ["Submit"]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "ap-note" },
+                          [
+                            "By submitting this form, you agree to be contacted by our team regarding your inquiry.",
+                            [
+                              "a",
+                              {
+                                "href": "/privacy-policy",
+                                "style": "color:#0b63df"
+                              },
+                              ["Privacy Policy"]
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ]
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  {
+                    "class": "ap-success",
+                    "id": "ap2-success",
+                    "aria-live": "polite"
+                  },
+                  [
+                    "\n",
+                    [
+                      "h3",
+                      { "style": "color:#071a45;margin:0" },
+                      ["Thanks — opening WhatsApp"]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      { "style": "color:#64748b;margin-top:8px" },
+                      [
+                        "If WhatsApp does not open automatically, message ",
+                        ["strong", {}, ["+91 8882653043"]],
+                        " with your details."
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n"
+  ],
+  "styles": [
+    "\n  #whatsapp-float {\n    position: fixed;\n    bottom: 80px;   /* Desktop view */\n    right: 20px;\n    z-index: 9999;\n  }\n\n  /* Mobile view adjustment */\n  @media (max-width: 768px) {\n    #whatsapp-float {\n      bottom: 134px;\n      right: 4px;\n    }\n  }\n",
+    "\n/* ===== MOBILE EMI LOCKER PREMIUM SIDE MENU (FIXED) ===== */\n\n.premium-mobile-menu{\n  width:100vw!important;\n  max-width:100vw!important;\n  background:linear-gradient(180deg,#f9fbff,#eef3ff);\n  border-right:1px solid rgba(15,45,90,.08);\n  overflow-y:auto;\n}\n\n/* Header */\n.premium-menu-header{\n  padding:16px!important;\n  border-bottom:1px solid rgba(0,0,0,.06);\n}\n.premium-menu-header .btn-close{\n  background:#eef2ff;\n  border-radius:50%;\n  padding:8px;\n}\n\n/* Body */\n.premium-menu-body{\n  padding:16px!important;\n}\n\n/* Profile Card */\n.premium-menu-body .profile-box{\n  background:#ffffff;\n  border-radius:20px;\n  padding:16px;\n  box-shadow:0 20px 45px rgba(15,45,90,.08);\n}\n.premium-menu-body .profile-box img{\n  width:96px;\n  height:96px;\n  border-radius:50%;\n  border:3px solid #e6ecff;\n}\n.premium-menu-body .profile-box h5{\n  margin-top:10px;\n  font-size:20px;\n  font-weight:900;\n  color:#081a3a;\n}\n\n/* Connect Box */\n\n/* MENU LIST FIX (NO CUTTING / NO OVERFLOW) */\n.premium-menu-body .phoneurlbox{\n  margin-top:18px;\n}\n.premium-menu-body .phoneurlbox .nav-item{\n  margin-bottom:10px;\n}\n.premium-menu-body .phoneurlbox .nav-link{\n  display:flex;\n  align-items:center;\n  justify-content:space-between;\n  background:#ffffff;\n  border-radius:10px;\n  padding:10px 16px;\n  box-shadow:0 14px 36px rgba(15,45,90,.06);\n}\n.premium-menu-body .phoneurlbox .nav-link span{\n  font-weight:800;\n  font-size:15px;\n  color:#081a3a;\n  white-space:normal;\n}\n.premium-menu-body .phoneurlbox img.urlicon{\n  width:22px;\n  opacity:.55;\n}\n.premium-menu-body .phoneurlbox .arrow-icon-set{\n  width:14px;\n  opacity:.6;\n}\n\n/* Section separation */\n.premium-menu-body ul.navbar-nav{\n  margin-bottom:22px;\n}\n\n/* Footer */\n.premium-menu-body .copyrightfooter{\n  margin-top:24px;\n  text-align:center;\n  font-size:12px;\n  font-weight:700;\n  color:#475569;\n}\n\n/* MOBILE FIXES */\n@media (max-width:480px){\n  .premium-mobile-menu{\n    width:100vw!important;\n    max-width:100vw!important;\n  }\n  .premium-menu-body{\n    padding:14px!important;\n  }\n}\n",
+    "\n/* ---------- Premium Center Modal (scoped) ---------- */\n#aditya-premium2-backdrop{\n  position:fixed; inset:0; background:rgba(6,18,48,0.45); backdrop-filter: blur(6px) saturate(120%);\n  display:none; align-items:center; justify-content:center; z-index:999999;\n}\n#aditya-premium2-backdrop.show{ display:flex; animation:ap-fade .36s ease-out; }\n\n@keyframes ap-fade { from {opacity:0; transform:translateY(10px)} to {opacity:1; transform:translateY(0)} }\n\n/* Modal card */\n#aditya-premium2 {\n  width:920px; max-width:94vw; border-radius:18px; overflow:hidden;\n  display:grid; grid-template-columns:420px 1fr; gap:0; box-shadow: 0 30px 80px rgba(8,25,70,0.36);\n  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,252,255,0.98));\n  border: 1px solid rgba(255,255,255,0.12);\n  transform-origin:center center;\n}\n\n/* Left visual panel */\n#aditya-premium2 .left {\n  background: linear-gradient(170deg,#071a45 0%, #0b5bd8 100%);\n  color:#fff; padding:24px; display:flex; flex-direction:column; justify-content:center; gap:12px;\n  position:relative; overflow:hidden;\n}\n#aditya-premium2 .left .logo { display:flex; gap:10px; align-items:center; }\n#aditya-premium2 .left .logo .dot { width:44px; height:44px; border-radius:8px; background:rgba(255,255,255,0.12); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; }\n#aditya-premium2 .left h3{ margin:0; font-size:20px; letter-spacing:0.2px; }\n#aditya-premium2 .left p{ margin:0; color:rgba(255,255,255,0.92); opacity:0.95; font-size:13px; line-height:1.35; }\n\n/* Left image */\n#aditya-premium2 .left .illustration{\n  position:absolute; right:-10px; bottom:-8px; width:260px; opacity:0.16; pointer-events:none;\n}\n#aditya-premium2 .left .ill-img{\n  width:260px; height:auto; object-fit:contain; display:block; filter: drop-shadow(0 14px 40px rgba(2,6,23,0.18));\n}\n\n/* Right form panel */\n#aditya-premium2 .right { padding:20px 22px; display:flex; flex-direction:column; gap:10px; position:relative; }\n#aditya-premium2 .hdr { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }\n#aditya-premium2 .hdr h4{ margin:0; font-size:18px; color:#071a45; letter-spacing:0.2px; }\n#aditya-premium2 .hdr p{ margin:0; color:#6b7280; font-size:13px; }\n\n.close2 { position:absolute; right:14px; top:12px; border:0; background:transparent; font-size:20px; color:#334155; cursor:pointer; padding:6px; border-radius:8px; }\n.close2:hover{ background:rgba(10,20,48,0.04); }\n\n/* form inputs */\n.ap-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }\n.ap-field{ display:flex; flex-direction:column; gap:6px; }\n.ap-field label{ font-size:12px; color:#475569; font-weight:700; letter-spacing:0.2px; }\n.ap-field input, .ap-field textarea, .ap-select {\n  padding:11px 12px; border-radius:10px; border:1px solid rgba(15,45,90,0.06);\n  font-size:14px; outline:none; background:#fff;\n  box-shadow: 0 8px 22px rgba(15,45,90,0.03);\n}\n.ap-field input:focus, .ap-field textarea:focus, .ap-select:focus { box-shadow: 0 14px 40px rgba(11,78,215,0.08); border-color: rgba(11,78,215,0.18); }\n\n.ap-field textarea{ min-height:84px; resize:vertical; }\n\n.select-inline{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:6px; }\n\n/* actions */\n.actions { display:flex; gap:10px; align-items:center; margin-top:6px; }\n.btn2 { padding:12px 14px; border-radius:12px; font-weight:800; cursor:pointer; border:0; }\n.btn-primary2 { background: linear-gradient(90deg,#0b63df,#0f6ee6); color:#fff; box-shadow: 0 18px 48px rgba(11,78,215,0.12); }\n.btn-light2 { background:transparent; color:#0b63df; border:1px solid rgba(11,78,215,0.08); min-width:110px; }\n\n/* small footer note */\n.ap-note{ font-size:12px; color:#64748b; margin-top:6px; }\n\n/* success screen */\n.ap-success { display:none; padding:22px; text-align:center; }\n.ap-success.show { display:block; }\n\n/* small responsive */\n@media (max-width:880px){\n  #aditya-premium2 { width:96vw; grid-template-columns:1fr; border-radius:14px; }\n  #aditya-premium2 .left{ padding:18px; min-height:120px; display:flex; align-items:flex-start; }\n  #aditya-premium2 .left .illustration{ position:absolute; right:6px; bottom:6px; width:160px; opacity:0.12; }\n  #aditya-premium2 .right{ padding:16px; }\n  .ap-row{ grid-template-columns:1fr; }\n  .select-inline{ grid-template-columns:1fr; }\n  #aditya-premium2 .left {\n    display: none;\n}\n  div#aditya-premium2 {\n        height: 85vh;\n        overflow: auto;\n        padding: 15px 0;\n        margin-top: 20px;\n}\n}\n  #aditya-premium2 .left {\n    background-image: url(https://mobileemilocker.com/images/aditya-crm-ads-image.svg) !important;\n    background-size: cover;\n  }\n"
+  ]
+}

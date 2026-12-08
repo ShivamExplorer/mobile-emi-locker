@@ -1,0 +1,761 @@
+{
+  "title": "Case Study — Retailer EMI Locker App: IMEI Locking, Dashboards, Reminders | Devolyt",
+  "links": [
+    {
+      "rel": "canonical",
+      "href": "https://mobileemilocker.com/app-development"
+    },
+    {
+      "href": "/Mobile-EMI-Locker.svg",
+      "rel": "icon",
+      "type": "image/svg+xml"
+    },
+    {
+      "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css",
+      "rel": "stylesheet"
+    },
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap",
+      "rel": "stylesheet"
+    },
+    { "href": "/css/bootstrap.min.css", "rel": "stylesheet" },
+    { "href": "/css/plugin.min.css", "rel": "stylesheet" },
+    { "href": "/css/style.css?v=1", "rel": "stylesheet" },
+    { "href": "/css/responsive.css", "rel": "stylesheet" },
+    { "href": "/css/darkmode.css", "rel": "stylesheet" }
+  ],
+  "meta": [
+    { "charset": "utf-8" },
+    {
+      "name": "description",
+      "content": "Case study: Multi‑store retailer cuts overdue EMIs by 38% using IMEI‑bound remote locking, automated reminders, and real‑time dashboards. Built by Devolyt in 30–45 days."
+    },
+    {
+      "name": "keywords",
+      "content": "EMI Locker case study, retailer app, IMEI lock, EMI reminders, dashboards, Devolyt, Aditya Gupta"
+    },
+    { "name": "author", "content": "Devolyt Technologies Private Limited" },
+    { "name": "viewport", "content": "width=device-width, initial-scale=1.0" },
+    { "http-equiv": "X-UA-Compatible", "content": "IE=edge" },
+    { "name": "theme-color", "content": "#0c53d8" },
+    {
+      "property": "og:title",
+      "content": "Case Study — Retailer EMI Locker App"
+    },
+    {
+      "property": "og:description",
+      "content": "38% fewer overdues with IMEI lock, reminders & dashboards — deployed in 30–45 days."
+    },
+    { "property": "og:type", "content": "website" },
+    {
+      "property": "og:url",
+      "content": "https://mobileemilocker.com/case-study/retailer-emi-locker"
+    },
+    {
+      "property": "og:image",
+      "content": "https://mobileemilocker.com/Mobile-EMI-Locker.svg"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Mobile EMI Locker — Devolyt Technologies"
+    },
+    { "name": "twitter:card", "content": "summary_large_image" },
+    { "name": "twitter:title", "content": "Retailer EMI Locker — Case Study" },
+    {
+      "name": "twitter:description",
+      "content": "How Devolyt reduced retailer overdues by 38% with IMEI‑bound control and reminders."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://mobileemilocker.com/Mobile-EMI-Locker.svg"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"
+    }
+  ],
+  "nodes": [
+    "\n",
+    ["react-header", {}, []],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    [
+      "main",
+      { "class": "csd-wrap" },
+      [
+        "\n",
+        "\n",
+        [
+          "section",
+          { "class": "csd-hero" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "csd-container" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "csd-bread" },
+                  [
+                    ["a", { "href": "/" }, ["Home"]],
+                    " ",
+                    ["a", { "href": "/case-studies" }, ["Case Studies"]],
+                    " Details"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "csd-hero-card" },
+                  [
+                    "\n",
+                    [
+                      "span",
+                      { "class": "csd-eyebrow" },
+                      [
+                        ["i", { "class": "fas fa-shield-alt" }, []],
+                        " Mobile EMI Locker — Case Study"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "h1",
+                      { "class": "csd-title" },
+                      [
+                        "Retailer App — Fast Collections with IMEI‑Bound Locking"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "csd-sub" },
+                      [
+                        "How a multi‑store retailer reduced overdue EMIs by 38% in 60 days using IMEI‑bound remote locking, automated reminders and real‑time dashboards — built and deployed by Devolyt in 30–45 days with zero downtime."
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      { "class": "csd-trust" },
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " 30–45 Day Go‑Live"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " IMEI‑Bound Security"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " 1‑Year Support"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                ["div", { "class": "csd-divider" }, []],
+                "\n",
+                "\n",
+                [
+                  "div",
+                  { "class": "csd-meta" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "card" },
+                      [
+                        "\n",
+                        [
+                          "span",
+                          { "class": "ico" },
+                          [["i", { "class": "fas fa-store" }, []]]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {},
+                          [
+                            ["div", { "class": "k" }, ["Industry"]],
+                            [
+                              "div",
+                              { "class": "v" },
+                              ["Consumer Electronics Retail"]
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "card" },
+                      [
+                        "\n",
+                        [
+                          "span",
+                          { "class": "ico" },
+                          [["i", { "class": "fas fa-tasks" }, []]]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {},
+                          [
+                            ["div", { "class": "k" }, ["Scope"]],
+                            [
+                              "div",
+                              { "class": "v" },
+                              ["Retailer Android + Web Panel"]
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "card" },
+                      [
+                        "\n",
+                        [
+                          "span",
+                          { "class": "ico" },
+                          [["i", { "class": "fas fa-rocket" }, []]]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {},
+                          [
+                            ["div", { "class": "k" }, ["Go‑Live"]],
+                            ["div", { "class": "v" }, ["42 Days"]]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "card" },
+                      [
+                        "\n",
+                        [
+                          "span",
+                          { "class": "ico" },
+                          [["i", { "class": "fas fa-chart-line" }, []]]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {},
+                          [
+                            ["div", { "class": "k" }, ["Impact"]],
+                            ["div", { "class": "v" }, ["‑38% Overdues"]]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        "\n",
+        [
+          "div",
+          { "class": "csd-container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "csd-banner" },
+              [
+                "\n",
+                [
+                  "img",
+                  {
+                    "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1600&auto=format&fit=crop",
+                    "alt": "EMI Locker case study banner"
+                  },
+                  []
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        "\n",
+        [
+          "section",
+          { "class": "csd-body" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "csd-container csd-grid" },
+              [
+                "\n",
+                "\n",
+                [
+                  "article",
+                  { "class": "csd-card" },
+                  [
+                    "\n",
+                    ["h3", {}, ["Business Challenge"]],
+                    "\n",
+                    [
+                      "ul",
+                      { "class": "csd-list" },
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            [
+                              "span",
+                              { "class": "ico" },
+                              [["i", { "class": "fas fa-exclamation" }, []]]
+                            ],
+                            [
+                              "span",
+                              {},
+                              [
+                                "High EMI defaults due to manual follow‑ups and delayed reminders."
+                              ]
+                            ]
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            [
+                              "span",
+                              { "class": "ico" },
+                              [["i", { "class": "fas fa-exclamation" }, []]]
+                            ],
+                            [
+                              "span",
+                              {},
+                              [
+                                "Lack of single dashboard for dues, collections and device status."
+                              ]
+                            ]
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            [
+                              "span",
+                              { "class": "ico" },
+                              [["i", { "class": "fas fa-exclamation" }, []]]
+                            ],
+                            [
+                              "span",
+                              {},
+                              [
+                                "No standardized process across multiple store locations."
+                              ]
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h3", { "style": "margin-top:18px" }, ["Our Solution"]],
+                    "\n",
+                    [
+                      "ul",
+                      { "class": "csd-list" },
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            [
+                              "span",
+                              { "class": "ico" },
+                              [["i", { "class": "fas fa-lock" }, []]]
+                            ],
+                            [
+                              "span",
+                              {},
+                              [
+                                "IMEI‑bound remote locking with role‑based access for staff and auditors."
+                              ]
+                            ]
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            [
+                              "span",
+                              { "class": "ico" },
+                              [["i", { "class": "fas fa-bell" }, []]]
+                            ],
+                            [
+                              "span",
+                              {},
+                              [
+                                "Automated SMS / WhatsApp / Email reminders tied to EMI schedules."
+                              ]
+                            ]
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            [
+                              "span",
+                              { "class": "ico" },
+                              [["i", { "class": "fas fa-chart-line" }, []]]
+                            ],
+                            [
+                              "span",
+                              {},
+                              [
+                                "Real‑time dashboards for dues, settlements, recovery performance."
+                              ]
+                            ]
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            [
+                              "span",
+                              { "class": "ico" },
+                              [["i", { "class": "fas fa-cloud" }, []]]
+                            ],
+                            [
+                              "span",
+                              {},
+                              [
+                                "Cloud hosting with daily backups and analytics for branch‑wise insights."
+                              ]
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h3", { "style": "margin-top:18px" }, ["Results"]],
+                    "\n",
+                    [
+                      "ul",
+                      { "class": "csd-list" },
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            [
+                              "span",
+                              { "class": "ico" },
+                              [["i", { "class": "fas fa-percentage" }, []]]
+                            ],
+                            [
+                              "span",
+                              {},
+                              [
+                                "38% reduction in overdue EMIs within 60 days of rollout."
+                              ]
+                            ]
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            [
+                              "span",
+                              { "class": "ico" },
+                              [["i", { "class": "fas fa-bolt" }, []]]
+                            ],
+                            [
+                              "span",
+                              {},
+                              [
+                                "Same‑day device control for defaulters; improved recovery SLA."
+                              ]
+                            ]
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            [
+                              "span",
+                              { "class": "ico" },
+                              [["i", { "class": "fas fa-user-check" }, []]]
+                            ],
+                            [
+                              "span",
+                              {},
+                              [
+                                "Better staff accountability with activity logs and permissions."
+                              ]
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                "\n",
+                [
+                  "aside",
+                  { "class": "csd-card" },
+                  [
+                    "\n",
+                    ["h3", {}, ["Tech Stack"]],
+                    "\n",
+                    [
+                      "div",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "span",
+                          { "class": "csd-pill" },
+                          [
+                            ["i", { "class": "fas fa-mobile-alt" }, []],
+                            " Android (Kotlin)"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "span",
+                          { "class": "csd-pill" },
+                          [
+                            ["i", { "class": "fas fa-server" }, []],
+                            " Laravel / Node"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "span",
+                          { "class": "csd-pill" },
+                          [
+                            ["i", { "class": "fas fa-database" }, []],
+                            " MySQL / MongoDB"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "span",
+                          { "class": "csd-pill" },
+                          [
+                            ["i", { "class": "fas fa-shield-alt" }, []],
+                            " Secure REST APIs"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "span",
+                          { "class": "csd-pill" },
+                          [
+                            ["i", { "class": "fas fa-globe" }, []],
+                            " Web Admin Panels"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h3", { "style": "margin-top:18px" }, ["Screens & Admin"]],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "csd-gallery" },
+                      [
+                        "\n",
+                        [
+                          "img",
+                          {
+                            "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=900&auto=format&fit=crop",
+                            "alt": "App screen 1"
+                          },
+                          []
+                        ],
+                        "\n",
+                        [
+                          "img",
+                          {
+                            "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=900&auto=format&fit=crop",
+                            "alt": "App screen 2"
+                          },
+                          []
+                        ],
+                        "\n",
+                        [
+                          "img",
+                          {
+                            "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=900&auto=format&fit=crop",
+                            "alt": "Admin panel"
+                          },
+                          []
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        "\n",
+        [
+          "section",
+          { "class": "csd-start" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "csd-container" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "head" },
+                  [
+                    "\n",
+                    [
+                      "span",
+                      { "class": "eyebrow" },
+                      [
+                        ["i", { "class": "fas fa-bolt" }, []],
+                        " Want to build your own Mobile EMI Locker?"
+                      ]
+                    ],
+                    "\n",
+                    ["h2", {}, ["Start Your Mobile EMI Locker Journey"]],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "sub" },
+                      [
+                        "Distributor, Retailer & Customer Apps • Super Admin & Web Panels • IMEI‑bound security • Real‑time dashboards • Automated reminders"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cta" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      { "class": "btn-call", "href": "tel:+918882653043" },
+                      [
+                        ["i", { "class": "fas fa-phone-alt" }, []],
+                        " Call: +91 8882653043"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "a",
+                      {
+                        "class": "btn-primary",
+                        "href": "https://wa.me/918882653043",
+                        "target": "_blank",
+                        "rel": "noopener"
+                      },
+                      [
+                        ["i", { "class": "fab fa-whatsapp" }, []],
+                        " Chat on WhatsApp"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    ["react-footer", {}, []],
+    "\n",
+    "\n",
+    "\n"
+  ],
+  "styles": [
+    "\n  :root{\n    --brand:#0c53d8;\n    --brand-2:#3257db;\n    --ink:#0f172a;\n    --muted:#475569;\n    --surface:#ffffff;\n    --bg:#ffffff;\n    --chip:#eaf0ff;\n    --border:#e6ecff;\n    --shadow:0 10px 24px rgba(12,83,216,.10);\n  }\n  .csd-wrap{background:var(--bg);overflow-x:hidden;}\n  .csd-container{max-width:100%;margin:0 auto;padding-left:clamp(14px,5vw,48px);padding-right:clamp(14px,5vw,48px);}\n  .csd-hero{position:relative;min-height:62vh;padding:92px 0;background:\n    radial-gradient(1200px 600px at 0% 0%, rgba(12,83,216,.14), transparent 60%),\n    radial-gradient(1200px 600px at 100% 0%, rgba(50,87,219,.14), transparent 60%),\n    linear-gradient(180deg,#f7f9ff,#ffffff);}\n  .csd-hero:before,.csd-hero:after{content:\"\";position:absolute;filter:blur(40px);opacity:.25;z-index:0}\n  .csd-hero:before{top:-60px;left:-40px;width:360px;height:360px;background:radial-gradient(circle at 30% 30%, #0c53d8, transparent 60%)}\n  .csd-hero:after{bottom:-80px;right:-40px;width:420px;height:420px;background:radial-gradient(circle at 70% 70%, #3257db, transparent 60%)}\n  .csd-title{margin:14px 0 8px;font-size:44px;line-height:1.14;font-weight:900;color:var(--ink);\n    background:linear-gradient(90deg,var(--ink),#1e293b);-webkit-background-clip:text;background-clip:text;color:transparent;}\n  .csd-sub{max-width:1100px;color:var(--muted);line-height:1.85;font-size:17px}\n  .csd-bread{margin-top:14px;font-size:13px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center}\n  .csd-bread a{color:var(--brand);text-decoration:none}\n  .csd-divider{height:3px;background:linear-gradient(90deg,transparent,var(--brand),transparent);margin:26px auto 0;border-radius:3px;box-shadow:0 6px 18px rgba(12,83,216,.25)}\n\n  /* Hero enhancements */\n  /* HERO card wrapper and refinements */\n  .csd-hero-card{\n    position:relative; z-index:1; margin-top:18px;\n    border:1px solid var(--border); border-radius:20px;\n    background:linear-gradient(180deg, rgba(255,255,255,.78), rgba(255,255,255,.92));\n    backdrop-filter:saturate(140%) blur(8px);\n    box-shadow:0 20px 40px rgba(12,83,216,.12);\n    padding:22px 22px 18px 22px;\n    max-width:95%;\n    margin-left:auto;\n    margin-right:auto;\n    text-align:center;\n  }\n  .csd-hero-card .csd-title{margin:12px 0 8px}\n  .csd-hero-card .csd-sub{margin:6px 0 0}\n  .csd-bread{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin-top:14px;font-size:13px}\n  .csd-bread a{position:relative;padding-right:12px}\n  .csd-bread a:not(:last-child)::after{content:\"›\";position:absolute;right:2px;top:0;color:#64748b}\n  .csd-trust{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0;padding:0;list-style:none;justify-content:center}\n  .csd-trust li{display:inline-flex;align-items:center;gap:8px;background:var(--chip);border:1px solid var(--border);padding:8px 12px;border-radius:999px;font-size:13px;color:#1f2a44;box-shadow:0 8px 18px rgba(2,6,23,.06)}\n  .csd-trust li i{color:var(--brand)}\n  @media (max-width:768px){\n    .csd-hero-card{padding:18px;border-radius:16px}\n  }\n  .csd-eyebrow{\n    display:inline-flex;align-items:center;gap:8px;\n    padding:6px 12px;border-radius:999px;\n    background:linear-gradient(135deg,rgba(12,83,216,.08),rgba(50,87,219,.08));\n    border:1px solid var(--border);color:#1f2a44;font-weight:700;font-size:12px;letter-spacing:.3px;text-transform:uppercase\n  }\n  .csd-eyebrow i{color:var(--brand)}\n  .csd-hero .hero-head{position:relative;z-index:1;margin-top:12px}\n  .csd-trust{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 0;padding:0;list-style:none;justify-content:center}\n  .csd-trust li{background:var(--chip);border:1px solid var(--border);padding:8px 12px;border-radius:999px;font-size:13px;color:#334155}\n  /* Meta cards typography */\n  .csd-meta .card .k{font-size:11px;letter-spacing:.4px;color:var(--muted);text-transform:uppercase;font-weight:700;margin-bottom:6px}\n  .csd-meta .card .v{font-size:18px;font-weight:900;color:var(--ink)}\n  .csd-meta .card .ico{width:28px;height:28px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;margin-right:10px;\n    background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}\n  .csd-meta{align-items:stretch}\n  .csd-meta .card{display:flex;align-items:center;gap:12px}\n  /* Responsive hero adjustments */\n  @media (max-width:768px){\n    .csd-hero{min-height:unset;padding:70px 0}\n    .csd-title{font-size:32px;line-height:1.18}\n    .csd-sub{font-size:15px}\n    .csd-trust{gap:8px}\n    .csd-meta{grid-template-columns:1fr 1fr}\n  }\n\n  /* Meta strip */\n  .csd-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px;max-width:95%;margin-left:auto;margin-right:auto}\n  .csd-meta .card{background:rgba(255,255,255,.75);backdrop-filter:saturate(140%) blur(8px);border:1px solid var(--border);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}\n\n  /* Two column body */\n  .csd-body{padding:54px 0}\n  .csd-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:start}\n  .csd-card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:24px 24px 20px 24px;box-shadow:0 12px 28px rgba(2,6,23,.10)}\n  .csd-card h3{margin:0 0 10px;font-size:20px;color:var(--ink)}\n  .csd-list{margin:0;padding:0;list-style:none}\n  .csd-list li{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;margin:10px 0}\n  .csd-list .ico{width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,var(--brand),var(--brand-2));\n    display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;flex:0 0 22px}\n  .csd-pill{display:inline-flex;align-items:center;gap:8px;background:var(--chip);border:1px solid var(--border);\n    padding:8px 12px;border-radius:999px;font-size:13px;color:#1f2a44;margin:6px 6px 0 0}\n\n  /* Gallery */\n  .csd-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}\n  .csd-gallery img{width:100%;height:220px;object-fit:cover;border-radius:14px;border:1px solid var(--border);box-shadow:var(--shadow);transition:transform .25s ease}\n  .csd-gallery img:hover{transform:scale(1.02)}\n\n  /* CTA */\n  .csd-cta{margin-top:30px;padding:20px;border-radius:16px;background:\n    linear-gradient(135deg,rgba(12,83,216,.08),rgba(50,87,219,.08));border:1px solid var(--border)}\n  .csd-cta .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}\n  .btn-primary{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));\n    color:#fff !important;font-weight:700;border:none;border-radius:12px;padding:13px 20px;text-decoration:none;box-shadow:0 12px 24px rgba(12,83,216,.25);transition:transform .18s ease, box-shadow .18s ease}\n  .btn-primary:hover{transform:translateY(-1px);box-shadow:0 16px 32px rgba(12,83,216,.28)}\n  .btn-line{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--brand);color:var(--brand);font-weight:700;border-radius:12px;padding:13px 20px;text-decoration:none;background:#fff;transition:transform .18s ease, box-shadow .18s ease}\n  .btn-line:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(12,83,216,.16)}\n\n  /* Full-bleed banner image */\n  .csd-banner{margin:26px 0;border-radius:16px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow)}\n  .csd-banner img{width:100%;max-height:520px;object-fit:cover;display:block}\n\n  /* Responsive */\n  @media (max-width:1024px){\n    .csd-meta{grid-template-columns:repeat(2,1fr)}\n    .csd-grid{grid-template-columns:1fr}\n    .csd-gallery{grid-template-columns:repeat(2,1fr)}\n  }\n  @media (max-width:560px){\n    .csd-title{font-size:30px}\n    .csd-gallery{grid-template-columns:1fr}\n    .csd-banner img{max-height:260px}\n  }\n\n  /* Start-Your-Journey section — Premium */\n  .csd-start{\n    position:relative;\n    padding:72px 0;\n    background:\n      radial-gradient(1000px 420px at 10% -10%, rgba(12,83,216,.10), transparent 60%),\n      radial-gradient(900px 380px at 100% 0%, rgba(50,87,219,.10), transparent 60%),\n      linear-gradient(180deg,#f7f9ff,#ffffff);\n    overflow:hidden;\n  }\n  .csd-start:before,\n  .csd-start:after{\n    content:\"\";\n    position:absolute;\n    filter:blur(48px);\n    opacity:.25;\n    pointer-events:none;\n  }\n  .csd-start:before{top:-80px;left:-60px;width:360px;height:360px;background:radial-gradient(circle at 40% 40%, #0c53d8, transparent 60%)}\n  .csd-start:after{bottom:-90px;right:-60px;width:420px;height:420px;background:radial-gradient(circle at 60% 60%, #3257db, transparent 60%)}\n\n  .csd-start .head{max-width:980px;margin:0 auto 10px auto;text-align:center}\n  .csd-start .eyebrow{\n    display:inline-flex;align-items:center;gap:8px;\n    padding:6px 12px;border-radius:999px;\n    background:linear-gradient(135deg,rgba(12,83,216,.10),rgba(50,87,219,.10));\n    border:1px solid var(--border);\n    color:#1f2a44;font-weight:800;font-size:12px;letter-spacing:.35px;text-transform:uppercase\n  }\n  .csd-start h2{\n    margin:12px 0 10px;\n    font-size:34px;line-height:1.18;font-weight:900;\n    background:linear-gradient(90deg,#0f172a,#1e293b);-webkit-background-clip:text;background-clip:text;color:transparent\n  }\n  .csd-start p.sub{margin:8px auto 0;max-width:820px;color:var(--muted);font-size:16px;line-height:1.75}\n\n  .csd-start .grid{margin-top:22px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}\n  .csd-start .item{\n    position:relative;\n    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;\n    text-align:center;\n    padding:18px 16px 16px 16px;\n    border-radius:16px;\n    border:1px solid var(--border);\n    background:linear-gradient(180deg, rgba(255,255,255,.82), rgba(255,255,255,.94));\n    backdrop-filter:saturate(140%) blur(8px);\n    box-shadow:0 12px 28px rgba(2,6,23,.08);\n    transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;\n    min-height:140px;\n  }\n  .csd-start .item:hover{\n    transform:translateY(-4px);\n    box-shadow:0 18px 36px rgba(12,83,216,.18);\n    border-color:#dfe6ff;\n  }\n  .csd-start .item .ico{\n    width:48px;height:48px;border-radius:12px;\n    display:flex;align-items:center;justify-content:center;\n    background:linear-gradient(135deg,var(--brand),var(--brand-2));\n    color:#fff;font-size:20px;\n    box-shadow:0 8px 18px rgba(12,83,216,.25);\n  }\n  .csd-start .item .ttl{font-size:14px;font-weight:800;color:#1f2a44;line-height:1.35}\n  .csd-start .item i{color:#fff}\n\n  .csd-start .cta{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center}\n  .btn-call{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--brand);color:#fff !important;background:linear-gradient(135deg,#0b3fb0,#0c53d8);font-weight:800;border-radius:12px;padding:13px 20px;text-decoration:none;box-shadow:0 12px 24px rgba(12,83,216,.25);transition:transform .18s ease, box-shadow .18s ease}\n  .btn-call i{color:#fff}\n  .btn-call:hover{transform:translateY(-1px);box-shadow:0 16px 32px rgba(12,83,216,.28)}\n\n  @media (max-width:1180px){.csd-start .grid{grid-template-columns:repeat(3,1fr)}}\n  @media (max-width:900px){.csd-start .grid{grid-template-columns:repeat(2,1fr)}}\n  @media (max-width:560px){\n    .csd-start h2{font-size:26px}\n    .csd-start .grid{grid-template-columns:1fr}\n    .csd-start .item{min-height:120px}\n  }\n  /* Make all major blocks stretch full-bleed with safe paddings via .csd-container */\n  .csd-wrap section, .csd-wrap .csd-banner, .csd-wrap .csd-cta{width:100%}\n",
+    "\n  #whatsapp-float {\n    position: fixed;\n    bottom: 80px;   /* Desktop view */\n    right: 20px;\n    z-index: 9999;\n  }\n\n  /* Mobile view adjustment */\n  @media (max-width: 768px) {\n    #whatsapp-float {\n      bottom: 134px;\n      right: 4px;\n    }\n  }\n",
+    "\n/* ===== MOBILE EMI LOCKER PREMIUM SIDE MENU (FIXED) ===== */\n\n.premium-mobile-menu{\n  width:100vw!important;\n  max-width:100vw!important;\n  background:linear-gradient(180deg,#f9fbff,#eef3ff);\n  border-right:1px solid rgba(15,45,90,.08);\n  overflow-y:auto;\n}\n\n/* Header */\n.premium-menu-header{\n  padding:16px!important;\n  border-bottom:1px solid rgba(0,0,0,.06);\n}\n.premium-menu-header .btn-close{\n  background:#eef2ff;\n  border-radius:50%;\n  padding:8px;\n}\n\n/* Body */\n.premium-menu-body{\n  padding:16px!important;\n}\n\n/* Profile Card */\n.premium-menu-body .profile-box{\n  background:#ffffff;\n  border-radius:20px;\n  padding:16px;\n  box-shadow:0 20px 45px rgba(15,45,90,.08);\n}\n.premium-menu-body .profile-box img{\n  width:96px;\n  height:96px;\n  border-radius:50%;\n  border:3px solid #e6ecff;\n}\n.premium-menu-body .profile-box h5{\n  margin-top:10px;\n  font-size:20px;\n  font-weight:900;\n  color:#081a3a;\n}\n\n/* Connect Box */\n\n/* MENU LIST FIX (NO CUTTING / NO OVERFLOW) */\n.premium-menu-body .phoneurlbox{\n  margin-top:18px;\n}\n.premium-menu-body .phoneurlbox .nav-item{\n  margin-bottom:10px;\n}\n.premium-menu-body .phoneurlbox .nav-link{\n  display:flex;\n  align-items:center;\n  justify-content:space-between;\n  background:#ffffff;\n  border-radius:10px;\n  padding:10px 16px;\n  box-shadow:0 14px 36px rgba(15,45,90,.06);\n}\n.premium-menu-body .phoneurlbox .nav-link span{\n  font-weight:800;\n  font-size:15px;\n  color:#081a3a;\n  white-space:normal;\n}\n.premium-menu-body .phoneurlbox img.urlicon{\n  width:22px;\n  opacity:.55;\n}\n.premium-menu-body .phoneurlbox .arrow-icon-set{\n  width:14px;\n  opacity:.6;\n}\n\n/* Section separation */\n.premium-menu-body ul.navbar-nav{\n  margin-bottom:22px;\n}\n\n/* Footer */\n.premium-menu-body .copyrightfooter{\n  margin-top:24px;\n  text-align:center;\n  font-size:12px;\n  font-weight:700;\n  color:#475569;\n}\n\n/* MOBILE FIXES */\n@media (max-width:480px){\n  .premium-mobile-menu{\n    width:100vw!important;\n    max-width:100vw!important;\n  }\n  .premium-menu-body{\n    padding:14px!important;\n  }\n}\n",
+    "\n/* ---------- Premium Center Modal (scoped) ---------- */\n#aditya-premium2-backdrop{\n  position:fixed; inset:0; background:rgba(6,18,48,0.45); backdrop-filter: blur(6px) saturate(120%);\n  display:none; align-items:center; justify-content:center; z-index:999999;\n}\n#aditya-premium2-backdrop.show{ display:flex; animation:ap-fade .36s ease-out; }\n\n@keyframes ap-fade { from {opacity:0; transform:translateY(10px)} to {opacity:1; transform:translateY(0)} }\n\n/* Modal card */\n#aditya-premium2 {\n  width:920px; max-width:94vw; border-radius:18px; overflow:hidden;\n  display:grid; grid-template-columns:420px 1fr; gap:0; box-shadow: 0 30px 80px rgba(8,25,70,0.36);\n  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,252,255,0.98));\n  border: 1px solid rgba(255,255,255,0.12);\n  transform-origin:center center;\n}\n\n/* Left visual panel */\n#aditya-premium2 .left {\n  background: linear-gradient(170deg,#071a45 0%, #0b5bd8 100%);\n  color:#fff; padding:24px; display:flex; flex-direction:column; justify-content:center; gap:12px;\n  position:relative; overflow:hidden;\n}\n#aditya-premium2 .left .logo { display:flex; gap:10px; align-items:center; }\n#aditya-premium2 .left .logo .dot { width:44px; height:44px; border-radius:8px; background:rgba(255,255,255,0.12); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; }\n#aditya-premium2 .left h3{ margin:0; font-size:20px; letter-spacing:0.2px; }\n#aditya-premium2 .left p{ margin:0; color:rgba(255,255,255,0.92); opacity:0.95; font-size:13px; line-height:1.35; }\n\n/* Left image */\n#aditya-premium2 .left .illustration{\n  position:absolute; right:-10px; bottom:-8px; width:260px; opacity:0.16; pointer-events:none;\n}\n#aditya-premium2 .left .ill-img{\n  width:260px; height:auto; object-fit:contain; display:block; filter: drop-shadow(0 14px 40px rgba(2,6,23,0.18));\n}\n\n/* Right form panel */\n#aditya-premium2 .right { padding:20px 22px; display:flex; flex-direction:column; gap:10px; position:relative; }\n#aditya-premium2 .hdr { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }\n#aditya-premium2 .hdr h4{ margin:0; font-size:18px; color:#071a45; letter-spacing:0.2px; }\n#aditya-premium2 .hdr p{ margin:0; color:#6b7280; font-size:13px; }\n\n.close2 { position:absolute; right:14px; top:12px; border:0; background:transparent; font-size:20px; color:#334155; cursor:pointer; padding:6px; border-radius:8px; }\n.close2:hover{ background:rgba(10,20,48,0.04); }\n\n/* form inputs */\n.ap-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }\n.ap-field{ display:flex; flex-direction:column; gap:6px; }\n.ap-field label{ font-size:12px; color:#475569; font-weight:700; letter-spacing:0.2px; }\n.ap-field input, .ap-field textarea, .ap-select {\n  padding:11px 12px; border-radius:10px; border:1px solid rgba(15,45,90,0.06);\n  font-size:14px; outline:none; background:#fff;\n  box-shadow: 0 8px 22px rgba(15,45,90,0.03);\n}\n.ap-field input:focus, .ap-field textarea:focus, .ap-select:focus { box-shadow: 0 14px 40px rgba(11,78,215,0.08); border-color: rgba(11,78,215,0.18); }\n\n.ap-field textarea{ min-height:84px; resize:vertical; }\n\n.select-inline{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:6px; }\n\n/* actions */\n.actions { display:flex; gap:10px; align-items:center; margin-top:6px; }\n.btn2 { padding:12px 14px; border-radius:12px; font-weight:800; cursor:pointer; border:0; }\n.btn-primary2 { background: linear-gradient(90deg,#0b63df,#0f6ee6); color:#fff; box-shadow: 0 18px 48px rgba(11,78,215,0.12); }\n.btn-light2 { background:transparent; color:#0b63df; border:1px solid rgba(11,78,215,0.08); min-width:110px; }\n\n/* small footer note */\n.ap-note{ font-size:12px; color:#64748b; margin-top:6px; }\n\n/* success screen */\n.ap-success { display:none; padding:22px; text-align:center; }\n.ap-success.show { display:block; }\n\n/* small responsive */\n@media (max-width:880px){\n  #aditya-premium2 { width:96vw; grid-template-columns:1fr; border-radius:14px; }\n  #aditya-premium2 .left{ padding:18px; min-height:120px; display:flex; align-items:flex-start; }\n  #aditya-premium2 .left .illustration{ position:absolute; right:6px; bottom:6px; width:160px; opacity:0.12; }\n  #aditya-premium2 .right{ padding:16px; }\n  .ap-row{ grid-template-columns:1fr; }\n  .select-inline{ grid-template-columns:1fr; }\n  #aditya-premium2 .left {\n    display: none;\n}\n  div#aditya-premium2 {\n        height: 85vh;\n        overflow: auto;\n        padding: 15px 0;\n        margin-top: 20px;\n}\n}\n  #aditya-premium2 .left {\n    background-image: url(https://mobileemilocker.com/images/aditya-crm-ads-image.svg) !important;\n    background-size: cover;\n  }\n"
+  ]
+}

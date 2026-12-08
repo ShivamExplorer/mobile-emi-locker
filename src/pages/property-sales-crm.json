@@ -1,0 +1,3506 @@
+{
+  "title": "Top Rated Mobile App Development Company | Aditya CRM - Devolyt Technologies",
+  "links": [
+    { "rel": "canonical", "href": "https://adityacrm.com/" },
+    {
+      "href": "/images/aditya-gupta-noida-logo.png",
+      "rel": "icon",
+      "type": "image/png"
+    },
+    { "href": "/css/swiper.min.css", "rel": "stylesheet" },
+    { "href": "/css/bootstrap.min.css", "rel": "stylesheet" },
+    { "href": "/css/plugin.min.css", "rel": "stylesheet" },
+    {
+      "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css",
+      "rel": "stylesheet"
+    },
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap",
+      "rel": "stylesheet"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css",
+      "integrity": "sha512-yHknP1/AwR+yx26cB1y0cjvQUMvEa2PFzt1c9LlS4pRQ5NOTZFWbhBig+X9G9eYW/8m0/4OXNx8pxJ6z57x0dw==",
+      "crossorigin": "anonymous",
+      "referrerpolicy": "no-referrer"
+    },
+    { "href": "/css/style.css?v=1", "rel": "stylesheet" },
+    { "href": "/css/responsive.css", "rel": "stylesheet" },
+    { "href": "/css/darkmode.css", "rel": "stylesheet" }
+  ],
+  "meta": [
+    { "charset": "utf-8" },
+    {
+      "name": "description",
+      "content": "Aditya CRM, Founder & CEO of Devolyt Technologies Private Limited, specializes in building Mobile Apps, CRM, and Portals. We offer innovative business solutions with a focus on ease of use and minimum IT investment, empowering businesses to scale efficiently."
+    },
+    {
+      "name": "keywords",
+      "content": "Business Solutions, Mobile App Development, iOS App Development, Android App Development, Flutter App Development, eCommerce Website Development, CRM Development, Portal Development, Website Development, IT Consulting, Digital Marketing, Aditya CRM, Aditya CRM Noida, Devolyt Technologies"
+    },
+    {
+      "name": "author",
+      "content": "Aditya CRM, Founder & CEO, Devolyt Technologies Private Limited"
+    },
+    { "name": "viewport", "content": "width=device-width, initial-scale=1.0" },
+    { "http-equiv": "X-UA-Compatible", "content": "IE=edge" },
+    { "name": "theme-color", "content": "#2e2a8f" },
+    {
+      "property": "og:title",
+      "content": "Top Rated Mobile App Development Company | Aditya CRM - Devolyt Technologies"
+    },
+    {
+      "property": "og:description",
+      "content": "We specialize in developing mobile apps, CRMs, and business portals to help companies scale with minimum IT investment."
+    },
+    { "property": "og:type", "content": "website" },
+    { "property": "og:url", "content": "https://www.adityacrm.com/" },
+    {
+      "property": "og:image",
+      "content": "https://www.adityacrm.com/images/aditya-gupta-noida-logo.png"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Aditya CRM - Devolyt Technologies"
+    },
+    { "name": "twitter:card", "content": "summary_large_image" },
+    {
+      "name": "twitter:title",
+      "content": "Top Rated Mobile App Development Company | Aditya CRM - Devolyt Technologies"
+    },
+    {
+      "name": "twitter:description",
+      "content": "We build Mobile Apps, CRMs, and Portals that empower businesses to grow with ease and minimum IT investment."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://www.adityacrm.com/images/aditya-gupta-noida-logo.png"
+    },
+    { "name": "twitter:creator", "content": "@Aditya_noida" },
+    { "name": "robots", "content": "index, follow" },
+    { "name": "googlebot", "content": "index, follow" },
+    { "name": "bingbot", "content": "index, follow" }
+  ],
+  "scripts": [
+    {
+      "schema": "\n        {\n            \"@context\": \"https://schema.org\",\n            \"@type\": \"WebSite\",\n            \"url\": \"https://www.adityacrm.com/\",\n            \"name\": \"Aditya CRM\",\n            \"description\": \"Official website of Aditya CRM, Founder & CEO of Devolyt Technologies Private Limited. Specializing in mobile app development, website development, and custom software solutions.\",\n            \"publisher\": {\n                \"@type\": \"Organization\",\n                \"name\": \"Devolyt Technologies Private Limited\",\n                \"url\": \"https://www.devolyt.com\"\n            },\n            \"potentialAction\": {\n                \"@type\": \"SearchAction\",\n                \"target\": \"https://www.adityacrm.com/search?q={search_term_string}\",\n                \"query-input\": \"required name=search_term_string\"\n            },\n            \"contactPoint\": [{\n                    \"@type\": \"ContactPoint\",\n                    \"telephone\": \"+91 8882653043\",\n                    \"contactType\": \"Customer Service\",\n                    \"areaServed\": \"IN\",\n                    \"availableLanguage\": \"English, Hindi\"\n                },\n                {\n                    \"@type\": \"ContactPoint\",\n                    \"telephone\": \"+91 8882653043\",\n                    \"contactType\": \"Customer Service\",\n                    \"areaServed\": \"IN\",\n                    \"availableLanguage\": \"Hindi\"\n                }\n            ],\n            \"sameAs\": [\n                \"https://www.linkedin.com/in/aditya-gupta-noida/\",\n                \"https://twitter.com/Aditya_noida\",\n                \"https://www.instagram.com/aditya.noida\",\n                \"https://www.facebook.com/aditya.app.developer\"\n            ]\n        }\n    "
+    },
+    {
+      "src": "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"
+    },
+    {
+      "src": "https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"
+    },
+    { "src": "/js/swiper.min.js" },
+    {
+      "code": "\n    \n$('.one-time').slick({\n    dots: true,\n    infinite: true,\n    speed: 300,\n    slidesToShow: 1,\n    adaptiveHeight: true,\n    arrows: true\n    });\n\t\t\n\n        document.addEventListener(\"DOMContentLoaded\", function() {\n            const tabs = document.querySelectorAll(\".nav-link\");\n            const tabWork = document.querySelector(\".tab-work\");\n\n            // Function to update the gradient background\n            function updateGradientBackground(tabId) {\n                // Remove any existing gradient background classes\n                tabWork.className = \"tab-work\"; // Reset to default class\n\n                // Add the appropriate gradient background class\n                if (tabId === \"tab1\") {\n                    tabWork.classList.add(\"gradient-1\"); // Gradient for Tab 1\n                } else if (tabId === \"tab2\") {\n                    tabWork.classList.add(\"gradient-2\"); // Gradient for Tab 2\n                } else if (tabId === \"tab3\") {\n                    tabWork.classList.add(\"gradient-3\"); // Gradient for Tab 3\n                } else if (tabId === \"tab4\") {\n                    tabWork.classList.add(\"gradient-4\"); // Gradient for Tab 4\n                } else if (tabId === \"tab5\") {\n                    tabWork.classList.add(\"gradient-5\"); // Gradient for Tab 5\n                } else if (tabId === \"tab6\") {\n                    tabWork.classList.add(\"gradient-6\"); // Gradient for Tab 6\n                } else if (tabId === \"tab7\") {\n                    tabWork.classList.add(\"gradient-7\"); // Gradient for Tab 7\n                }\n            }\n\n            // Add click event listeners to tabs\n            tabs.forEach((tab) => {\n                tab.addEventListener(\"click\", function() {\n                    updateGradientBackground(tab.id);\n                });\n            });\n\n            // Set the initial gradient background for the default active tab\n            const activeTab = document.querySelector(\".nav-link.active\");\n            if (activeTab) {\n                updateGradientBackground(activeTab.id);\n            }\n        });\n\n        function scrollTabs(direction) {\n            const tabContainer = document.querySelector('.nav-tabs');\n            const scrollAmount = 200; // Amount to scroll each time\n\n            if (direction === 'left') {\n                tabContainer.scrollBy({\n                    left: -scrollAmount,\n                    behavior: 'smooth',\n                });\n            } else if (direction === 'right') {\n                tabContainer.scrollBy({\n                    left: scrollAmount,\n                    behavior: 'smooth',\n                });\n            }\n        }\n    "
+    }
+  ],
+  "nodes": [
+    "\n",
+    ["react-header", {}, []],
+    "\n",
+    "\n",
+    [
+      "section",
+      { "class": "proparty-slider" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "one-time mb-0" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "slide-inner1" },
+              [
+                "\n",
+                ["img", { "src": "/img/banner-proparty.jpeg", "alt": "" }, []],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "slide-inner1" },
+              [
+                "\n",
+                ["img", { "src": "/img/banner-proparty.jpeg", "alt": "" }, []],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "slide-inner1" },
+              [
+                "\n",
+                ["img", { "src": "/img/banner-proparty.jpeg", "alt": "" }, []],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    [
+      "section",
+      {
+        "class": "breadcrumb-areav2",
+        "data-background": "images/aditya-crm-banner-01.webp"
+      },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "row justify-content-center" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-7" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "bread-titlev2" },
+                      [
+                        "\n",
+                        [
+                          "h1",
+                          { "class": "wow fadeInUp", "data-wow-delay": ".2s" },
+                          [
+                            "Apna Desh, ",
+                            [
+                              "span",
+                              { "class": "text-second text-bold" },
+                              [" Apna CRM"]
+                            ],
+                            " – Grow Your Business with Aditya CRM"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {
+                            "class": "mt20 wow fadeInUp",
+                            "data-wow-delay": ".4s",
+                            "style": "padding-bottom: 10px;visibility: visible;animation-delay: 0.4s;animation-name: fadeInUp;"
+                          },
+                          [
+                            "A powerful, made-in-India CRM solution for managing leads, follow-ups, proposals, invoices & your entire sales process â€“ all in one place.\n ",
+                            [
+                              "strong",
+                              {},
+                              ["No monthly fees. 100% customizable."]
+                            ],
+                            "\n"
+                          ]
+                        ]
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    [
+      "section",
+      { "class": "about-sec-app pad-tb pt60 bg-gradient5" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "row" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-6" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "common-heading text-l" },
+                      [
+                        "\n",
+                        [
+                          "h2",
+                          { "class": "mb30" },
+                          [
+                            "Apna Desh, ",
+                            [
+                              "span",
+                              { "class": "text-second text-bold" },
+                              [" Apna CRM"]
+                            ],
+                            " Empowering Growth with Aditya CRM Solutions"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            " At ",
+                            ["strong", {}, ["Aditya CRM"]],
+                            ", we specialize in ",
+                            ["strong", {}, ["CRM automation"]],
+                            ", ",
+                            ["strong", {}, ["software development"]],
+                            ", and ",
+                            ["strong", {}, ["digital transformation"]],
+                            ". Our mission is to empower startups, SMEs, and enterprises with powerful CRM tools that simplify lead management, sales tracking, team collaboration, and customer engagement."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            " ðŸš€ ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "We donâ€™t just build CRMs â€” we build growth engines."
+                              ]
+                            ]
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "          Backed by 6+ years of experience and a highly skilled team, weâ€™ve delivered 350+ solutions across 10+ countries with 100% satisfaction."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "niwaxbtnvideo mt40" },
+                      [
+                        "\n",
+                        "\n",
+                        [
+                          "a",
+                          {
+                            "href": "contact-me",
+                            "class": "bg-btn5 smllbtnn lnk mt-3"
+                          },
+                          ["Request A Quote "]
+                        ],
+                        "\n",
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-6" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "funfact" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "row" },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "col-lg-4 col-md-6 col-sm-12 col-6" },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "funfct srcl1" },
+                                  [
+                                    "\n",
+                                    [
+                                      "img",
+                                      {
+                                        "src": "/images/icons/startup.svg",
+                                        "alt": "niwax app development template"
+                                      },
+                                      []
+                                    ],
+                                    "\n",
+                                    [
+                                      "span",
+                                      { "class": "services-cuntr counter" },
+                                      ["06"]
+                                    ],
+                                    [
+                                      "span",
+                                      { "class": "services-cuntr" },
+                                      ["+"]
+                                    ],
+                                    "\n",
+                                    ["p", {}, ["Years Experience"]],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "col-lg-4 col-md-6 col-sm-12 col-6" },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "funfct srcl2" },
+                                  [
+                                    "\n",
+                                    [
+                                      "img",
+                                      {
+                                        "src": "/images/icons/team.svg",
+                                        "alt": "niwax app development template"
+                                      },
+                                      []
+                                    ],
+                                    "\n",
+                                    [
+                                      "span",
+                                      { "class": "services-cuntr counter" },
+                                      ["22"]
+                                    ],
+                                    [
+                                      "span",
+                                      { "class": "services-cuntr" },
+                                      ["+"]
+                                    ],
+                                    "\n",
+                                    ["p", {}, [" Tech Specialists"]],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "col-lg-4 col-md-6 col-sm-12 col-6" },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "funfct srcl3" },
+                                  [
+                                    "\n",
+                                    [
+                                      "img",
+                                      {
+                                        "src": "/images/icons/mobile.svg",
+                                        "alt": "niwax app development template"
+                                      },
+                                      []
+                                    ],
+                                    "\n",
+                                    [
+                                      "span",
+                                      { "class": "services-cuntr counter" },
+                                      ["150"]
+                                    ],
+                                    [
+                                      "span",
+                                      { "class": "services-cuntr" },
+                                      ["+"]
+                                    ],
+                                    "\n",
+                                    ["p", {}, ["CRM Developed"]],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "col-lg-4 col-md-6 col-sm-12 col-6" },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "funfct srcl4" },
+                                  [
+                                    "\n",
+                                    [
+                                      "img",
+                                      {
+                                        "src": "/images/icons/computers.svg",
+                                        "alt": "niwax app development template"
+                                      },
+                                      []
+                                    ],
+                                    "\n",
+                                    [
+                                      "span",
+                                      { "class": "services-cuntr counter" },
+                                      ["100"]
+                                    ],
+                                    [
+                                      "span",
+                                      { "class": "services-cuntr" },
+                                      ["%"]
+                                    ],
+                                    "\n",
+                                    ["p", {}, ["Projects Delivered"]],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "col-lg-4 col-md-6 col-sm-12 col-6" },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "funfct srcl5" },
+                                  [
+                                    "\n",
+                                    [
+                                      "img",
+                                      {
+                                        "src": "/images/icons/world.svg",
+                                        "alt": "niwax app development template"
+                                      },
+                                      []
+                                    ],
+                                    "\n",
+                                    [
+                                      "span",
+                                      { "class": "services-cuntr counter" },
+                                      ["7"]
+                                    ],
+                                    [
+                                      "span",
+                                      { "class": "services-cuntr" },
+                                      ["+"]
+                                    ],
+                                    "\n",
+                                    ["p", {}, ["Countries Served"]],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "col-lg-4 col-md-6 col-sm-12 col-6" },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "funfct srcl1" },
+                                  [
+                                    "\n",
+                                    [
+                                      "img",
+                                      {
+                                        "src": "/images/icons/deal.svg",
+                                        "alt": "niwax app development template"
+                                      },
+                                      []
+                                    ],
+                                    "\n",
+                                    [
+                                      "span",
+                                      { "class": "services-cuntr counter" },
+                                      ["100"]
+                                    ],
+                                    [
+                                      "span",
+                                      { "class": "services-cuntr" },
+                                      ["%"]
+                                    ],
+                                    "\n",
+                                    ["p", {}, ["Client Satisfaction"]],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    [
+      "section",
+      { "class": "dg-service2 pad-tb", "id": "services" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "row justify-content-center" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-7" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "common-heading text-center" },
+                      [
+                        "\n",
+                        [
+                          "span",
+                          { "class": "text-effect-2" },
+                          ["CRM Keypoints"]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "row justify-content-center" },
+              [
+                "\n",
+                [
+                  "div",
+                  {
+                    "class": "col-lg-3 col-sm-6 mt30 wow fadeIn niwax",
+                    "data-wow-delay": ".2s",
+                    "data-rellax-speed": ".5",
+                    "data-rellax-percentage": ".5"
+                  },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      {
+                        "class": "s-block text-l hoverwithbg up-hor animation"
+                      },
+                      [
+                        "\n",
+                        [
+                          "img",
+                          {
+                            "src": "/images/sales-crm.webp",
+                            "width": "100",
+                            "height": "100",
+                            "alt": "Sales CRM"
+                          },
+                          []
+                        ],
+                        "\n",
+                        [
+                          "h4",
+                          {},
+                          [["a", { "href": "#" }, ["Lead Management"]]]
+                        ],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "list-style-" },
+                          [
+                            "\n",
+                            ["li", {}, ["Unlimited lead entries"]],
+                            "\n",
+                            ["li", {}, ["Filter by area, budget, status"]],
+                            "\n",
+                            ["li", {}, ["Track lead sources"]],
+                            "\n",
+                            ["li", {}, ["Auto-capture from ads"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  {
+                    "class": "col-lg-3 col-sm-6 mt30 wow fadeIn niwax",
+                    "data-wow-delay": ".2s",
+                    "data-rellax-speed": "-.5",
+                    "data-rellax-percentage": ".5"
+                  },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      {
+                        "class": "s-block text-l hoverwithbg up-hor animation"
+                      },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "nx-circl-icon nxlp-b" },
+                          [
+                            " ",
+                            [
+                              "img",
+                              {
+                                "src": "/images/icons/integration.png",
+                                "alt": "icon"
+                              },
+                              []
+                            ],
+                            " "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "h4",
+                          {},
+                          [["a", { "href": "#" }, ["Property Listings"]]]
+                        ],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "list-style-" },
+                          [
+                            "\n",
+                            ["li", {}, [" Add detailed listings "]],
+                            "\n",
+                            ["li", {}, [" Categorize by type "]],
+                            "\n",
+                            ["li", {}, [" Status: Available, Sold, etc. "]],
+                            "\n",
+                            ["li", {}, [" Add floor plans, images "]],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  {
+                    "class": "col-lg-3 col-sm-6 mt30 wow fadeIn niwax",
+                    "data-wow-delay": ".2s",
+                    "data-rellax-speed": ".5",
+                    "data-rellax-percentage": ".5"
+                  },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      {
+                        "class": "s-block text-l hoverwithbg up-hor animation"
+                      },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "nx-circl-icon nxlp-c" },
+                          [
+                            " ",
+                            [
+                              "img",
+                              {
+                                "src": "/images/icons/integration.png",
+                                "alt": "icon"
+                              },
+                              []
+                            ],
+                            " "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "h4",
+                          {},
+                          [["a", { "href": "#" }, ["Follow-up & Scheduling"]]]
+                        ],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "list-style-" },
+                          [
+                            "\n",
+                            ["li", {}, [" Auto follow-up alerts  "]],
+                            "\n",
+                            ["li", {}, [" Book visits easily  "]],
+                            "\n",
+                            ["li", {}, [" Calendar integration  "]],
+                            "\n",
+                            ["li", {}, [" WhatsApp & Email enabled  "]],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  {
+                    "class": "col-lg-3 col-sm-6 mt30 wow fadeIn niwax",
+                    "data-wow-delay": ".2s",
+                    "data-rellax-speed": "-.5",
+                    "data-rellax-percentage": ".5"
+                  },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      {
+                        "class": "s-block text-l hoverwithbg up-hor animation"
+                      },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "nx-circl-icon nxlp-d" },
+                          [
+                            " ",
+                            [
+                              "img",
+                              {
+                                "src": "/images/icons/integration.png",
+                                "alt": "icon"
+                              },
+                              []
+                            ],
+                            " "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "h4",
+                          {},
+                          [["a", { "href": "#" }, ["Proposal & Invoice"]]]
+                        ],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "list-style-" },
+                          [
+                            "\n",
+                            ["li", {}, [" Auto proposals  "]],
+                            "\n",
+                            ["li", {}, [" Custom client details  "]],
+                            "\n",
+                            ["li", {}, [" Share via WhatsApp/Email  "]],
+                            "\n",
+                            ["li", {}, [" Easy invoicing system  "]],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    [
+      "section",
+      {
+        "class": "pricing-block pad-tb",
+        "style": "\n    padding-top: 100px;\n"
+      },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "row justify-content-center" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-8" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "common-heading ptag" },
+                      [
+                        "\n",
+                        ["h2", {}, ["CRM Pricing Plans"]],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "mb30" },
+                          [
+                            "Choose the perfect plan tailored for your business needs."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "row justify-content-center" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-4 col-md-6 nxpb-1" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "niwaxpricingbox shadow" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricingheader",
+                            "data-background": "images/icons/plan-1.svg"
+                          },
+                          [
+                            "\n",
+                            ["h2", {}, ["Basic Plan"]],
+                            "\n",
+                            ["p", {}, ["Great For Small Business"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "pricingrate" },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "pricevalue" },
+                              [
+                                "\n",
+                                ["h2", {}, [["sup", {}, ["₹"]], " 50,000"]],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "priceoffer" },
+                              [
+                                "\n",
+                                ["h2", {}, ["38% ", ["span", {}, ["₹80,000"]]]],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "pricingoffers" },
+                          [
+                            "\n",
+                            [
+                              "ul",
+                              { "class": "list-ul ul-check" },
+                              [
+                                "\n",
+                                ["li", {}, ["Lead Management "]],
+                                "\n",
+                                ["li", {}, ["Sales Management "]],
+                                "\n",
+                                ["li", {}, ["Customer Management "]],
+                                "\n",
+                                ["li", {}, ["Project Management "]],
+                                "\n",
+                                ["li", {}, ["Expense Tracking "]],
+                                "\n",
+                                ["li", {}, ["Task Management "]],
+                                "\n",
+                                ["li", {}, ["Support Ticket System "]],
+                                "\n",
+                                ["li", {}, ["Reports & Dashboard "]],
+                                "\n",
+                                ["li", {}, ["1-Year Hosting + Domain "]],
+                                "\n",
+                                ["li", {}, ["1-Year Maintenance & Support "]],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "pricingfooter mt30" },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "pfdiv1" },
+                              [
+                                [
+                                  "a",
+                                  { "href": "#" },
+                                  ["Call Us: +91 8882653043"]
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-4 col-md-6 nxpb-2" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "niwaxpricingbox shadow reco" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricingheader",
+                            "data-background": "images/icons/plan-2.svg"
+                          },
+                          [
+                            "\n",
+                            ["h2", {}, ["Standard Plan"]],
+                            "\n",
+                            ["p", {}, ["Great For Small Business"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "pricingrate" },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "pricevalue" },
+                              [
+                                "\n",
+                                ["h2", {}, [["sup", {}, ["₹"]], " 75,000"]],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "priceoffer" },
+                              [
+                                "\n",
+                                [
+                                  "h2",
+                                  {},
+                                  ["25% ", ["span", {}, ["₹100,000"]]]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "pricingoffers" },
+                          [
+                            "\n",
+                            [
+                              "ul",
+                              { "class": "list-ul ul-check" },
+                              [
+                                "\n",
+                                ["li", {}, ["Everything in Basic, plus: "]],
+                                "\n",
+                                ["li", {}, ["Justdial API Integration "]],
+                                "\n",
+                                ["li", {}, ["Sulekha API Integration "]],
+                                "\n",
+                                ["li", {}, ["Facebook Lead Integration "]],
+                                "\n",
+                                ["li", {}, ["WhatsApp Notification Setup "]],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  ["CRM Dashboard Customization (Basic) "]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "pricingfooter mt30" },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "pfdiv1" },
+                              [
+                                [
+                                  "a",
+                                  { "href": "#" },
+                                  ["Call Us: +91 8882653043"]
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-4 col-md-6 nxpb-3" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "niwaxpricingbox shadow" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricingheader",
+                            "data-background": "images/icons/plan-3.svg"
+                          },
+                          [
+                            "\n",
+                            ["h2", {}, ["Premium Plan "]],
+                            "\n",
+                            ["p", {}, ["Great For Small Business"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "pricingrate" },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "pricevalue" },
+                              [
+                                "\n",
+                                ["h2", {}, [["sup", {}, ["₹"]], " 100,000"]],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "priceoffer" },
+                              [
+                                "\n",
+                                [
+                                  "h2",
+                                  {},
+                                  ["33% ", ["span", {}, ["₹150,000"]]]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "pricingoffers" },
+                          [
+                            "\n",
+                            [
+                              "ul",
+                              { "class": "list-ul ul-check" },
+                              [
+                                "\n",
+                                ["li", {}, ["Everything in Standard, plus:  "]],
+                                "\n",
+                                ["li", {}, ["Source Code Included  "]],
+                                "\n",
+                                ["li", {}, ["Deployed on Client Server  "]],
+                                "\n",
+                                ["li", {}, ["Admin + Sub-Admin Roles  "]],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  ["Custom Module Development (Limited)  "]
+                                ],
+                                "\n",
+                                ["li", {}, ["Priority Support  "]],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "pricingfooter mt30" },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "pfdiv1" },
+                              [
+                                [
+                                  "a",
+                                  { "href": "#" },
+                                  ["Call & WhatsAppp : +91 8882653043"]
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    [
+      "section",
+      { "class": "price-section py-5" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "row" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "col-12 text-center mb-5" },
+                  [
+                    "\n",
+                    ["h2", {}, ["Choose the Perfect Pricing"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "Build and integrate custom AI agent to automate anyworkflow in minutes â€” no code required."
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "row" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-4 col-md-6 mb-4" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "price-box zero-price" },
+                      [
+                        "\n",
+                        ["h5", {}, ["Basic Plan"]],
+                        "\n",
+                        [
+                          "h3",
+                          { "class": "mb-4" },
+                          [
+                            ["i", { "class": "fas fa-rupee-sign" }, []],
+                            " 50,000/-"
+                          ]
+                        ],
+                        "\n",
+                        ["p", {}, ["Great For Small Business"]],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "price-dec" },
+                          [
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Sales & Lead Management  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Follow-up Reminders  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Quotations & Invoices  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Task Management   "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Support Ticket System  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Accounting & Billing  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                [
+                                  "i",
+                                  {
+                                    "class": "clode-circle far fa-times-circle"
+                                  },
+                                  []
+                                ],
+                                " API Integrations (Justdial, etc.) "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                [
+                                  "i",
+                                  {
+                                    "class": "clode-circle far fa-times-circle"
+                                  },
+                                  []
+                                ],
+                                " Inventory / Stock Tracking "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                [
+                                  "i",
+                                  {
+                                    "class": "clode-circle far fa-times-circle"
+                                  },
+                                  []
+                                ],
+                                " Employee Attendance / Leave "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                [
+                                  "i",
+                                  {
+                                    "class": "clode-circle far fa-times-circle"
+                                  },
+                                  []
+                                ],
+                                " Payroll / Salary Management "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                [
+                                  "i",
+                                  {
+                                    "class": "clode-circle far fa-times-circle"
+                                  },
+                                  []
+                                ],
+                                " CRM Customization "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                [
+                                  "i",
+                                  {
+                                    "class": "clode-circle far fa-times-circle"
+                                  },
+                                  []
+                                ],
+                                " Valid for 1 Year "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                [
+                                  "i",
+                                  {
+                                    "class": "clode-circle far fa-times-circle"
+                                  },
+                                  []
+                                ],
+                                " Sourse Code "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                [
+                                  "i",
+                                  {
+                                    "class": "clode-circle far fa-times-circle"
+                                  },
+                                  []
+                                ],
+                                " Client Server Deployment "
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "a",
+                          {
+                            "href": "#",
+                            "class": "bg-btn5 smllbtnn lnk",
+                            "data-bs-toggle": "tooltip",
+                            "title": "View the Item Demo"
+                          },
+                          ["Talk to sales"]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-4 col-md-6 mb-4" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "price-box" },
+                      [
+                        "\n",
+                        ["h5", {}, ["Basic website"]],
+                        "\n",
+                        [
+                          "h3",
+                          { "class": "mb-4" },
+                          [
+                            ["i", { "class": "fas fa-rupee-sign" }, []],
+                            " 12 ",
+                            ["span", {}, ["/mo"]]
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Build a website you always wanted, with your own domain."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "price-dec" },
+                          [
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Sales & Lead Management  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Follow-up Reminders  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Quotations & Invoices  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Task Management   "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Support Ticket System  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Accounting  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " API Integrations (Justdial, etc.)  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Inventory / Stock Tracking  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Employee Attendance / Leave  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Payroll / Salary Management  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " CRM Customization ( Basic )   "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                [
+                                  "i",
+                                  {
+                                    "class": "clode-circle far fa-times-circle"
+                                  },
+                                  []
+                                ],
+                                " Valid for 1 Year "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                [
+                                  "i",
+                                  {
+                                    "class": "clode-circle far fa-times-circle"
+                                  },
+                                  []
+                                ],
+                                " Sourse Code "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                [
+                                  "i",
+                                  {
+                                    "class": "clode-circle far fa-times-circle"
+                                  },
+                                  []
+                                ],
+                                " Client Server Deployment "
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "a",
+                          {
+                            "href": "#",
+                            "class": "bg-btn5 smllbtnn lnk",
+                            "data-bs-toggle": "tooltip",
+                            "title": "View the Item Demo"
+                          },
+                          ["Talk to sales"]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-4 col-md-6 mb-4" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "price-box" },
+                      [
+                        "\n",
+                        ["h5", {}, ["Business website"]],
+                        "\n",
+                        [
+                          "h3",
+                          { "class": "mb-4" },
+                          [
+                            ["i", { "class": "fas fa-rupee-sign" }, []],
+                            " 24 ",
+                            ["span", {}, ["/mo"]]
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Build a website you always wanted, with your own domain."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "price-dec" },
+                          [
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Sales & Lead Management  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Follow-up Reminders  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Quotations & Invoices  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Task Management   "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Support Ticket System  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Accounting  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " API Integrations (Justdial, etc.)  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Inventory / Stock Tracking  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Employee Attendance / Leave  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " Payroll / Salary Management  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                " CRM Customization ( Basic )   "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                "  Valid for 1 Year  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                "   Sourse Code  "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                ["i", { "class": "fas fa-check-circle" }, []],
+                                "  Client Server Deployment  "
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "a",
+                          {
+                            "href": "#",
+                            "class": "bg-btn5 smllbtnn lnk",
+                            "data-bs-toggle": "tooltip",
+                            "title": "View the Item Demo"
+                          },
+                          ["Talk to sales"]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        "\n",
+        [
+          "section",
+          { "class": "pricing_comparison py-5" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "container" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "row" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "col-12 text-center mb-5" },
+                      ["\n", ["h2", {}, ["Pricing Comparison"]], "\n"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "row" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "col-12" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row headertext-color bg-black"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, []],
+                            "\n",
+                            ["div", {}, ["Basic plan"]],
+                            "\n",
+                            ["div", {}, ["Standard "]],
+                            "\n",
+                            ["div", {}, ["Premium Plan"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-4 bg-1"
+                          },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "style": "font-size:16px; font-weight:600" },
+                              ["Usage"]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Core AI Functionalities"]],
+                            "\n",
+                            ["div", {}, ["Unlimited"]],
+                            "\n",
+                            ["div", {}, ["Unlimited"]],
+                            "\n",
+                            ["div", {}, ["Unlimited"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Customer Support"]],
+                            "\n",
+                            ["div", {}, ["Unlimited"]],
+                            "\n",
+                            ["div", {}, ["Unlimited"]],
+                            "\n",
+                            ["div", {}, ["Unlimited"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Cloud Storage"]],
+                            "\n",
+                            ["div", {}, ["1"]],
+                            "\n",
+                            ["div", {}, ["2"]],
+                            "\n",
+                            ["div", {}, ["3"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Included monthly responses"]],
+                            "\n",
+                            ["div", {}, ["100"]],
+                            "\n",
+                            ["div", {}, ["250"]],
+                            "\n",
+                            ["div", {}, ["1000"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text my-4 bg-1"
+                          },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "style": "font-size:16px; font-weight:600" },
+                              ["Interaction"]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Software Updates"]],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Access to Community Forums"]],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Data Encryption"]],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n",
+                            ["div", {}, [" "]],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Analytics"]],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [
+                                [
+                                  "i",
+                                  {
+                                    "class": "clode-circle far fa-times-circle"
+                                  },
+                                  []
+                                ]
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Receive file uploads"]],
+                            "\n",
+                            ["div", {}, []],
+                            "\n",
+                            ["div", {}, [" "]],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Personalize with hidden fields"]],
+                            "\n",
+                            ["div", {}, []],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-4 bg-1"
+                          },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "style": "font-size:16px; font-weight:600" },
+                              ["Organization"]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Teams"]],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Verified Metrics"]],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n",
+                            ["div", {}, []],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Data Catalog"]],
+                            "\n",
+                            ["div", {}, []],
+                            "\n",
+                            ["div", {}, []],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Data Catalog"]],
+                            "\n",
+                            ["div", {}, []],
+                            "\n",
+                            ["div", {}, []],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "pricing_comparison_row row-text mb-3 bg-2"
+                          },
+                          [
+                            "\n",
+                            ["div", {}, ["Audit Log"]],
+                            "\n",
+                            ["div", {}, []],
+                            "\n",
+                            ["div", {}, []],
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [["i", { "class": "fas fa-check-circle" }, []]]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        [
+          "section",
+          { "class": "faq pad-tb" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "container" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "row" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "col-12 mb-3" },
+                      [
+                        "\n",
+                        ["h2", {}, ["Aditya CRM – Pricing Page FAQs"]],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "row" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "col-12" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          {
+                            "class": "accordion",
+                            "id": "accordionPanelsStayOpenExample"
+                          },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "accordion-item" },
+                              [
+                                "\n",
+                                [
+                                  "h2",
+                                  { "class": "accordion-header" },
+                                  [
+                                    "\n",
+                                    [
+                                      "button",
+                                      {
+                                        "class": "accordion-button collapsed",
+                                        "type": "button",
+                                        "data-bs-toggle": "collapse",
+                                        "data-bs-target": "#panelsStayOpen-collapseOne",
+                                        "aria-expanded": "false",
+                                        "aria-controls": "panelsStayOpen-collapseOne"
+                                      },
+                                      [
+                                        "\n                                    Q1 Is the pricing one-time or monthly?\n                                "
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  {
+                                    "id": "panelsStayOpen-collapseOne",
+                                    "class": "accordion-collapse collapse"
+                                  },
+                                  [
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "accordion-body" },
+                                      [
+                                        "\n",
+                                        [
+                                          "p",
+                                          {},
+                                          [
+                                            "  We offer one-time pricing. You pay once and get 1-year support, hosting, and CRM setup — no monthly fees. "
+                                          ]
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "accordion-item" },
+                              [
+                                "\n",
+                                [
+                                  "h2",
+                                  { "class": "accordion-header" },
+                                  [
+                                    "\n",
+                                    [
+                                      "button",
+                                      {
+                                        "class": "accordion-button collapsed",
+                                        "type": "button",
+                                        "data-bs-toggle": "collapse",
+                                        "data-bs-target": "#panelsStayOpen-collapseTwo",
+                                        "aria-expanded": "false",
+                                        "aria-controls": "panelsStayOpen-collapseTwo"
+                                      },
+                                      [
+                                        "\n                                    Q2 What happens after 1 year of hosting/support?\n                                "
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  {
+                                    "id": "panelsStayOpen-collapseTwo",
+                                    "class": "accordion-collapse collapse"
+                                  },
+                                  [
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "accordion-body" },
+                                      [
+                                        "\n                                   You can renew hosting & support at a minimal yearly cost. Your CRM will continue working even if you don’t renew support.\n\n                                "
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "accordion-item" },
+                              [
+                                "\n",
+                                [
+                                  "h2",
+                                  { "class": "accordion-header" },
+                                  [
+                                    "\n",
+                                    [
+                                      "button",
+                                      {
+                                        "class": "accordion-button collapsed",
+                                        "type": "button",
+                                        "data-bs-toggle": "collapse",
+                                        "data-bs-target": "#panelsStayOpen-collapseThree",
+                                        "aria-expanded": "false",
+                                        "aria-controls": "panelsStayOpen-collapseThree"
+                                      },
+                                      [
+                                        "\n                                    Q3 Do I get the source code?\n                                "
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  {
+                                    "id": "panelsStayOpen-collapseThree",
+                                    "class": "accordion-collapse collapse"
+                                  },
+                                  [
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "accordion-body" },
+                                      [
+                                        "\n                                    Source code is included in the Premium Plan only. Other plans come with full access but not the raw code.\n                                "
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "accordion-item" },
+                              [
+                                "\n",
+                                [
+                                  "h2",
+                                  { "class": "accordion-header" },
+                                  [
+                                    "\n",
+                                    [
+                                      "button",
+                                      {
+                                        "class": "accordion-button collapsed",
+                                        "type": "button",
+                                        "data-bs-toggle": "collapse",
+                                        "data-bs-target": "#panelsStayOpen-collapsefour",
+                                        "aria-expanded": "false",
+                                        "aria-controls": "panelsStayOpen-collapsefour"
+                                      },
+                                      [
+                                        "\n                                    Q4 Can I upgrade my plan later?\n                                "
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  {
+                                    "id": "panelsStayOpen-collapsefour",
+                                    "class": "accordion-collapse collapse"
+                                  },
+                                  [
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "accordion-body" },
+                                      [
+                                        "\n                                    Yes, you can upgrade anytime by paying the difference amount.\n\n                                "
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "accordion-item" },
+                              [
+                                "\n",
+                                [
+                                  "h2",
+                                  { "class": "accordion-header" },
+                                  [
+                                    "\n",
+                                    [
+                                      "button",
+                                      {
+                                        "class": "accordion-button collapsed",
+                                        "type": "button",
+                                        "data-bs-toggle": "collapse",
+                                        "data-bs-target": "#panelsStayOpen-collapsefive",
+                                        "aria-expanded": "false",
+                                        "aria-controls": "panelsStayOpen-collapsefive"
+                                      },
+                                      [
+                                        "\n                                    Q5 Is customization included in the price?\n                                "
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  {
+                                    "id": "panelsStayOpen-collapsefive",
+                                    "class": "accordion-collapse collapse"
+                                  },
+                                  [
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "accordion-body" },
+                                      [
+                                        "\nBasic customizations are included. For heavy or custom module development, additional charges may apply.\n                                "
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "accordion-item" },
+                              [
+                                "\n",
+                                [
+                                  "h2",
+                                  { "class": "accordion-header" },
+                                  [
+                                    "\n",
+                                    [
+                                      "button",
+                                      {
+                                        "class": "accordion-button collapsed",
+                                        "type": "button",
+                                        "data-bs-toggle": "collapse",
+                                        "data-bs-target": "#panelsStayOpen-collapsefive",
+                                        "aria-expanded": "false",
+                                        "aria-controls": "panelsStayOpen-collapsesix"
+                                      },
+                                      [
+                                        "\n                                    Q6 Are API integrations included?\n                                "
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  {
+                                    "id": "panelsStayOpen-collapsesix",
+                                    "class": "accordion-collapse collapse"
+                                  },
+                                  [
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "accordion-body" },
+                                      [
+                                        "\nJustdial, Sulekha & Facebook APIs are included in Standard and Premium plans.\n"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "accordion-item" },
+                              [
+                                "\n",
+                                [
+                                  "h2",
+                                  { "class": "accordion-header" },
+                                  [
+                                    "\n",
+                                    [
+                                      "button",
+                                      {
+                                        "class": "accordion-button collapsed",
+                                        "type": "button",
+                                        "data-bs-toggle": "collapse",
+                                        "data-bs-target": "#panelsStayOpen-collapsefive",
+                                        "aria-expanded": "false",
+                                        "aria-controls": "panelsStayOpen-collapse7"
+                                      },
+                                      [
+                                        "\n                                    Q7 What payment modes do you accept?\n                                "
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  {
+                                    "id": "panelsStayOpen-collapse7",
+                                    "class": "accordion-collapse collapse"
+                                  },
+                                  [
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "accordion-body" },
+                                      [
+                                        "\nWe accept UPI, Bank Transfer, and GST invoices can be provided.\n"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        "\n",
+        [
+          "section",
+          { "class": "cta-area pad-tb" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "container" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "row justify-content-center" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "col-lg-8" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "common-heading" },
+                          [
+                            "\n",
+                            ["h2", {}, ["Meet a CRM Consultant Today"]],
+                            "\n",
+                            [
+                              "p",
+                              {},
+                              [
+                                "Our CRM consultants will carefully understand your business needs and recommend the best CRM solution to simplify lead management, sales tracking, and customer engagement â€” helping you grow faster and smarter."
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "p",
+                              { "class": "cta-call" },
+                              [
+                                "Call us now ",
+                                [
+                                  "a",
+                                  { "href": "tel:+918882653043" },
+                                  [
+                                    ["i", { "class": "fas fa-phone-alt" }, []],
+                                    " +91 8882653043"
+                                  ]
+                                ]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "shape shape-a1" },
+              [
+                [
+                  "img",
+                  { "src": "/images/shape/shape-3.svg", "alt": "shape" },
+                  []
+                ]
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "shape shape-a2" },
+              [
+                [
+                  "img",
+                  { "src": "/images/shape/shape-4.svg", "alt": "shape" },
+                  []
+                ]
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "shape shape-a3" },
+              [
+                [
+                  "img",
+                  { "src": "/images/shape/shape-13.svg", "alt": "shape" },
+                  []
+                ]
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "shape shape-a4" },
+              [
+                [
+                  "img",
+                  { "src": "/images/shape/shape-11.svg", "alt": "shape" },
+                  []
+                ]
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n",
+        ["react-footer", {}, []],
+        "\n",
+        "\n",
+        [
+          "div",
+          {
+            "class": "modal fade",
+            "id": "exampleModal",
+            "tabindex": "-1",
+            "aria-labelledby": "exampleModalLabel",
+            "aria-hidden": "true"
+          },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "modal-dialog modal-lg" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "modal-content" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "modal-header border-0" },
+                      [
+                        "\n",
+                        [
+                          "h5",
+                          { "class": "modal-title", "id": "exampleModalLabel" },
+                          []
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "modal-body p-0" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "btn-popup-wrapper" },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "app_form_wrap" },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "flex_wrapper" },
+                                  [
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "app_form_left" },
+                                      [
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "heading2" },
+                                          [
+                                            "Giving your ",
+                                            ["span", {}, ["vision"]],
+                                            ["br", {}, []],
+                                            " a smooth transition",
+                                            ["br", {}, []],
+                                            " to reality"
+                                          ]
+                                        ],
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "heading6" },
+                                          [
+                                            "By enabling an innovative digital experience",
+                                            ["br", {}, []],
+                                            " that fulfills new-age demands."
+                                          ]
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "app_form_rght" },
+                                      [
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "contact_form_wrap" },
+                                          [
+                                            "\n",
+                                            [
+                                              "button",
+                                              {
+                                                "type": "button",
+                                                "class": "btn-close",
+                                                "data-bs-dismiss": "modal",
+                                                "aria-label": "Close"
+                                              },
+                                              []
+                                            ],
+                                            "\n",
+                                            [
+                                              "div",
+                                              {
+                                                "class": "cont_form_group",
+                                                "id": "footer_name_div"
+                                              },
+                                              [
+                                                "\n",
+                                                [
+                                                  "input",
+                                                  {
+                                                    "type": "text",
+                                                    "class": "typedtext",
+                                                    "placeholder": "Full name*",
+                                                    "id": "footer_name1",
+                                                    "name": "footer_name1",
+                                                    "maxlength": "50",
+                                                    "value": ""
+                                                  },
+                                                  []
+                                                ],
+                                                "\n",
+                                                ["label", {}, ["Full name"]],
+                                                "\n"
+                                              ]
+                                            ],
+                                            "\n",
+                                            [
+                                              "div",
+                                              {
+                                                "class": "cont_form_group",
+                                                "id": "footer_mail_div"
+                                              },
+                                              [
+                                                "\n",
+                                                [
+                                                  "input",
+                                                  {
+                                                    "type": "email",
+                                                    "id": "footer_mail1",
+                                                    "placeholder": "E-Mail ID*",
+                                                    "class": "typedtext",
+                                                    "name": "footer_mail1",
+                                                    "maxlength": "50",
+                                                    "autocomplete": "off"
+                                                  },
+                                                  []
+                                                ],
+                                                "\n",
+                                                ["label", {}, ["E-Mail ID"]],
+                                                "\n"
+                                              ]
+                                            ],
+                                            "\n",
+                                            [
+                                              "div",
+                                              {
+                                                "class": "cont_form_group",
+                                                "id": "footer_contact_div"
+                                              },
+                                              [
+                                                "\n",
+                                                [
+                                                  "input",
+                                                  {
+                                                    "type": "text",
+                                                    "class": "typedtext",
+                                                    "placeholder": "Contact Number*",
+                                                    "maxlength": "15",
+                                                    "id": "footer_phonenumber1",
+                                                    "name": "footer_phonenumber1",
+                                                    "value": ""
+                                                  },
+                                                  []
+                                                ],
+                                                "\n",
+                                                [
+                                                  "label",
+                                                  {},
+                                                  ["Contact Number"]
+                                                ],
+                                                "\n"
+                                              ]
+                                            ],
+                                            "\n",
+                                            [
+                                              "div",
+                                              {
+                                                "class": "cont_form_group txtarea"
+                                              },
+                                              [
+                                                "\n",
+                                                [
+                                                  "textarea",
+                                                  {
+                                                    "name": "footer_message1",
+                                                    "class": "typedtext",
+                                                    "id": "footer_message1",
+                                                    "placeholder": "Message(Optional)",
+                                                    "value": ""
+                                                  },
+                                                  []
+                                                ],
+                                                "\n",
+                                                [
+                                                  "label",
+                                                  {},
+                                                  ["Message(Optional)"]
+                                                ],
+                                                "\n"
+                                              ]
+                                            ],
+                                            "\n",
+                                            [
+                                              "div",
+                                              {
+                                                "class": "cont_form_group btn_sec",
+                                                "id": "footer_capt_div"
+                                              },
+                                              [
+                                                "\n",
+                                                [
+                                                  "div",
+                                                  {
+                                                    "class": "flex_wrapper align_center space_between"
+                                                  },
+                                                  [
+                                                    "\n",
+                                                    [
+                                                      "div",
+                                                      {
+                                                        "class": "form_captcha"
+                                                      },
+                                                      [
+                                                        "\n",
+                                                        [
+                                                          "div",
+                                                          {
+                                                            "class": "captcha"
+                                                          },
+                                                          [
+                                                            " ",
+                                                            [
+                                                              "span",
+                                                              {
+                                                                "class": "captchtext captcha-num"
+                                                              },
+                                                              ["5 + 4 = "]
+                                                            ],
+                                                            "\n",
+                                                            [
+                                                              "input",
+                                                              {
+                                                                "autocomplete": "off",
+                                                                "class": "type_text",
+                                                                "type": "number",
+                                                                "id": "captcha",
+                                                                "name": "capt",
+                                                                "maxlength": "2"
+                                                              },
+                                                              []
+                                                            ],
+                                                            "\n"
+                                                          ]
+                                                        ],
+                                                        "\n"
+                                                      ]
+                                                    ],
+                                                    "\n"
+                                                  ]
+                                                ],
+                                                "\n",
+                                                [
+                                                  "div",
+                                                  {
+                                                    "class": "cont_form_group bottom_sec"
+                                                  },
+                                                  [
+                                                    "\n",
+                                                    [
+                                                      "div",
+                                                      {
+                                                        "class": "common__btn blue_btn contact_form_btn"
+                                                      },
+                                                      [
+                                                        "\n",
+                                                        [
+                                                          "button",
+                                                          {
+                                                            "class": "btn_line btn-effect",
+                                                            "id": "footer_form_btn2"
+                                                          },
+                                                          [
+                                                            [
+                                                              "span",
+                                                              {},
+                                                              ["Submit"]
+                                                            ],
+                                                            " "
+                                                          ]
+                                                        ],
+                                                        "\n"
+                                                      ]
+                                                    ],
+                                                    "\n",
+                                                    [
+                                                      "div",
+                                                      {
+                                                        "class": "our_response"
+                                                      },
+                                                      [
+                                                        "In Just ",
+                                                        [
+                                                          "strong",
+                                                          {},
+                                                          ["10 min"]
+                                                        ],
+                                                        " You Will Get A Response"
+                                                      ]
+                                                    ],
+                                                    "\n"
+                                                  ]
+                                                ],
+                                                "\n",
+                                                [
+                                                  "div",
+                                                  { "id": "add_cta_field" },
+                                                  []
+                                                ],
+                                                "\n"
+                                              ]
+                                            ],
+                                            "\n"
+                                          ]
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cont_formbtm" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "flex_wrapper align_center space_between" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "delivered_products" },
+                          [
+                            "\n",
+                            [
+                              "p",
+                              {},
+                              [
+                                " ",
+                                ["span", {}, ["1600+ "]],
+                                "transformation engineers delivered"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "p",
+                              {},
+                              [
+                                " ",
+                                ["span", {}, ["3000+"]],
+                                " game-changing products."
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "app_badges" },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              {
+                                "class": "flex_wrapper align_center space_between"
+                              },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "badge_col" },
+                                  [
+                                    "\n",
+                                    [
+                                      "figure",
+                                      {},
+                                      [
+                                        " ",
+                                        [
+                                          "img",
+                                          {
+                                            "src": "https://appinventiv.com/wp-content/themes/twentynineteen-child/new-images/entrepreneur-form-logo.svg",
+                                            "alt": "App Development Company Of The Year"
+                                          },
+                                          []
+                                        ]
+                                      ]
+                                    ],
+                                    "\n",
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        "App Development",
+                                        ["br", {}, []],
+                                        " Company Of The Year"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "badge_col" },
+                                  [
+                                    "\n",
+                                    [
+                                      "figure",
+                                      {},
+                                      [
+                                        " ",
+                                        [
+                                          "img",
+                                          {
+                                            "src": "https://appinventiv.com/wp-content/themes/twentynineteen-child/new-images/deloitte-icon.svg",
+                                            "alt": "Most Promising Mobile App Solution Provider"
+                                          },
+                                          []
+                                        ]
+                                      ]
+                                    ],
+                                    "\n",
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        "Technology Fast 50",
+                                        ["br", {}, []],
+                                        " 2023"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "badge_col" },
+                                  [
+                                    "\n",
+                                    [
+                                      "figure",
+                                      {},
+                                      [
+                                        " ",
+                                        [
+                                          "img",
+                                          {
+                                            "src": "https://appinventiv.com/wp-content/themes/twentynineteen-child/new-images/statista-form-logo.svg",
+                                            "alt": "India's Growth Champions in IT"
+                                          },
+                                          []
+                                        ]
+                                      ]
+                                    ],
+                                    "\n",
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        "India's Growth",
+                                        ["br", {}, []],
+                                        " Champions in IT"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ]
+      ]
+    ]
+  ],
+  "styles": [
+    "\n  #whatsapp-float {\n    position: fixed;\n    bottom: 80px;   /* Desktop view */\n    right: 20px;\n    z-index: 9999;\n  }\n\n  /* Mobile view adjustment */\n  @media (max-width: 768px) {\n    #whatsapp-float {\n      bottom: 134px;\n      right: 4px;\n    }\n  }\n",
+    "\n/* ===== MOBILE EMI LOCKER PREMIUM SIDE MENU (FIXED) ===== */\n\n.premium-mobile-menu{\n  width:100vw!important;\n  max-width:100vw!important;\n  background:linear-gradient(180deg,#f9fbff,#eef3ff);\n  border-right:1px solid rgba(15,45,90,.08);\n  overflow-y:auto;\n}\n\n/* Header */\n.premium-menu-header{\n  padding:16px!important;\n  border-bottom:1px solid rgba(0,0,0,.06);\n}\n.premium-menu-header .btn-close{\n  background:#eef2ff;\n  border-radius:50%;\n  padding:8px;\n}\n\n/* Body */\n.premium-menu-body{\n  padding:16px!important;\n}\n\n/* Profile Card */\n.premium-menu-body .profile-box{\n  background:#ffffff;\n  border-radius:20px;\n  padding:16px;\n  box-shadow:0 20px 45px rgba(15,45,90,.08);\n}\n.premium-menu-body .profile-box img{\n  width:96px;\n  height:96px;\n  border-radius:50%;\n  border:3px solid #e6ecff;\n}\n.premium-menu-body .profile-box h5{\n  margin-top:10px;\n  font-size:20px;\n  font-weight:900;\n  color:#081a3a;\n}\n\n/* Connect Box */\n\n/* MENU LIST FIX (NO CUTTING / NO OVERFLOW) */\n.premium-menu-body .phoneurlbox{\n  margin-top:18px;\n}\n.premium-menu-body .phoneurlbox .nav-item{\n  margin-bottom:10px;\n}\n.premium-menu-body .phoneurlbox .nav-link{\n  display:flex;\n  align-items:center;\n  justify-content:space-between;\n  background:#ffffff;\n  border-radius:10px;\n  padding:10px 16px;\n  box-shadow:0 14px 36px rgba(15,45,90,.06);\n}\n.premium-menu-body .phoneurlbox .nav-link span{\n  font-weight:800;\n  font-size:15px;\n  color:#081a3a;\n  white-space:normal;\n}\n.premium-menu-body .phoneurlbox img.urlicon{\n  width:22px;\n  opacity:.55;\n}\n.premium-menu-body .phoneurlbox .arrow-icon-set{\n  width:14px;\n  opacity:.6;\n}\n\n/* Section separation */\n.premium-menu-body ul.navbar-nav{\n  margin-bottom:22px;\n}\n\n/* Footer */\n.premium-menu-body .copyrightfooter{\n  margin-top:24px;\n  text-align:center;\n  font-size:12px;\n  font-weight:700;\n  color:#475569;\n}\n\n/* MOBILE FIXES */\n@media (max-width:480px){\n  .premium-mobile-menu{\n    width:100vw!important;\n    max-width:100vw!important;\n  }\n  .premium-menu-body{\n    padding:14px!important;\n  }\n}\n",
+    "\n/* ---------- Premium Center Modal (scoped) ---------- */\n#aditya-premium2-backdrop{\n  position:fixed; inset:0; background:rgba(6,18,48,0.45); backdrop-filter: blur(6px) saturate(120%);\n  display:none; align-items:center; justify-content:center; z-index:999999;\n}\n#aditya-premium2-backdrop.show{ display:flex; animation:ap-fade .36s ease-out; }\n\n@keyframes ap-fade { from {opacity:0; transform:translateY(10px)} to {opacity:1; transform:translateY(0)} }\n\n/* Modal card */\n#aditya-premium2 {\n  width:920px; max-width:94vw; border-radius:18px; overflow:hidden;\n  display:grid; grid-template-columns:420px 1fr; gap:0; box-shadow: 0 30px 80px rgba(8,25,70,0.36);\n  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,252,255,0.98));\n  border: 1px solid rgba(255,255,255,0.12);\n  transform-origin:center center;\n}\n\n/* Left visual panel */\n#aditya-premium2 .left {\n  background: linear-gradient(170deg,#071a45 0%, #0b5bd8 100%);\n  color:#fff; padding:24px; display:flex; flex-direction:column; justify-content:center; gap:12px;\n  position:relative; overflow:hidden;\n}\n#aditya-premium2 .left .logo { display:flex; gap:10px; align-items:center; }\n#aditya-premium2 .left .logo .dot { width:44px; height:44px; border-radius:8px; background:rgba(255,255,255,0.12); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; }\n#aditya-premium2 .left h3{ margin:0; font-size:20px; letter-spacing:0.2px; }\n#aditya-premium2 .left p{ margin:0; color:rgba(255,255,255,0.92); opacity:0.95; font-size:13px; line-height:1.35; }\n\n/* Left image */\n#aditya-premium2 .left .illustration{\n  position:absolute; right:-10px; bottom:-8px; width:260px; opacity:0.16; pointer-events:none;\n}\n#aditya-premium2 .left .ill-img{\n  width:260px; height:auto; object-fit:contain; display:block; filter: drop-shadow(0 14px 40px rgba(2,6,23,0.18));\n}\n\n/* Right form panel */\n#aditya-premium2 .right { padding:20px 22px; display:flex; flex-direction:column; gap:10px; position:relative; }\n#aditya-premium2 .hdr { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }\n#aditya-premium2 .hdr h4{ margin:0; font-size:18px; color:#071a45; letter-spacing:0.2px; }\n#aditya-premium2 .hdr p{ margin:0; color:#6b7280; font-size:13px; }\n\n.close2 { position:absolute; right:14px; top:12px; border:0; background:transparent; font-size:20px; color:#334155; cursor:pointer; padding:6px; border-radius:8px; }\n.close2:hover{ background:rgba(10,20,48,0.04); }\n\n/* form inputs */\n.ap-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }\n.ap-field{ display:flex; flex-direction:column; gap:6px; }\n.ap-field label{ font-size:12px; color:#475569; font-weight:700; letter-spacing:0.2px; }\n.ap-field input, .ap-field textarea, .ap-select {\n  padding:11px 12px; border-radius:10px; border:1px solid rgba(15,45,90,0.06);\n  font-size:14px; outline:none; background:#fff;\n  box-shadow: 0 8px 22px rgba(15,45,90,0.03);\n}\n.ap-field input:focus, .ap-field textarea:focus, .ap-select:focus { box-shadow: 0 14px 40px rgba(11,78,215,0.08); border-color: rgba(11,78,215,0.18); }\n\n.ap-field textarea{ min-height:84px; resize:vertical; }\n\n.select-inline{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:6px; }\n\n/* actions */\n.actions { display:flex; gap:10px; align-items:center; margin-top:6px; }\n.btn2 { padding:12px 14px; border-radius:12px; font-weight:800; cursor:pointer; border:0; }\n.btn-primary2 { background: linear-gradient(90deg,#0b63df,#0f6ee6); color:#fff; box-shadow: 0 18px 48px rgba(11,78,215,0.12); }\n.btn-light2 { background:transparent; color:#0b63df; border:1px solid rgba(11,78,215,0.08); min-width:110px; }\n\n/* small footer note */\n.ap-note{ font-size:12px; color:#64748b; margin-top:6px; }\n\n/* success screen */\n.ap-success { display:none; padding:22px; text-align:center; }\n.ap-success.show { display:block; }\n\n/* small responsive */\n@media (max-width:880px){\n  #aditya-premium2 { width:96vw; grid-template-columns:1fr; border-radius:14px; }\n  #aditya-premium2 .left{ padding:18px; min-height:120px; display:flex; align-items:flex-start; }\n  #aditya-premium2 .left .illustration{ position:absolute; right:6px; bottom:6px; width:160px; opacity:0.12; }\n  #aditya-premium2 .right{ padding:16px; }\n  .ap-row{ grid-template-columns:1fr; }\n  .select-inline{ grid-template-columns:1fr; }\n  #aditya-premium2 .left {\n    display: none;\n}\n  div#aditya-premium2 {\n        height: 85vh;\n        overflow: auto;\n        padding: 15px 0;\n        margin-top: 20px;\n}\n}\n  #aditya-premium2 .left {\n    background-image: url(https://mobileemilocker.com/images/aditya-crm-ads-image.svg) !important;\n    background-size: cover;\n  }\n"
+  ]
+}

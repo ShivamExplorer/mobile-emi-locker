@@ -1,0 +1,3529 @@
+{
+  "title": "Mobile EMI Locker App Development – Disclaimer & IP Rights | Devolyt Technologies",
+  "links": [
+    { "rel": "canonical", "href": "/disclaimer" },
+    { "href": "/css/bootstrap.min.css", "rel": "stylesheet" },
+    { "href": "/css/plugin.min.css", "rel": "stylesheet" },
+    { "href": "/css/style.css?v=1", "rel": "stylesheet" },
+    { "href": "/css/responsive.css", "rel": "stylesheet" },
+    { "href": "/css/darkmode.css", "rel": "stylesheet" },
+    {
+      "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css",
+      "rel": "stylesheet"
+    },
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap",
+      "rel": "stylesheet"
+    }
+  ],
+  "meta": [
+    { "charset": "utf-8" },
+    {
+      "name": "description",
+      "content": "Legal Disclaimer for Mobile EMI Locker App Development Services — Distributor App, Retailer App, Customer App, Super Admin Panel, and Web Portals by Devolyt Technologies Pvt. Ltd."
+    },
+    {
+      "name": "keywords",
+      "content": "Mobile EMI Locker App Disclaimer, EMI Lock System Legal, phone locking app policy, distributor app disclaimer, retailer app disclaimer, devolyt technologies legal"
+    },
+    {
+      "name": "author",
+      "content": "Mobile EMI Locker App Development — Devolyt Technologies Private Limited"
+    },
+    { "name": "viewport", "content": "width=device-width, initial-scale=1.0" },
+    { "http-equiv": "X-UA-Compatible", "content": "IE=edge" },
+    { "name": "theme-color", "content": "#2e2a8f" },
+    {
+      "property": "og:title",
+      "content": "Mobile EMI Locker App Development – Disclaimer & IP Rights"
+    },
+    {
+      "property": "og:description",
+      "content": "Official disclaimer and IP policy for Mobile EMI Locker App Development by Devolyt Technologies Pvt. Ltd. Covers demos, client references, third-party services, warranty, liability and data accuracy."
+    },
+    { "property": "og:type", "content": "website" },
+    {
+      "property": "og:url",
+      "content": "https://mobileemilocker.com/disclaimer"
+    },
+    {
+      "property": "og:image",
+      "content": "https://mobileemilocker.com/Mobile-EMI-Locker.svg"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Mobile EMI Locker – Devolyt Technologies"
+    },
+    { "name": "twitter:card", "content": "summary_large_image" },
+    {
+      "name": "twitter:title",
+      "content": "Mobile EMI Locker App Development – Disclaimer & IP Rights"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Detailed Disclaimer & IP Rights for Mobile EMI Locker App Development Services by Devolyt Technologies."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://mobileemilocker.com/Mobile-EMI-Locker.svg"
+    },
+    { "name": "twitter:creator", "content": "@Aditya_noida" },
+    { "name": "robots", "content": "index, follow" }
+  ],
+  "scripts": [
+    {
+      "schema": "\n{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"Organization\",\n      \"@id\": \"https://mobileemilocker.com/#org\",\n      \"name\": \"Mobile EMI Locker\",\n      \"legalName\": \"Devolyt Technologies Pvt. Ltd.\",\n      \"url\": \"https://mobileemilocker.com\",\n      \"logo\": \"https://mobileemilocker.com/Mobile-EMI-Locker.svg\",\n      \"sameAs\": [\n        \"https://mobileemilocker.com\",\n        \"https://devolyt.com\",\n        \"https://adityacrm.com\",\n        \"https://www.instagram.com/aditya.noida/\",\n        \"https://www.linkedin.com/in/aditya-gupta-noida\",\n        \"https://adityagupta.co.in\"\n      ],\n      \"contactPoint\": [\n        {\n          \"@type\": \"ContactPoint\",\n          \"telephone\": \"+91 8882653043\",\n          \"contactType\": \"customer service\",\n          \"email\": \"support@mobileemilocker.com\",\n          \"availableLanguage\": [\"en\",\"hi\"]\n        }\n      ],\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"streetAddress\": \"Gaur City Centre\",\n        \"addressLocality\": \"Noida\",\n        \"addressRegion\": \"Uttar Pradesh\",\n        \"postalCode\": \"201009\",\n        \"addressCountry\": \"IN\"\n      }\n    },\n\n    {\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://mobileemilocker.com/#website\",\n      \"url\": \"https://mobileemilocker.com\",\n      \"name\": \"Mobile EMI Locker\",\n      \"publisher\": { \"@id\": \"https://mobileemilocker.com/#org\" }\n    },\n\n    {\n      \"@type\": \"WebPage\",\n      \"@id\": \"https://mobileemilocker.com/disclaimer#webpage\",\n      \"url\": \"https://mobileemilocker.com/disclaimer\",\n      \"name\": \"Mobile EMI Locker App Development – Disclaimer & IP Rights\",\n      \"isPartOf\": { \"@id\": \"https://mobileemilocker.com/#website\" },\n      \"about\": { \"@id\": \"https://mobileemilocker.com/#org\" },\n      \"primaryImageOfPage\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://mobileemilocker.com/Mobile-EMI-Locker.svg\"\n      },\n      \"breadcrumb\": {\n        \"@id\": \"https://mobileemilocker.com/disclaimer#breadcrumb\"\n      },\n      \"inLanguage\": \"en-IN\",\n      \"datePublished\": \"2024-09-14\",\n      \"dateModified\": \"2025-11-14\",\n      \"description\": \"Official Disclaimer & IP Rights for Mobile EMI Locker App Development (Devolyt Technologies). Covers demos, app ecosystem, third-party links, data ownership, limitation of liability and contact details.\",\n      \"mainEntity\": {\n        \"@type\": \"Article\",\n        \"headline\": \"Mobile EMI Locker App Development – Disclaimer\",\n        \"author\": {\n          \"@type\": \"Person\",\n          \"name\": \"Aditya Gupta\",\n          \"jobTitle\": \"Founder & CEO\"\n        },\n        \"publisher\": { \"@id\": \"https://mobileemilocker.com/#org\" },\n        \"datePublished\": \"2024-09-14\",\n        \"dateModified\": \"2025-11-14\"\n      }\n    },\n\n    {\n      \"@type\": \"BreadcrumbList\",\n      \"@id\": \"https://mobileemilocker.com/disclaimer#breadcrumb\",\n      \"itemListElement\": [\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 1,\n          \"item\": {\n            \"@id\": \"https://mobileemilocker.com/\",\n            \"name\": \"Home\"\n          }\n        },\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 2,\n          \"item\": {\n            \"@id\": \"https://mobileemilocker.com/mobile-emi-locker-app-development\",\n            \"name\": \"Mobile EMI Locker App Development\"\n          }\n        },\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 3,\n          \"item\": {\n            \"@id\": \"https://mobileemilocker.com/disclaimer\",\n            \"name\": \"Disclaimer & IP Rights\"\n          }\n        }\n      ]\n    }\n  ]\n}\n"
+    }
+  ],
+  "nodes": [
+    "\n",
+    ["react-header", {}, []],
+    "\n",
+    [
+      "div",
+      { "class": "container" },
+      [
+        "\n",
+        "\n",
+        [
+          "header",
+          { "style": "padding-top: 50px;" },
+          [
+            "\n",
+            [
+              "h1",
+              {},
+              ["Mobile EMI Locker App Development – Disclaimer & IP Rights"]
+            ],
+            "\n",
+            [
+              "p",
+              {},
+              [
+                "\n        This Disclaimer explains how ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                  ]
+                ],
+                " shares demos, handles intellectual property,\n        manages client references, and defines limits of liability for the Mobile EMI Locker ecosystem (Distributor, Retailer, Customer Apps & Super Admin Panel).\n        It also describes the accuracy of content, third-party links, and other important legal points. Please read carefully.\n      "
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n",
+        [
+          "div",
+          { "class": "layout" },
+          [
+            "\n",
+            "\n",
+            [
+              "nav",
+              { "class": "toc", "aria-label": "Table of contents" },
+              [
+                "\n",
+                ["h6", {}, ["Table of Contents"]],
+                "\n",
+                [
+                  "ul",
+                  {},
+                  [
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [["a", { "href": "#overview" }, ["1. Overview"]]]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#no-legal" },
+                          ["2. No Legal / Financial Advice"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#demo" },
+                          ["3. Demos, Client Data & Confidentiality"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#client-ref" },
+                          ["4. Client References & Case Studies"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#accuracy" },
+                          ["5. Accuracy of Information"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#third-party" },
+                          ["6. Third-Party Links & Services"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#testimonials" },
+                          ["7. Testimonials & Results"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#ip" },
+                          ["8. Intellectual Property Rights"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#use-limit" },
+                          ["9. Permitted Use & Restrictions"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [["a", { "href": "#no-warranty" }, ["10. No Warranty"]]]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#liability" },
+                          ["11. Limitation of Liability"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#data" },
+                          ["12. Data Provided by Clients"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [
+                        [
+                          "a",
+                          { "href": "#changes" },
+                          ["13. Changes to Disclaimer"]
+                        ]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "li",
+                      {},
+                      [["a", { "href": "#contact" }, ["14. Contact"]]]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            [
+              "main",
+              { "class": "content" },
+              [
+                "\n",
+                [
+                  "section",
+                  { "id": "overview" },
+                  [
+                    "\n",
+                    ["h2", {}, ["1. Overview"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n            This Disclaimer sets out certain legal and practical boundaries that apply to the use of materials, demonstrations, and information provided by\n            ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                          ]
+                        ],
+                        ". It explains how we handle EMI Locker demos, client data,\n            intellectual property, and the limits of responsibility for content appearing on our website, marketing materials, or delivered during\n            sales, development, and implementation activities.\n          "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n            This page complements any separate contractual documents such as proposals, Statements of Work (SOWs), Master Service Agreements (MSAs),\n            and Data Processing Addenda (DPAs). Where a conflict exists between a signed client agreement and this public Disclaimer,\n            the signed agreement controls.\n          "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "no-legal" },
+                  [
+                    "\n",
+                    ["h2", {}, ["2. No Legal / Financial Advice"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    The information, demonstrations, training materials, proposals, case studies, documents, or verbal explanations provided by \n    ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                          ]
+                        ],
+                        " are intended strictly for ",
+                        ["strong", {}, ["general informational purposes only"]],
+                        ". \n    While we make reasonable efforts to ensure that the content we share is accurate, clear, and practical for business use, it should not be interpreted \n    as a substitute for ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "professional legal, financial, accounting, or tax advice"
+                          ]
+                        ],
+                        ". ",
+                        ["br", {}, []],
+                        ["br", {}, []],
+                        "\n    Mobile EMI Locker App Development is a technology solutions offering by Devolyt. We specialize in building, customizing, and delivering a complete \n    ",
+                        ["strong", {}, ["Mobile EMI Locker ecosystem"]],
+                        " (Distributor App, Retailer App, Customer App, Web Panels & Super Admin) to help businesses manage EMI collections, \n    reduce default risk, and protect revenue. We are ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "not a law firm, accounting service, or financial advisory company"
+                          ]
+                        ],
+                        ", and therefore, we do not assume any \n    responsibility for your compliance with local, national, or international laws. \n    Customers remain solely responsible for ensuring that their use of our EMI Locker software and services complies with all applicable regulations, \n    including but not limited to ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "data protection laws, device-locking regulations, taxation requirements, financial reporting standards, and industry-specific mandates"
+                          ]
+                        ],
+                        ".\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["Seek Independent Advice:"]],
+                            " Customers and prospects are strongly encouraged to seek the guidance of their own qualified ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "legal, financial, tax, or professional advisors"
+                              ]
+                            ],
+                            " before relying on any information, demonstration, or recommendation provided as part of Mobile EMI Locker App Development services."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["Illustrative Only:"]],
+                            " Any workflows, templates, processes, or examples shared by us (such as EMI schedule samples, retailer dashboards, distributor reports, or payment recovery flows) are intended to be ",
+                            ["strong", {}, ["illustrative in nature"]],
+                            ". They must be adapted to meet the specific ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "legal, regulatory, and operational requirements"
+                              ]
+                            ],
+                            " of your jurisdiction and industry."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["No Guarantees of Compliance:"]],
+                            " Mobile EMI Locker App Development does not warrant or represent that the use of the EMI Locker system will, by itself, make you compliant with laws such as ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "Indian IT Act, device-locking guidelines, GST regulations, GDPR, or any sector-specific compliance requirements"
+                              ]
+                            ],
+                            ". Compliance obligations remain with the Customer."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["Customization Responsibility:"]],
+                            " If Customers require legally binding workflows (for example: ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "loan agreements, EMI schedules, customer consent flows, data retention policies"
+                              ]
+                            ],
+                            "), they must consult their professional advisors and request appropriate ",
+                            [
+                              "strong",
+                              {},
+                              ["customization of the EMI Locker system"]
+                            ],
+                            ". Any such customization is subject to separate scope, pricing, and agreements."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["Third-Party Dependencies:"]],
+                            " In many cases, the EMI Locker system interacts with ",
+                            ["strong", {}, ["external systems"]],
+                            " (e.g., payment gateways, SMS/email providers, cloud hosting services, CRMs, or accounting software). We cannot provide legal or financial warranties about these third-party tools. Customers are responsible for reviewing and accepting the ",
+                            [
+                              "strong",
+                              {},
+                              ["terms, licenses, and compliance obligations"]
+                            ],
+                            " of such external services."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["No Liability for Decisions:"]],
+                            " Decisions taken by Customers on the basis of information, suggestions, or examples provided during EMI Locker demos or discussions remain the sole responsibility of the Customer. ",
+                            ["strong", {}, ["We shall not be held liable"]],
+                            " for business losses, penalties, fines, or damages arising from reliance on non-professional advice shared during demos, proposals, or discussions."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    In summary, Mobile EMI Locker App Development delivers technology solutions that improve EMI management and business productivity, but \n    ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "compliance with legal, financial, and regulatory frameworks rests entirely with the Customer"
+                          ]
+                        ],
+                        ". We urge all Customers to treat our information as \n    ",
+                        ["strong", {}, ["general business guidance"]],
+                        " only and to consult certified professionals for legally binding or financial-critical decisions. By engaging with our EMI Locker software, demos, \n    or services, you acknowledge and agree to this limitation of responsibility.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "demo" },
+                  [
+                    "\n",
+                    ["h2", {}, ["3. Demos, Client Data & Confidentiality"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    As part of our sales, onboarding, and training process, ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                          ]
+                        ],
+                        " \n    regularly provides ",
+                        ["strong", {}, ["product demonstrations"]],
+                        " through demo accounts, sandbox environments, \n    screen-shares, or recorded walk-throughs. These demos are designed to help prospective customers, existing clients, \n    and partners understand the ",
+                        [
+                          "strong",
+                          {},
+                          ["features, capabilities, and workflows"]
+                        ],
+                        " of the Mobile EMI Locker ecosystem. \n    However, it is important to note that demos are provided solely for ",
+                        [
+                          "strong",
+                          {},
+                          ["illustrative and educational purposes"]
+                        ],
+                        " \n    and should not be interpreted as a legally binding commitment that the live production system will behave exactly \n    as demonstrated. Actual implementation may vary depending on ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "customization, hosting environment, client data, \n    third-party integrations, and agreed scope of work"
+                          ]
+                        ],
+                        ".\n  "
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Demo Content"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Demo environments often contain ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "synthetic, fictitious, or anonymized sample data"
+                              ]
+                            ],
+                            " created for demonstration purposes only. \n        Such data should not be mistaken for, or assumed to represent, the actual data of any client, customer, or real-world entity."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "In certain cases, ",
+                            ["strong", {}, ["real client data"]],
+                            " may be used within a demo environment. This will only occur when the concerned client has \n        provided ",
+                            ["strong", {}, ["explicit written consent"]],
+                            " to use their data for demo, training, or presentation purposes. \n        In such cases, all usage will be covered under agreed ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "confidentiality terms or Non-Disclosure Agreements (NDAs)"
+                              ]
+                            ],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Any sample workflows, EMI schedules, lock/unlock flows, or reports shown in a demo are ",
+                            ["strong", {}, ["illustrative in nature"]],
+                            ". \n        They may need significant ",
+                            ["strong", {}, ["customization or modification"]],
+                            " to suit a specific client’s real business processes."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Demos should not be considered a guarantee of ",
+                            [
+                              "strong",
+                              {},
+                              ["final performance, scalability, or compliance"]
+                            ],
+                            ". \n        Live results depend on the technical environment, purchased plan, and client’s operational requirements."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Confidentiality & NDA"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "When demo sessions involve ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "proprietary workflows, client-specific data, or sensitive business configurations"
+                              ]
+                            ],
+                            ", \n        we recommend the execution of a signed ",
+                            ["strong", {}, ["Non-Disclosure Agreement (NDA)"]],
+                            " before granting full access."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Clients may request ",
+                            [
+                              "strong",
+                              {},
+                              ["restricted or limited-access demos"]
+                            ],
+                            " where confidential data such as ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "customer lists, pricing structures, \n        revenue reports, or strategic business information"
+                              ]
+                            ],
+                            " is excluded or redacted to maintain privacy."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "All employees, contractors, or third parties associated with Mobile EMI Locker App Development are expected to ",
+                            ["strong", {}, ["maintain strict confidentiality"]],
+                            " \n        regarding any sensitive information viewed or discussed during demo sessions."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Any violation of confidentiality obligations by either party will be subject to remedies as outlined in relevant ",
+                            ["strong", {}, ["Indemnification"]],
+                            " \n        or ",
+                            ["strong", {}, ["Termination"]],
+                            " clauses of the signed Agreement."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Demo Recordings & Use"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We may, at our discretion, ",
+                            ["strong", {}, ["record demo sessions"]],
+                            " for the purposes of ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "internal training, quality monitoring, \n        and product improvement"
+                              ]
+                            ],
+                            ". Such recordings will be stored securely and accessed only by authorized personnel."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "If a demo recording contains ",
+                            ["strong", {}, ["client-sensitive information"]],
+                            " (e.g., actual business data, financial metrics, or customer names), \n        it will be treated with the same ",
+                            ["strong", {}, ["confidentiality safeguards"]],
+                            " as production data, and will not be disclosed without client consent."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "No demo session, whether recorded or live, will be ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "published, shared publicly, or used for marketing/advertising purposes"
+                              ]
+                            ],
+                            " \n        unless explicit written permission has been obtained from the client or prospect."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Clients have the right to request ",
+                            ["strong", {}, ["copies of demo recordings"]],
+                            " involving their own business data for internal use, subject to feasibility."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "By participating in a demo session, the Customer acknowledges that the purpose of the demo is ",
+                            ["strong", {}, ["exploratory and illustrative"]],
+                            ", \n        and that ",
+                            [
+                              "strong",
+                              {},
+                              ["final deliverables, scope, and warranties"]
+                            ],
+                            " will only be determined by a formal signed Proposal or Statement of Work (SOW)."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    In conclusion, demos provided as part of Mobile EMI Locker App Development are a powerful tool to ",
+                        [
+                          "strong",
+                          {},
+                          ["showcase features and educate clients"]
+                        ],
+                        " \n    about EMI Locker capabilities. However, demos must be understood as ",
+                        ["strong", {}, ["informational only"]],
+                        " — they do not replace a \n    signed agreement or guarantee identical results in live environments. Clients remain responsible for reviewing their \n    confidentiality needs, securing NDAs where required, and understanding that final deliverables are governed exclusively \n    by the signed contract or SOW.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "client-ref" },
+                  [
+                    "\n",
+                    ["h2", {}, ["4. Client References & Case Studies"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    At ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                          ]
+                        ],
+                        ", we value the trust and success stories of our clients. \n    From time to time, we may share ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "anonymized case studies, success stories, testimonials, or references"
+                          ]
+                        ],
+                        " \n    to demonstrate the effectiveness of the EMI Locker system. These references serve as valuable insights for prospective customers \n    to evaluate the practical benefits of implementing Mobile EMI Locker solutions. However, all such activities are handled with \n    ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "strict confidentiality, transparency, and client consent"
+                          ]
+                        ],
+                        " to ensure that no sensitive data or contractual obligations are violated.\n  "
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Reference Calls & Introductions"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Prospective clients may request to speak with ",
+                            ["strong", {}, ["existing EMI Locker customers"]],
+                            " as part of their evaluation process."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Reference calls, introductions, or meetings will only take place with the ",
+                            ["strong", {}, ["explicit consent"]],
+                            " and \n        ",
+                            ["strong", {}, ["availability"]],
+                            " of the referenced client."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We respect the time and privacy of our clients — therefore, such requests are accommodated only when mutually convenient."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Clients serving as references are under no obligation to provide detailed internal metrics or confidential business data."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Case Studies & Testimonials"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["Case studies"]],
+                            " published on our website, brochures, or marketing material are ",
+                            ["strong", {}, ["reviewed and approved"]],
+                            " \n        by the client prior to publication."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "All sensitive metrics, financial details, trade secrets, or ",
+                            [
+                              "strong",
+                              {},
+                              ["personally identifiable information (PII)"]
+                            ],
+                            " \n        are either redacted or anonymized before sharing publicly."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["Testimonials"]],
+                            " or client feedback may be quoted in promotional material only after obtaining \n        the client’s ",
+                            ["strong", {}, ["written or recorded consent"]],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Where possible, we anonymize industry-specific results (e.g., “A Device Finance Company in India reduced EMI default risk using Mobile EMI Locker”) \n        instead of disclosing exact client names or internal data."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Confidentiality & Opt-Out Rights"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Clients who ",
+                            ["strong", {}, ["do not wish to participate"]],
+                            " in case studies, references, or testimonials may notify us in writing. \n        We will fully respect and honor this request."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Even after initially providing consent, clients may later request removal or withdrawal of a published case study or testimonial, \n        subject to reasonable timelines for content updates."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "No client will be portrayed in any reference or case study in a way that may harm their ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "reputation, brand image, or competitive position"
+                              ]
+                            ],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Unless explicitly required by law, regulation, or contractual obligation, we will never use a client’s data, name, or brand \n        in public references without consent."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Use of Anonymized & Aggregated Data"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We may use ",
+                            ["strong", {}, ["aggregated and anonymized data"]],
+                            " (e.g., “On average, our EMI Locker clients improved on-time EMI collection by X%”) \n        for marketing and thought-leadership purposes."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Such data will never identify individual clients and will only be presented in a ",
+                            ["strong", {}, ["generalized manner"]],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "By default, anonymized trends and patterns are considered safe to share, unless specifically restricted by client agreements."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    In summary, client references and case studies are important tools to showcase the ",
+                        ["strong", {}, ["value and impact"]],
+                        " of Mobile EMI Locker solutions. \n    However, these materials are always created and shared with ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "full respect for client confidentiality, contractual commitments, and consent"
+                          ]
+                        ],
+                        ". \n    Clients maintain the right to opt out, request redactions, or withdraw from being featured, ensuring that their business integrity and trust remain protected at all times.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "accuracy" },
+                  [
+                    "\n",
+                    ["h2", {}, ["5. Accuracy of Information"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    At ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                          ]
+                        ],
+                        ", we make every effort to provide information that is\n    ",
+                        [
+                          "strong",
+                          {},
+                          ["accurate, reliable, transparent, and up-to-date"]
+                        ],
+                        " across all of our platforms — including our website,\n    proposals, brochures, demo presentations, onboarding sessions, and other communications. However, due to the\n    continuously changing nature of ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "technology, business practices, pricing models, and third-party integrations"
+                          ]
+                        ],
+                        ",\n    all information shared by us should be treated as subject to revision. Customers should always refer to\n    the ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "latest signed Proposal, Quotation, or Statement of Work (SOW)"
+                          ]
+                        ],
+                        " for legally binding commitments.\n  "
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Dynamic Nature of Business Information"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Features, pricing structures, modules, and integrations related to the EMI Locker ecosystem may evolve as we improve our products or respond to market needs."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Details shared in early demos, sales discussions, or brochures may differ slightly from the final scope of work defined in the Proposal/SOW."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We continuously update software to enhance security, scalability, and performance; these updates may alter certain user experiences."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Possible Errors or Omissions"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Despite our best efforts, ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "unintentional errors, outdated details, or typographical mistakes"
+                              ]
+                            ],
+                            " may appear in content published online or offline."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Such errors do not create legal obligations; the signed Proposal or SOW is always the source of truth."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "If Customers notice any inaccuracies, they are encouraged to notify us so corrections can be made promptly."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Customer Responsibilities"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers should not rely solely on ",
+                            ["strong", {}, ["general marketing materials"]],
+                            " (website, blogs, or case studies) when making business decisions."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Only the ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "final Proposal, Quotation, or SOW signed by both parties"
+                              ]
+                            ],
+                            " shall be considered binding."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers are advised to confirm specific features, integrations, or deliverables directly with us before entering into contractual commitments."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Non-Binding Nature of Public Content"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Blogs, newsletters, case studies, or social media posts published about Mobile EMI Locker are intended for ",
+                            ["strong", {}, ["general awareness"]],
+                            " and industry education."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Such public-facing content should not be interpreted as a guarantee, warranty, or contractual promise."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Illustrative examples, statistics, or results mentioned in marketing campaigns may vary depending on individual business use cases."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Commitment to Transparency"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We are committed to ",
+                            ["strong", {}, ["clear communication"]],
+                            " and ensure that critical updates to pricing, licensing, or services are shared directly with Customers."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We periodically review and refresh our published information to reduce the chances of outdated material being circulated."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "All official clarifications, corrections, or amendments are provided in writing through formal communication channels."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    In summary, while we take great care to ensure accuracy of all published and shared information, \n    ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "only the signed and mutually agreed Proposal, Quotation, or Statement of Work (SOW) shall prevail"
+                          ]
+                        ],
+                        " \n    in case of discrepancies. Customers are encouraged to treat public or demo materials as informative and illustrative, \n    but to rely solely on ",
+                        ["strong", {}, ["contractual documents"]],
+                        " for final commitments.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "third-party" },
+                  [
+                    "\n",
+                    ["h2", {}, ["6. Third-Party Links & Services"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    The ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                          ]
+                        ],
+                        " platform, including our website, EMI Locker apps, \n    demos, and related services, may contain ",
+                        ["strong", {}, ["references, links, or integrations"]],
+                        " with third-party platforms. \n    These may include but are not limited to: ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "payment gateways, SMS/Email providers, cloud hosting companies, \n    accounting tools, analytics services, telephony integrations, and third-party APIs"
+                          ]
+                        ],
+                        ".  \n    While these integrations are provided for the Customer’s convenience and business efficiency, we do not \n    ",
+                        ["strong", {}, ["own, operate, or control"]],
+                        " these third-party services and therefore cannot guarantee their reliability, uptime, \n    compliance, or security.  \n  "
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Independent Nature of Third-Party Services"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Each third-party platform operates under its own ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "Terms of Service, Privacy Policies, and Compliance Standards"
+                              ]
+                            ],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers are solely responsible for reviewing and agreeing to such third-party terms before using their services."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We cannot be held responsible for changes, updates, or discontinuation of any third-party product or API."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["No Warranties on External Services"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We do not provide any warranties or guarantees regarding the ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "functionality, uptime, performance, or accuracy"
+                              ]
+                            ],
+                            " of third-party platforms integrated into the EMI Locker ecosystem."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "If a third-party integration experiences downtime, errors, or compliance issues, the resolution lies solely with that provider."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Our warranty and liability are strictly limited to our own software and services, as defined in the relevant terms."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Customer Responsibilities"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers are responsible for setting up and maintaining valid accounts with required third-party platforms."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Costs associated with such services — including ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "SMS credits, payment gateway transaction charges, hosting fees, plugin licenses, or subscription costs"
+                              ]
+                            ],
+                            " — must be borne by the Customer, unless otherwise agreed in writing."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers must ensure compliance with laws, regulations, and data protection requirements when using third-party services."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Examples of Third-Party Services"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["Payment Gateways"]],
+                            " — Razorpay, PayU, Stripe, PayPal, etc."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["SMS/Email Providers"]],
+                            " — Twilio, MSG91, Amazon SES, SendGrid, etc."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["Cloud Hosting & Storage"]],
+                            " — AWS, Google Cloud, Microsoft Azure, DigitalOcean, etc."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["Accounting & ERP Tools"]],
+                            " — Tally, Zoho Books, QuickBooks, SAP, etc."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["APIs & Plugins"]],
+                            " — WhatsApp Business API, telephony APIs, marketing plugins, analytics tools, etc."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Limitations of Liability"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We are not liable for ",
+                            ["strong", {}, ["losses, downtime, or damages"]],
+                            " arising from failures, delays, or disruptions in third-party services."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Issues such as ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "payment failures, SMS/email delivery delays, hosting outages, or plugin vulnerabilities"
+                              ]
+                            ],
+                            " fall outside the scope of our responsibility."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers are encouraged to sign direct service agreements with third-party vendors to ensure uninterrupted service and direct support."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    In summary, while we offer seamless integration with multiple third-party platforms to enhance functionality, \n    ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "responsibility for these services lies entirely with their respective providers"
+                          ]
+                        ],
+                        ". Customers must review \n    third-party terms, bear associated costs, and ensure compliance. Our role is limited to providing integration support \n    but does not extend to guaranteeing performance or assuming liability for external services.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "testimonials" },
+                  [
+                    "\n",
+                    ["h2", {}, ["7. Testimonials & Results"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                          ]
+                        ],
+                        " may publish ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "testimonials, reviews, case studies, or client success stories"
+                          ]
+                        ],
+                        " \n    across its website, brochures, marketing campaigns, or demo presentations. These materials are based on the actual experiences \n    of individual clients and are intended to highlight potential benefits of implementing a Mobile EMI Locker system. However, such content is presented strictly \n    for ",
+                        [
+                          "strong",
+                          {},
+                          ["informational and illustrative purposes only"]
+                        ],
+                        " and does not guarantee identical results for every Customer.\n  "
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Nature of Testimonials"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Testimonials are provided by real Customers or authorized representatives who have used our EMI Locker solutions."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "They reflect personal opinions, experiences, and outcomes unique to those Customers."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Testimonials are reviewed and published with Customer consent, in accordance with ethical marketing practices."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Some testimonials may be anonymized or generalized to protect client confidentiality."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Factors Influencing Results"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customer success depends on ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "business model, EMI policies, team adoption, and management support"
+                              ]
+                            ],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Results are also influenced by the ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "quality of data, system configuration, and integration"
+                              ]
+                            ],
+                            " with other tools."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Training, employee commitment, and change management processes play a significant role in realizing benefits."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "External factors such as market trends, competition, and economic conditions may also affect actual outcomes."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Limitations of Case Studies"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Case studies may showcase examples of collection rate improvements, time savings, customer communication efficiency, or reduction in default risk."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "These results are ",
+                            ["strong", {}, ["illustrative only"]],
+                            " and may not be replicated by all Customers in the same way."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Performance metrics are based on specific client situations and cannot be applied universally."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "No case study or testimonial should be treated as a performance guarantee or contractual promise."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Use of Reviews & Testimonials"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We may feature client reviews on our website, social media, or promotional material to demonstrate credibility."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Such reviews are intended for ",
+                            [
+                              "strong",
+                              {},
+                              ["educational and awareness purposes"]
+                            ],
+                            " to help prospective clients understand benefits."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We do not offer compensation or incentives in exchange for positive testimonials unless disclosed transparently."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Any unauthorized or false testimonials are strictly prohibited and may be removed immediately upon verification."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Customer Responsibilities"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Prospective Customers should conduct their own evaluation before purchasing Mobile EMI Locker App Development services."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Decisions should be based on a ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "formal proposal, signed agreement, or Statement of Work (SOW)"
+                              ]
+                            ],
+                            ", not just testimonials."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers must not rely solely on past case studies to forecast their own success without analyzing their unique context."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    In summary, while ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "testimonials and case studies provide valuable insights"
+                          ]
+                        ],
+                        " into the experiences of past Customers, \n    they should be treated as examples rather than guarantees. Actual results may vary significantly based on multiple business, \n    technical, and operational factors. We publish testimonials in good faith to share potential benefits, but \n    ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "final outcomes are always dependent on each Customer’s own implementation, effort, and circumstances"
+                          ]
+                        ],
+                        ".\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "ip" },
+                  [
+                    "\n",
+                    ["h2", {}, ["8. Intellectual Property Rights"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    All ",
+                        ["strong", {}, ["Intellectual Property (IP) rights"]],
+                        " in ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker software, source code, \n    documentation, training materials, website content, logos, trademarks, and user interface designs"
+                          ]
+                        ],
+                        " \n    remain the sole and exclusive property of ",
+                        ["strong", {}, ["Devolyt Technologies Pvt. Ltd."]],
+                        ", unless otherwise \n    specified in a signed agreement. Customers are granted limited usage rights under their license, but \n    ownership of the core intellectual property always remains with the Company.\n  "
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Company Ownership"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "All software, frameworks, modules, templates, APIs, workflows, and technical documentation developed for the Mobile EMI Locker ecosystem are fully owned by the Company."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "The Company retains the right to reuse, modify, or enhance its proprietary codebase, modules, and designs in future projects for other clients."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Logos, branding elements, website content, and marketing assets are trademarks of Devolyt Technologies Pvt. Ltd. and cannot be reproduced without permission."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Customer Usage Rights"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers receive only a ",
+                            [
+                              "strong",
+                              {},
+                              ["non-exclusive, non-transferable license"]
+                            ],
+                            " to use the delivered EMI Locker system strictly for their internal business operations."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "The scope of usage is limited to the terms mentioned in the Proposal, Agreement, or Statement of Work (SOW)."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers cannot rebrand, resell, or sublicense the EMI Locker software unless they purchase a ",
+                            ["strong", {}, ["reseller or white-label license"]],
+                            "."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Source Code & Assets"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Unless explicitly purchased as part of a specific plan, ",
+                            ["strong", {}, ["source code is not transferred"]],
+                            " to the Customer."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Design assets (UI kits, graphics, icons) and proprietary scripts remain the property of Devolyt Technologies unless stated otherwise in writing."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "If source code is purchased, the Customer receives rights to customize and manage it internally, but the Company may still include third-party libraries under separate licenses."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Restrictions"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            [
+                              "strong",
+                              {},
+                              [
+                                "Unauthorized copying, resale, white-labeling, or redistribution"
+                              ]
+                            ],
+                            " of the EMI Locker software or materials is strictly prohibited."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Reverse engineering, decompiling, or attempting to extract source code is not permitted unless rights have been formally purchased."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Removing copyright notices, branding elements, or ownership marks from the software without written approval is prohibited."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Third-Party Intellectual Property"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "The EMI Locker system may include ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "third-party plugins, APIs, or open-source libraries"
+                              ]
+                            ],
+                            " that are subject to their own licensing terms."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers are required to comply with third-party licenses (e.g., MIT, GPL, or commercial licenses) in addition to Devolyt’s licensing terms."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "The Company is not liable for restrictions or limitations imposed by third-party intellectual property owners."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Violations & Enforcement"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Any violation of intellectual property rights may lead to immediate ",
+                            ["strong", {}, ["termination of the license"]],
+                            " without refund."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "The Company reserves the right to take ",
+                            ["strong", {}, ["legal action"]],
+                            " (civil or criminal) against unauthorized use, resale, or infringement."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Damages, penalties, or compensation may be claimed in cases of IP misuse."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    In summary, Customers are granted the rights to use the Mobile EMI Locker system as per their contract, \n    but ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "ownership of intellectual property remains with Devolyt Technologies Pvt. Ltd."
+                          ]
+                        ],
+                        ". \n    These protections ensure that our innovations remain secure, while Customers continue to benefit \n    from authorized, licensed usage of the EMI Locker ecosystem.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "use-limit" },
+                  [
+                    "\n",
+                    ["h2", {}, ["9. Permitted Use & Restrictions"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    All ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "EMI Locker software, demo accounts, trial access, training materials, and related content"
+                          ]
+                        ],
+                        " \n    provided as part of ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                          ]
+                        ],
+                        " are licensed strictly for the \n    ",
+                        ["strong", {}, ["internal business operations"]],
+                        " of the Customer. Customers are required to use these services \n    responsibly, in compliance with the agreed license terms, and within the scope of their specific Proposal, \n    Agreement, or Statement of Work (SOW). Misuse, unauthorized distribution, or exploitation of our \n    intellectual property is strictly prohibited.\n  "
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Permitted Use"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers may use the EMI Locker system to manage EMI-based sales, device activation, collections, follow-ups, and other \n        related business operations as defined in their contract."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Authorized employees, agents, or staff of the Customer’s organization may access the EMI Locker system as long \n        as they comply with the license terms."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Demo accounts, trial versions, and training content are provided only for evaluation or onboarding \n        purposes and cannot be treated as production systems."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Clients may customize licensed modules (within scope) for internal usage, provided \n        source code rights are not violated."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Restrictions"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "may not resell, sublicense, rebrand, or white-label"
+                              ]
+                            ],
+                            " Mobile EMI Locker software \n        unless a formal ",
+                            [
+                              "strong",
+                              {},
+                              ["Reseller or White-Label Agreement"]
+                            ],
+                            " is signed."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            [
+                              "strong",
+                              {},
+                              [
+                                "Reverse engineering, code extraction, decompilation, or creating derivative products"
+                              ]
+                            ],
+                            " \n        is prohibited unless explicit ",
+                            ["strong", {}, ["source code rights"]],
+                            " have been purchased."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "The EMI Locker system must not be used for ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "illegal, fraudulent, defamatory, or harmful activities"
+                              ]
+                            ],
+                            ", \n        including spam campaigns, unauthorized financial transactions, or data exploitation."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Sharing EMI Locker credentials with third parties or allowing competitors access to demos or live systems \n        without approval is not permitted."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Using the EMI Locker platform to provide “software-as-a-service (SaaS)” offerings to external businesses without \n        authorization is prohibited."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Consequences of Misuse"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Violation of usage restrictions may result in ",
+                            [
+                              "strong",
+                              {},
+                              ["immediate termination of the license"]
+                            ],
+                            " \n        without refund."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "The Company reserves the right to ",
+                            ["strong", {}, ["suspend or block access"]],
+                            " if suspicious, unauthorized, \n        or unlawful activities are detected."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Legal action may be taken against Customers who engage in unauthorized resale, redistribution, or \n        misuse of our intellectual property."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Examples of Acceptable & Non-Acceptable Use"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["Acceptable:"]],
+                            " Using the Mobile EMI Locker system internally to manage EMI-based phone sales and collections."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["Not Acceptable:"]],
+                            " Repackaging the EMI Locker software under a different brand and selling it to \n        third parties without authorization."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["Acceptable:"]],
+                            " Training your employees using demo accounts and trial systems."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["Not Acceptable:"]],
+                            " Sharing trial/demo access with outside organizations or competitors \n        without Company approval."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    In conclusion, ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker software and content are provided strictly for authorized, \n    contractually-agreed usage"
+                          ]
+                        ],
+                        ". Customers enjoy full rights to operate the system within their \n    business but must avoid resale, redistribution, or illegal activities. These restrictions ensure fair \n    use, protect the Company’s intellectual property, and maintain the integrity of the EMI Locker ecosystem.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "no-warranty" },
+                  [
+                    "\n",
+                    ["h2", {}, ["10. No Warranty"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    Unless expressly stated in a ",
+                        ["strong", {}, ["written and signed agreement"]],
+                        " between the Customer and \n    ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                          ]
+                        ],
+                        ", all software, services, demos, trial accounts, \n    documentation, and related materials are provided strictly on an ",
+                        ["strong", {}, ["\"AS IS\" and \"AS AVAILABLE\""]],
+                        " basis.  \n    This means Customers accept the software in its current condition, without expecting guarantees that it will \n    meet every unique business requirement or operate without any interruptions.\n  "
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Scope of Warranty Disclaimer"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "No implied warranties are provided regarding ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "merchantability, fitness for a particular purpose, or non-infringement"
+                              ]
+                            ],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We do not guarantee that the EMI Locker software or related services will be ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "completely error-free, secure, uninterrupted, or available at all times"
+                              ]
+                            ],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "The ",
+                            [
+                              "strong",
+                              {},
+                              ["performance, speed, and reliability"]
+                            ],
+                            " of the EMI Locker ecosystem may vary depending on hosting environments, internet connectivity, third-party integrations, and Customer-managed infrastructure."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Third-Party Dependencies"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Any third-party services (e.g., payment gateways, SMS/email providers, hosting servers, or APIs) integrated into the EMI Locker system remain the sole responsibility of those providers."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We cannot guarantee uptime, compliance, or error-free functioning of external services."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Failures caused by third-party platforms, even when integrated, are not covered by any warranty."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Limitations of Liability under No Warranty"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers should not assume that trial/demo environments will ",
+                            [
+                              "strong",
+                              {},
+                              ["exactly replicate production environments"]
+                            ],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Business outcomes, performance improvements, or collection results claimed in case studies/testimonials are ",
+                            ["strong", {}, ["illustrative only"]],
+                            " and are not guaranteed."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We are not responsible for data loss, downtime, or damages caused by Customer misconfiguration, unauthorized modifications, or external server failures."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Customer Acknowledgment"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "By using the Mobile EMI Locker system, Customers acknowledge that ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "software inherently carries risks of bugs, downtime, or compatibility issues"
+                              ]
+                            ],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers must maintain backups, follow best practices, and ensure compliance with infrastructure requirements to minimize risk."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "The responsibility for verifying whether our solution meets the Customer’s specific legal, operational, or technical requirements lies with the Customer."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    In summary, unless specifically guaranteed in writing, ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker App Development provides its products and services \n    without any implied warranties"
+                          ]
+                        ],
+                        ". Customers must evaluate the solution for suitability before adoption and \n    cannot hold us liable for unmet expectations, third-party failures, or unforeseen technical limitations.  \n    This clause ensures transparency, reduces misunderstandings, and protects both the Company and the Customer in \n    a fair and balanced manner.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "liability" },
+                  [
+                    "\n",
+                    ["h2", {}, ["11. Limitation of Liability"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    To the fullest extent permitted by applicable law, ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                          ]
+                        ],
+                        ", \n    including its directors, officers, employees, partners, and affiliates, shall not be held responsible \n    for any damages or claims beyond what is expressly stated in this section. This clause ensures that both \n    the Company and the Customer have a clear understanding of liability boundaries and risk allocation.\n  "
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Maximum Liability"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Our ",
+                            ["strong", {}, ["aggregate liability"]],
+                            ", whether arising from contract, negligence, warranty, or \n        any other legal theory, shall not exceed the total amount of ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "fees actually paid by the Customer \n        in the twelve (12) months"
+                              ]
+                            ],
+                            " immediately preceding the event giving rise to the claim."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Any claim exceeding this limit will be automatically void and unenforceable."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "This limitation applies regardless of the nature of the claim, whether contractual, statutory, or tort-based."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Exclusion of Indirect Damages"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "The Company is ",
+                            ["strong", {}, ["not liable"]],
+                            " for any indirect, incidental, punitive, or consequential damages."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "This includes, but is not limited to:\n      ",
+                            [
+                              "ul",
+                              {},
+                              [
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  ["loss of revenue or anticipated profits,"]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    "loss of data, customer lists, or business opportunities,"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    "loss of goodwill, reputation, or brand value,"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    "business interruption or delays caused by external factors."
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Even if we have been advised of the possibility of such damages, liability for these outcomes is expressly excluded."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Third-Party Dependencies"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "The Company is not responsible for failures, downtime, or damages caused by third-party services \n        (e.g., hosting providers, SMS/email gateways, payment gateways, or external APIs)."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers acknowledge that third-party integrations come with their own risks and independent terms of service."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Customer Responsibilities"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers are solely responsible for maintaining ",
+                            [
+                              "strong",
+                              {},
+                              ["backups, redundancy, and security"]
+                            ],
+                            " of their data and IT infrastructure."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers must implement adequate safeguards to protect sensitive data and ensure compliance with applicable laws."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We shall not be liable for any damages resulting from the Customer’s failure to maintain proper data protection measures."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Risk Allocation"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    This limitation of liability reflects a ",
+                        ["strong", {}, ["fair allocation of risk"]],
+                        " between the Company and the Customer.  \n    By entering into an agreement, the Customer acknowledges that the pricing of Mobile EMI Locker App Development services is based \n    on the understanding that liability will be capped as described. Without these limitations, the costs of providing \n    software and services would be substantially higher.\n  "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    In conclusion, while we strive to deliver secure, reliable, and high-quality software and services, \n    ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "the Customer agrees that the Company’s liability is limited to fees paid"
+                          ]
+                        ],
+                        ", and that indirect, incidental, \n    or consequential damages shall not be recoverable. This ensures clarity, fairness, and legal protection for both parties.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "data" },
+                  [
+                    "\n",
+                    ["h2", {}, ["12. Data Provided by Clients"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                          ]
+                        ],
+                        " acknowledges and respects that all \n    ",
+                        ["strong", {}, ["business and customer data"]],
+                        " uploaded, entered, or shared by Customers into the EMI Locker system \n    remains the ",
+                        ["strong", {}, ["exclusive property of the Customer"]],
+                        ". The Company does not claim ownership \n    of any such data and will only process or store this information to deliver the agreed services.  \n    This clause is designed to protect Customer rights, ensure transparency, and comply with \n    applicable data protection regulations.\n  "
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Customer Data Ownership"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers remain the ",
+                            ["strong", {}, ["sole and exclusive owners"]],
+                            " of their business, operational, and customer data at all times."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We act only as a ",
+                            ["strong", {}, ["data processor"]],
+                            ", handling information on behalf of the Customer to deliver the contracted services."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Ownership of data does not transfer to the Company under any circumstances, unless explicitly agreed in writing."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Customer Responsibilities"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers must ensure that all data uploaded to the EMI Locker system is ",
+                            [
+                              "strong",
+                              {},
+                              ["accurate, complete, and up to date"]
+                            ],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "It is the Customer’s duty to confirm that data is ",
+                            ["strong", {}, ["lawfully obtained"]],
+                            " and authorized for use under applicable laws and regulations (such as IT Act, GDPR, etc.)."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers are responsible for ensuring they have obtained ",
+                            ["strong", {}, ["necessary consents or approvals"]],
+                            " from their own clients, employees, or partners before uploading their information into the EMI Locker system."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Use of Customer Data"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Data will only be used for the purpose of delivering contracted EMI Locker services, including processing, reporting, and integrations."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We will ",
+                            ["strong", {}, ["never sell, rent, or trade"]],
+                            " Customer data to any third party for marketing or commercial purposes."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Public marketing materials (blogs, case studies, testimonials) will never disclose Customer data without prior written consent."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Third-Party Vendors & Data Sharing"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Data may be shared with trusted third-party vendors strictly to deliver EMI Locker services, such as:\n      ",
+                            [
+                              "ul",
+                              {},
+                              [
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    ["strong", {}, ["Hosting providers"]],
+                                    " for secure server management."
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    ["strong", {}, ["API partners"]],
+                                    " for SMS, email, payment gateway, or other integrations."
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    ["strong", {}, ["Compliance authorities"]],
+                                    " where disclosure is legally required."
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "All vendors engaged by us are expected to maintain ",
+                            [
+                              "strong",
+                              {},
+                              ["industry-standard security practices"]
+                            ],
+                            " and comply with data protection regulations."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Data Retention & Termination"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Upon termination of services, Customers may request a ",
+                            ["strong", {}, ["final copy of their data"]],
+                            " in a standard export format, subject to contract terms."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We may retain certain data for a limited time to comply with legal or regulatory requirements."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "After the retention period, Customer data will be ",
+                            [
+                              "strong",
+                              {},
+                              ["permanently deleted or anonymized"]
+                            ],
+                            " from our systems."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Data Security & Confidentiality"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We use encryption, role-based access controls, and monitoring tools to protect Customer data."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Data is stored on secure infrastructure, either on servers managed by us or trusted hosting partners."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "All employees handling Customer data are bound by confidentiality agreements."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    In conclusion, Customers retain ",
+                        ["strong", {}, ["full control and ownership"]],
+                        " of their data.  \n    Mobile EMI Locker App Development only processes this data to provide contracted services, never sells it to third parties, \n    and ensures security and compliance at every step. Customers are responsible for lawful data usage, \n    while the Company is responsible for safeguarding it during processing. This shared responsibility \n    ensures ",
+                        [
+                          "strong",
+                          {},
+                          ["trust, transparency, and long-term protection"]
+                        ],
+                        " of business information.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "changes" },
+                  [
+                    "\n",
+                    ["h2", {}, ["13. Changes to Disclaimer"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                          ]
+                        ],
+                        " reserves the absolute right to \n    ",
+                        ["strong", {}, ["revise, modify, or update"]],
+                        " this Disclaimer from time to time in order to reflect \n    changes in business practices, compliance requirements, or evolving industry standards.  \n    Such modifications are intended to ensure that the Disclaimer remains transparent, accurate, \n    and aligned with current laws and operational realities.\n  "
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Publication of Changes"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "All updates to this Disclaimer will be ",
+                            [
+                              "strong",
+                              {},
+                              [
+                                "posted on the official Mobile EMI Locker website"
+                              ]
+                            ],
+                            " (",
+                            ["a", { "href": "/" }, ["www.mobileemilocker.com"]],
+                            ")."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Each revision will display a clearly visible ",
+                            ["strong", {}, ["\"Last Updated\""]],
+                            " date at the top or bottom of the page."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Customers and prospects are encouraged to regularly review the Disclaimer for the most up-to-date information."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Effect of Changes"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["strong", {}, ["Continued use"]],
+                            " of our website, demos, or services after publication of changes will be treated as ",
+                            [
+                              "strong",
+                              {},
+                              ["acceptance of the revised Disclaimer"]
+                            ],
+                            "."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "For Customers under active contracts, any changes will apply only to new services or engagements, and will not override terms already defined in a signed Proposal, Agreement, or Statement of Work (SOW), unless both parties agree in writing."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Prospective customers reviewing demos, case studies, or marketing materials must rely on the ",
+                            ["strong", {}, ["latest version"]],
+                            " of this Disclaimer."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Customer Responsibility"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "It is the Customer’s responsibility to remain informed about updates by checking the Disclaimer periodically."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "If a Customer does not agree with the revised Disclaimer, they must immediately discontinue use of the website, demos, or services."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "For contractual projects, Customers may request clarification or written confirmation if changes affect their engagement."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    ["h6", {}, ["Limitations on Changes"]],
+                    "\n",
+                    [
+                      "ul",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Updates to the Disclaimer will not retroactively change or cancel any rights and obligations already executed under a prior contract or signed SOW."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "Changes are forward-looking and apply only from the date of publication unless explicitly stated otherwise."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            "We commit to ensuring that all updates remain fair, reasonable, and in compliance with applicable laws."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "\n    In conclusion, while ",
+                        ["strong", {}, ["Mobile EMI Locker App Development"]],
+                        " maintains the right to update this Disclaimer \n    at its discretion, Customers are assured that such changes will always be ",
+                        ["strong", {}, ["published transparently"]],
+                        ", \n    will not override existing agreements without consent, and will remain aligned with best practices \n    in data handling, confidentiality, and service delivery.  \n    Customers are encouraged to stay informed and treat the latest version of this Disclaimer as the \n    legally binding reference for all engagements with us.\n  "
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "section",
+                  { "id": "contact" },
+                  [
+                    "\n",
+                    ["h2", {}, ["14. Contact"]],
+                    "\n",
+                    [
+                      "p",
+                      {},
+                      [
+                        "For any questions regarding this Disclaimer or IP rights related to Mobile EMI Locker App Development, contact us:"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "summary-box" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "summary-grid" },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Company:"]],
+                                " Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Email:"]],
+                                " support@mobileemilocker.com"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [["strong", {}, ["Phone:"]], " +91 8882653043"]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "summary-item" },
+                              [
+                                ["strong", {}, ["Address:"]],
+                                " Gaur City Centre, Noida, Uttar Pradesh, India"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "p",
+                      { "class": "small", "style": "margin-top:12px" },
+                      [
+                        "\n  This Disclaimer serves as a ",
+                        [
+                          "strong",
+                          {},
+                          ["general template and public guideline"]
+                        ],
+                        " for the use of \n  ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "Mobile EMI Locker App Development (Devolyt Technologies Pvt. Ltd.)"
+                          ]
+                        ],
+                        " software, services, and related materials. \n  While it outlines the standard limitations of liability, intellectual property rights, and general responsibilities, \n  it is not an exhaustive or client-specific agreement. ",
+                        ["br", {}, []],
+                        ["br", {}, []],
+                        "\n  In cases where a ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "specific Proposal, Agreement, Quotation, or Statement of Work (SOW)"
+                          ]
+                        ],
+                        " \n  is executed between us and a Customer, the terms of that signed document shall \n  ",
+                        ["strong", {}, ["take precedence and override"]],
+                        " this Disclaimer wherever applicable. \n  Such customized agreements may include unique deliverables, payment schedules, licensing terms, \n  support obligations, or project-specific warranties that differ from this general Disclaimer. ",
+                        ["br", {}, []],
+                        ["br", {}, []],
+                        "\n  Customers are therefore encouraged to always review both this Disclaimer and their specific signed \n  agreements for a complete understanding of rights, obligations, and limitations. Where conflicts arise, \n  the ",
+                        [
+                          "strong",
+                          {},
+                          [
+                            "signed client-specific agreement or SOW will always be binding"
+                          ]
+                        ],
+                        ", and this Disclaimer \n  shall continue to serve only as a supplementary reference for general guidance and transparency.\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n"
+  ],
+  "styles": [
+    "\n    :root{\n      --accent:#13204a;\n      --muted:#6b7280;\n      --bg:#ffffff;\n      --card:#f8fafc;\n    }\n    body{font-family:Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial; margin:0; color:#111; background:var(--bg); line-height:1.6;}\n    .container{max-width:1400px;margin:48px auto;padding:0 20px;}\n    header h1{color:var(--accent);margin:0 0 8px;font-size:28px;}\n    header p{color:var(--muted);margin:0 0 24px;}\n    .layout{display:grid;grid-template-columns: 280px 1fr;gap:28px;align-items:start;}\n    nav.toc{position:sticky;top:28px;background:var(--card);padding:18px;border-radius:8px;border:1px solid #e6eef7;}\n    nav.toc h6{margin:0 0 12px;font-size:16px;color:var(--accent);}\n    nav.toc ul{list-style:none;padding:0;margin:0;}\n    nav.toc li{margin:8px 0;}\n    nav.toc a{color:#0b5ed7;text-decoration:none;font-size:14px;}\n    nav.toc a:hover{text-decoration:underline;}\n    .content{background:#fff;padding:28px;border-radius:8px;border:1px solid #eef3f9;}\n    .content h2{color:var(--accent);margin-top:28px;margin-bottom:12px;font-size:20px;}\n    .content p, .content ul{color:#222;margin:8px 0;}\n    .content ul{list-style: disc outside !important;margin-left: 20px !important;padding-left: 10px !important;}\n    .content ul ul{list-style: circle outside !important;margin-left: 20px !important;}\n    .content li{display: list-item !important;}\n    .small{color:var(--muted);font-size:13px;}\n    :target{scroll-margin-top:100px;}\n    @media (max-width: 880px){\n      .layout{grid-template-columns:1fr;}\n      nav.toc{position:relative;margin-bottom:18px;}\n    }\n    .summary-box{background:#f1f6fb;padding:12px;border-radius:6px;border:1px solid #e6eef7;margin-top:12px;}\n    .summary-grid{display:flex;flex-wrap:wrap;gap:12px;}\n    .summary-item{flex:1 1 180px;background:#fff;padding:10px;border-radius:6px;border:1px solid #eef3f9;font-size:14px;}\n  ",
+    "\n  #whatsapp-float {\n    position: fixed;\n    bottom: 80px;   /* Desktop view */\n    right: 20px;\n    z-index: 9999;\n  }\n\n  /* Mobile view adjustment */\n  @media (max-width: 768px) {\n    #whatsapp-float {\n      bottom: 134px;\n      right: 4px;\n    }\n  }\n",
+    "\n/* ===== MOBILE EMI LOCKER PREMIUM SIDE MENU (FIXED) ===== */\n\n.premium-mobile-menu{\n  width:100vw!important;\n  max-width:100vw!important;\n  background:linear-gradient(180deg,#f9fbff,#eef3ff);\n  border-right:1px solid rgba(15,45,90,.08);\n  overflow-y:auto;\n}\n\n/* Header */\n.premium-menu-header{\n  padding:16px!important;\n  border-bottom:1px solid rgba(0,0,0,.06);\n}\n.premium-menu-header .btn-close{\n  background:#eef2ff;\n  border-radius:50%;\n  padding:8px;\n}\n\n/* Body */\n.premium-menu-body{\n  padding:16px!important;\n}\n\n/* Profile Card */\n.premium-menu-body .profile-box{\n  background:#ffffff;\n  border-radius:20px;\n  padding:16px;\n  box-shadow:0 20px 45px rgba(15,45,90,.08);\n}\n.premium-menu-body .profile-box img{\n  width:96px;\n  height:96px;\n  border-radius:50%;\n  border:3px solid #e6ecff;\n}\n.premium-menu-body .profile-box h5{\n  margin-top:10px;\n  font-size:20px;\n  font-weight:900;\n  color:#081a3a;\n}\n\n/* Connect Box */\n\n/* MENU LIST FIX (NO CUTTING / NO OVERFLOW) */\n.premium-menu-body .phoneurlbox{\n  margin-top:18px;\n}\n.premium-menu-body .phoneurlbox .nav-item{\n  margin-bottom:10px;\n}\n.premium-menu-body .phoneurlbox .nav-link{\n  display:flex;\n  align-items:center;\n  justify-content:space-between;\n  background:#ffffff;\n  border-radius:10px;\n  padding:10px 16px;\n  box-shadow:0 14px 36px rgba(15,45,90,.06);\n}\n.premium-menu-body .phoneurlbox .nav-link span{\n  font-weight:800;\n  font-size:15px;\n  color:#081a3a;\n  white-space:normal;\n}\n.premium-menu-body .phoneurlbox img.urlicon{\n  width:22px;\n  opacity:.55;\n}\n.premium-menu-body .phoneurlbox .arrow-icon-set{\n  width:14px;\n  opacity:.6;\n}\n\n/* Section separation */\n.premium-menu-body ul.navbar-nav{\n  margin-bottom:22px;\n}\n\n/* Footer */\n.premium-menu-body .copyrightfooter{\n  margin-top:24px;\n  text-align:center;\n  font-size:12px;\n  font-weight:700;\n  color:#475569;\n}\n\n/* MOBILE FIXES */\n@media (max-width:480px){\n  .premium-mobile-menu{\n    width:100vw!important;\n    max-width:100vw!important;\n  }\n  .premium-menu-body{\n    padding:14px!important;\n  }\n}\n",
+    "\n/* ---------- Premium Center Modal (scoped) ---------- */\n#aditya-premium2-backdrop{\n  position:fixed; inset:0; background:rgba(6,18,48,0.45); backdrop-filter: blur(6px) saturate(120%);\n  display:none; align-items:center; justify-content:center; z-index:999999;\n}\n#aditya-premium2-backdrop.show{ display:flex; animation:ap-fade .36s ease-out; }\n\n@keyframes ap-fade { from {opacity:0; transform:translateY(10px)} to {opacity:1; transform:translateY(0)} }\n\n/* Modal card */\n#aditya-premium2 {\n  width:920px; max-width:94vw; border-radius:18px; overflow:hidden;\n  display:grid; grid-template-columns:420px 1fr; gap:0; box-shadow: 0 30px 80px rgba(8,25,70,0.36);\n  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,252,255,0.98));\n  border: 1px solid rgba(255,255,255,0.12);\n  transform-origin:center center;\n}\n\n/* Left visual panel */\n#aditya-premium2 .left {\n  background: linear-gradient(170deg,#071a45 0%, #0b5bd8 100%);\n  color:#fff; padding:24px; display:flex; flex-direction:column; justify-content:center; gap:12px;\n  position:relative; overflow:hidden;\n}\n#aditya-premium2 .left .logo { display:flex; gap:10px; align-items:center; }\n#aditya-premium2 .left .logo .dot { width:44px; height:44px; border-radius:8px; background:rgba(255,255,255,0.12); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; }\n#aditya-premium2 .left h3{ margin:0; font-size:20px; letter-spacing:0.2px; }\n#aditya-premium2 .left p{ margin:0; color:rgba(255,255,255,0.92); opacity:0.95; font-size:13px; line-height:1.35; }\n\n/* Left image */\n#aditya-premium2 .left .illustration{\n  position:absolute; right:-10px; bottom:-8px; width:260px; opacity:0.16; pointer-events:none;\n}\n#aditya-premium2 .left .ill-img{\n  width:260px; height:auto; object-fit:contain; display:block; filter: drop-shadow(0 14px 40px rgba(2,6,23,0.18));\n}\n\n/* Right form panel */\n#aditya-premium2 .right { padding:20px 22px; display:flex; flex-direction:column; gap:10px; position:relative; }\n#aditya-premium2 .hdr { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }\n#aditya-premium2 .hdr h4{ margin:0; font-size:18px; color:#071a45; letter-spacing:0.2px; }\n#aditya-premium2 .hdr p{ margin:0; color:#6b7280; font-size:13px; }\n\n.close2 { position:absolute; right:14px; top:12px; border:0; background:transparent; font-size:20px; color:#334155; cursor:pointer; padding:6px; border-radius:8px; }\n.close2:hover{ background:rgba(10,20,48,0.04); }\n\n/* form inputs */\n.ap-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }\n.ap-field{ display:flex; flex-direction:column; gap:6px; }\n.ap-field label{ font-size:12px; color:#475569; font-weight:700; letter-spacing:0.2px; }\n.ap-field input, .ap-field textarea, .ap-select {\n  padding:11px 12px; border-radius:10px; border:1px solid rgba(15,45,90,0.06);\n  font-size:14px; outline:none; background:#fff;\n  box-shadow: 0 8px 22px rgba(15,45,90,0.03);\n}\n.ap-field input:focus, .ap-field textarea:focus, .ap-select:focus { box-shadow: 0 14px 40px rgba(11,78,215,0.08); border-color: rgba(11,78,215,0.18); }\n\n.ap-field textarea{ min-height:84px; resize:vertical; }\n\n.select-inline{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:6px; }\n\n/* actions */\n.actions { display:flex; gap:10px; align-items:center; margin-top:6px; }\n.btn2 { padding:12px 14px; border-radius:12px; font-weight:800; cursor:pointer; border:0; }\n.btn-primary2 { background: linear-gradient(90deg,#0b63df,#0f6ee6); color:#fff; box-shadow: 0 18px 48px rgba(11,78,215,0.12); }\n.btn-light2 { background:transparent; color:#0b63df; border:1px solid rgba(11,78,215,0.08); min-width:110px; }\n\n/* small footer note */\n.ap-note{ font-size:12px; color:#64748b; margin-top:6px; }\n\n/* success screen */\n.ap-success { display:none; padding:22px; text-align:center; }\n.ap-success.show { display:block; }\n\n/* small responsive */\n@media (max-width:880px){\n  #aditya-premium2 { width:96vw; grid-template-columns:1fr; border-radius:14px; }\n  #aditya-premium2 .left{ padding:18px; min-height:120px; display:flex; align-items:flex-start; }\n  #aditya-premium2 .left .illustration{ position:absolute; right:6px; bottom:6px; width:160px; opacity:0.12; }\n  #aditya-premium2 .right{ padding:16px; }\n  .ap-row{ grid-template-columns:1fr; }\n  .select-inline{ grid-template-columns:1fr; }\n  #aditya-premium2 .left {\n    display: none;\n}\n  div#aditya-premium2 {\n        height: 85vh;\n        overflow: auto;\n        padding: 15px 0;\n        margin-top: 20px;\n}\n}\n  #aditya-premium2 .left {\n    background-image: url(https://mobileemilocker.com/images/aditya-crm-ads-image.svg) !important;\n    background-size: cover;\n  }\n"
+  ]
+}

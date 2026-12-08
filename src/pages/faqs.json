@@ -1,0 +1,853 @@
+{
+  "title": "Mobile EMI Locker FAQs | Devolyt Technologies (Aditya Gupta)",
+  "links": [
+    { "rel": "canonical", "href": "/faqs" },
+    {
+      "href": "/Mobile-EMI-Locker.svg",
+      "rel": "icon",
+      "type": "image/svg+xml"
+    },
+    {
+      "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css",
+      "rel": "stylesheet"
+    },
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap",
+      "rel": "stylesheet"
+    },
+    { "href": "/css/bootstrap.min.css", "rel": "stylesheet" },
+    { "href": "/css/plugin.min.css", "rel": "stylesheet" },
+    { "href": "/css/style.css?v=1", "rel": "stylesheet" },
+    { "href": "/css/responsive.css", "rel": "stylesheet" },
+    { "href": "/css/darkmode.css", "rel": "stylesheet" }
+  ],
+  "meta": [
+    { "charset": "utf-8" },
+    {
+      "name": "description",
+      "content": "Mobile EMI Locker FAQs by Devolyt Technologies Private Limited (Founder & CEO: Aditya Gupta). Explore answers on Distributor, Retailer & Customer Apps, IMEI-based device control, dashboards, hosting, integrations, timelines, and support. Call/WhatsApp +91 8882653043."
+    },
+    {
+      "name": "keywords",
+      "content": "Mobile EMI Locker FAQs, EMI Locker FAQ, EMI locking system, IMEI lock unlock, Distributor App, Retailer App, Customer App, Super Admin Panel, EMI recovery app, EMI collection software, Devolyt Technologies, Aditya Gupta Noida, EMI Locker app development India"
+    },
+    { "name": "author", "content": "Devolyt Technologies Private Limited" },
+    { "name": "viewport", "content": "width=device-width, initial-scale=1.0" },
+    { "http-equiv": "X-UA-Compatible", "content": "IE=edge" },
+    { "name": "theme-color", "content": "#0c53d8" },
+    {
+      "property": "og:title",
+      "content": "Mobile EMI Locker FAQs | Devolyt Technologies (Aditya Gupta)"
+    },
+    {
+      "property": "og:description",
+      "content": "Get clear answers about Mobile EMI Locker development—apps, admin panel, IMEI-based control, dashboards, hosting, integrations, timeline, and support by Devolyt Technologies."
+    },
+    { "property": "og:type", "content": "website" },
+    { "property": "og:url", "content": "https://mobileemilocker.com/faqs" },
+    {
+      "property": "og:image",
+      "content": "https://mobileemilocker.com/Mobile-EMI-Locker.svg"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Mobile EMI Locker | Devolyt Technologies"
+    },
+    { "name": "twitter:card", "content": "summary_large_image" },
+    {
+      "name": "twitter:title",
+      "content": "Mobile EMI Locker FAQs | Devolyt Technologies"
+    },
+    {
+      "name": "twitter:description",
+      "content": "FAQs on EMI Locker apps + admin panel, IMEI-based device control, dashboards, hosting, timeline, and support—by Devolyt Technologies."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://mobileemilocker.com/Mobile-EMI-Locker.svg"
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    },
+    { "name": "googlebot", "content": "index, follow" },
+    { "name": "bingbot", "content": "index, follow" }
+  ],
+  "scripts": [
+    {
+      "schema": "\n  {\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"Organization\",\n        \"@id\": \"https://mobileemilocker.com/#organization\",\n        \"name\": \"Devolyt Technologies Private Limited\",\n        \"url\": \"https://mobileemilocker.com/\",\n        \"logo\": {\n          \"@type\": \"ImageObject\",\n          \"url\": \"https://mobileemilocker.com/Mobile-EMI-Locker.svg\"\n        },\n        \"email\": \"info@mobileemilocker.com\",\n        \"telephone\": \"+91-8882653043\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"11th Floor, Gaur City Centre\",\n          \"addressLocality\": \"Noida\",\n          \"addressRegion\": \"Uttar Pradesh\",\n          \"addressCountry\": \"IN\"\n        },\n        \"founder\": { \"@id\": \"https://mobileemilocker.com/#aditya-gupta\" },\n        \"contactPoint\": [\n          {\n            \"@type\": \"ContactPoint\",\n            \"telephone\": \"+91-8882653043\",\n            \"contactType\": \"sales\",\n            \"areaServed\": \"IN\",\n            \"availableLanguage\": [\"English\", \"Hindi\"],\n            \"email\": \"info@mobileemilocker.com\"\n          },\n          {\n            \"@type\": \"ContactPoint\",\n            \"telephone\": \"+91-8882653043\",\n            \"contactType\": \"customer support\",\n            \"areaServed\": \"IN\",\n            \"availableLanguage\": [\"English\", \"Hindi\"],\n            \"email\": \"info@mobileemilocker.com\"\n          }\n        ],\n        \"sameAs\": [\n          \"https://devolyt.com\",\n          \"https://www.facebook.com/aditya.gupta.ceo/\",\n          \"https://www.instagram.com/aditya.noida/\",\n          \"https://www.linkedin.com/in/aditya-gupta-noida/\",\n          \"https://adityagupta.co.in\"\n        ]\n      },\n      {\n        \"@type\": \"Person\",\n        \"@id\": \"https://mobileemilocker.com/#aditya-gupta\",\n        \"name\": \"Aditya Gupta\",\n        \"jobTitle\": \"Founder & CEO\",\n        \"worksFor\": { \"@id\": \"https://mobileemilocker.com/#organization\" },\n        \"url\": \"https://adityagupta.co.in\",\n        \"sameAs\": [\n          \"https://www.instagram.com/aditya.noida/\",\n          \"https://www.facebook.com/aditya.gupta.ceo/\",\n          \"https://www.linkedin.com/in/aditya-gupta-noida/\"\n        ]\n      },\n      {\n        \"@type\": \"WebSite\",\n        \"@id\": \"https://mobileemilocker.com/#website\",\n        \"url\": \"https://mobileemilocker.com/\",\n        \"name\": \"Mobile EMI Locker\",\n        \"publisher\": { \"@id\": \"https://mobileemilocker.com/#organization\" },\n        \"inLanguage\": \"en\"\n      },\n      {\n        \"@type\": \"WebPage\",\n        \"@id\": \"https://mobileemilocker.com/faqs#webpage\",\n        \"url\": \"https://mobileemilocker.com/faqs\",\n        \"name\": \"Mobile EMI Locker FAQs\",\n        \"isPartOf\": { \"@id\": \"https://mobileemilocker.com/#website\" },\n        \"about\": [\n          { \"@type\": \"Thing\", \"name\": \"Mobile EMI Locker\" },\n          { \"@type\": \"Thing\", \"name\": \"EMI Locker App Development\" },\n          { \"@type\": \"Thing\", \"name\": \"IMEI-based Device Control\" },\n          { \"@type\": \"Thing\", \"name\": \"Distributor Retailer Customer Apps\" }\n        ],\n        \"publisher\": { \"@id\": \"https://mobileemilocker.com/#organization\" },\n        \"primaryImageOfPage\": {\n          \"@type\": \"ImageObject\",\n          \"url\": \"https://mobileemilocker.com/Mobile-EMI-Locker.svg\"\n        }\n      }\n    ]\n  }\n  "
+    },
+    {
+      "schema": "\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"FAQPage\",\n    \"@id\": \"https://mobileemilocker.com/faqs#faq\",\n    \"mainEntity\": [\n      {\n        \"@type\": \"Question\",\n        \"name\": \"What is a Mobile EMI Locker App?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"A Mobile EMI Locker App helps retailers, distributors, and lending businesses control EMI collections by managing device restrictions until payments are cleared. It supports IMEI-based mapping, automated reminders, and real-time dashboards to reduce defaults.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"How does the EMI Locker system work?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Each device sold on EMI can be mapped using IMEI/device verification. If an EMI is missed, the system can apply restrictions as per configured policy. After dues are cleared and sync happens, access can be restored automatically through the platform.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Which apps are included in the EMI Locker ecosystem?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"A complete Mobile EMI Locker ecosystem typically includes Distributor App, Retailer App, Customer App, Super Admin Panel, and optional web dashboards for EMI tracking, collections, role management, and reporting.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Can you build the EMI Locker system under my brand?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Yes. Devolyt Technologies can deliver a fully branded solution with your business name, logo, theme colors, and custom modules. Apps and admin panels can be launched under your brand identity.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"How secure is the EMI Locker App?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Security typically includes IMEI binding, encrypted APIs, role-based access, device validations, and multiple checks to reduce misuse. Security policies are finalized based on your business requirements and deployment model.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"How long does EMI Locker development take?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Most Mobile EMI Locker projects go live in 30–45 days for standard scope. Timelines vary based on apps (Android/iOS), admin panel requirements, custom modules, and required integrations.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"What is the EMI Locker app development cost?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Cost depends on platforms (Android/iOS), number of panels, features, dashboards, integrations, security requirements, and hosting model. Share your scope on WhatsApp (+91 8882653043) to get a detailed quote and roadmap.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Can we host the EMI Locker system on our own server?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Yes. You can host the platform on your own cloud/server, or choose Devolyt-managed hosting with backups and monitoring (as per plan).\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Can EMI Locker apps be customized for my business?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Yes. The system can be customized for branch hierarchies, roles, dashboards, EMI cycles, collection rules, reports, and payment workflows—aligned with your business operations.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Do you help with app publishing on Play Store?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Yes. We assist with build setup, release configuration, and Play Store deployment under your developer account, including go-live support.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Can the EMI Locker work without internet?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Some limited checks may work offline, but EMI sync, payment verification, and admin actions generally require an active internet connection for best reliability.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Who is the Founder & CEO of Devolyt Technologies?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Aditya Gupta is the Founder & CEO of Devolyt Technologies Private Limited. He leads the delivery of Mobile EMI Locker ecosystems and scalable fintech software for Indian businesses.\"\n        }\n      }\n    ]\n  }\n  "
+    },
+    {
+      "code": "\n      // Allow only one FAQ open at a time\n      const allFaqs = document.querySelectorAll('#faq-container details');\n      allFaqs.forEach(faq => {\n        faq.addEventListener('toggle', () => {\n          if (faq.open) {\n            allFaqs.forEach(other => {\n              if (other !== faq && other.open) other.removeAttribute('open');\n            });\n          }\n        });\n      });\n      "
+    },
+    {
+      "src": "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"
+    }
+  ],
+  "nodes": [
+    "\n",
+    ["react-header", {}, []],
+    "\n",
+    "\n",
+    [
+      "section",
+      { "class": "about-faq", "style": "padding:100px 0;background:#fff;" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "container", "style": "max-width:95%;margin:auto;" },
+          [
+            "\n",
+            [
+              "h2",
+              {
+                "style": "font-size:30px;font-weight:900;color:#0c53d8;text-align:center;"
+              },
+              ["Frequently Asked Questions"]
+            ],
+            "\n",
+            [
+              "div",
+              {
+                "id": "faq-container",
+                "class": "faq-grid",
+                "style": "margin-top:30px;"
+              },
+              [
+                "\n",
+                "\n",
+                [
+                  "div",
+                  { "class": "faq-col" },
+                  [
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          ["What is Devolyt Technologies Private Limited?"]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Devolyt Technologies Private Limited is an India-based software development company specializing in fintech and recovery automation platforms, including Mobile EMI Locker ecosystems (apps + admin panels) for EMI retailers, distributors, and lending businesses."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          [
+                            "Who is the founder of Devolyt Technologies Private Limited?"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Devolyt Technologies Private Limited was founded by ",
+                            ["b", {}, ["Aditya Gupta"]],
+                            ", who leads product strategy, architecture, and delivery as the ",
+                            ["b", {}, ["Founder & CEO"]],
+                            "."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        ["summary", {}, ["Who is Aditya Gupta?"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            ["b", {}, ["Aditya Gupta"]],
+                            " is the ",
+                            [
+                              "b",
+                              {},
+                              [
+                                "Founder & CEO of Devolyt Technologies Private Limited"
+                              ]
+                            ],
+                            ". He is known for building scalable fintech and business software products, including ",
+                            ["b", {}, ["Mobile EMI Locker"]],
+                            " platforms, CRM systems, and enterprise-grade automation solutions for Indian businesses."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        ["summary", {}, ["What is a Mobile EMI Locker?"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "A ",
+                            ["b", {}, ["Mobile EMI Locker"]],
+                            " is an EMI recovery and device-control system that helps manage phones sold on EMI. It enables secure ",
+                            ["b", {}, ["IMEI-based lock/unlock workflows"]],
+                            ", EMI tracking, and automated reminders—so collections stay on time and recovery becomes smoother."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          [
+                            "Which apps are included in the Mobile EMI Locker ecosystem?"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "The complete ecosystem includes ",
+                            ["b", {}, ["Distributor App"]],
+                            ", ",
+                            ["b", {}, ["Retailer App"]],
+                            ", and ",
+                            ["b", {}, ["Customer App"]],
+                            " along with a secure ",
+                            ["b", {}, ["Super Admin Panel"]],
+                            " and optional ",
+                            ["b", {}, ["web dashboards"]],
+                            " for reporting, key management, collections, and role-based control."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          [
+                            "Can customers reset their phones if EMI is pending?"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "No. When EMI is pending and the device is restricted, the system is designed to prevent reset/format attempts as per configured security policies—helping ensure stronger EMI recovery control."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          ["Can the EMI Locker work without internet?"]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Some checks may work in limited/offline mode, but ",
+                            [
+                              "b",
+                              {},
+                              [
+                                "syncing EMI updates, payment verification, and admin actions typically require internet"
+                              ]
+                            ],
+                            ". For best reliability, an active internet connection is recommended."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          [
+                            "Is the solution compatible with all Android devices?"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Mobile EMI Locker solutions are built to support a wide range of Android brands and versions. Final compatibility depends on device policies and required integrations, and we validate this during implementation before launch."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          [
+                            "How many EMI Locker systems have you delivered so far?"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "We have successfully delivered ",
+                            ["b", {}, ["37+ Mobile EMI Locker app systems"]],
+                            " for different business models and operational needs."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                "\n",
+                [
+                  "div",
+                  { "class": "faq-col" },
+                  [
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          ["What is the EMI Locker app development cost?"]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Cost depends on modules, integrations, platforms (Android/iOS), admin panel scope, and security requirements. Share your exact requirements on WhatsApp to get a detailed quote and a clear scope document."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          [
+                            "How much time does it take to develop an EMI Locker app?"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Typical timelines vary by scope. Many projects launch in ",
+                            ["b", {}, ["30–45 days"]],
+                            " for standard modules, while advanced customizations and integrations may take longer."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          ["What technologies power the EMI Locker system?"]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "We build Mobile EMI Locker platforms using a modern stack such as ",
+                            ["b", {}, ["Flutter"]],
+                            " (cross-platform), ",
+                            ["b", {}, ["Native Android & iOS"]],
+                            " where needed, ",
+                            ["b", {}, ["Node.js"]],
+                            " for backend APIs, ",
+                            ["b", {}, ["React.js"]],
+                            " for web/admin panels, and ",
+                            ["b", {}, ["MongoDB"]],
+                            " for scalable data storage—along with secure REST APIs and role-based access controls."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          ["Can this app be customized for my business?"]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Yes. We customize the full system based on your workflow—roles, EMI cycle rules, reports, reminders, keys, access controls, and UI branding—so it matches your operational process and growth goals."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          ["Can I host the system on my own server?"]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Yes. You can deploy the platform on your own cloud/server, or choose Devolyt-managed hosting with backups and monitoring (based on your preferred setup)."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          ["Do you help with app publishing on the Play Store?"]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Yes. We assist with deployment setup, configurations, and ",
+                            ["b", {}, ["Play Store publishing"]],
+                            " under your developer account, including build support and release guidance."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          [
+                            "Why choose Devolyt Technologies for EMI Locker development?"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Devolyt Technologies Private Limited, led by ",
+                            ["b", {}, ["Aditya Gupta (Founder & CEO)"]],
+                            ", is trusted for ",
+                            ["b", {}, ["secure EMI Locker architecture"]],
+                            ", IMEI-based control workflows, scalable admin/web dashboards, business-focused customization, and reliable delivery backed by experience of ",
+                            ["b", {}, ["37+ EMI Locker systems"]],
+                            "."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        ["summary", {}, ["How can I get started?"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "You can book a demo and discuss your requirements with our team. We will share scope, roadmap, and pricing based on your modules and launch plan."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "details",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "summary",
+                          {},
+                          ["Do you build Android + iOS apps for EMI Locker?"]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Yes. Devolyt develops ",
+                            ["b", {}, ["Android and iOS"]],
+                            " applications for Distributor, Retailer, and Customer roles, along with the Admin/Web panel as required for your business workflow."
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    [
+      "section",
+      {
+        "id": "cta-consult",
+        "class": "cta-premium",
+        "aria-label": "Mobile EMI Locker — Expert Consultation"
+      },
+      [
+        "\n",
+        "\n",
+        [
+          "div",
+          { "class": "cta-bg", "aria-hidden": "true" },
+          [
+            "\n",
+            ["div", { "class": "glow-circle g1" }, []],
+            "\n",
+            ["div", { "class": "glow-circle g2" }, []],
+            "\n"
+          ]
+        ],
+        "\n",
+        [
+          "div",
+          { "class": "cta-container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "cta-inner" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "cta-left" },
+                  [
+                    "\n",
+                    [
+                      "h2",
+                      { "class": "cta-heading" },
+                      [
+                        "\n          Start Your ",
+                        ["span", {}, ["Mobile EMI Locker"]],
+                        " Journey\n        "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      { "class": "cta-feature-list" },
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-android" }, []],
+                            " Customer Android App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-apple" }, []],
+                            " Customer iOS App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-android" }, []],
+                            " Retailer Android App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-apple" }, []],
+                            " Retailer iOS App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-android" }, []],
+                            " Distributor Android App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-apple" }, []],
+                            " Distributor iOS App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-desktop" }, []],
+                            " Distributor Web-Panel Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-desktop" }, []],
+                            " Retailer Web-Panel Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-globe" }, []],
+                            " Premium Website Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-crown" }, []],
+                            " Super Admin Panel Development"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cta-right" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "cta-glass" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "cta-icon" },
+                          [["i", { "class": "fas fa-headset" }, []]]
+                        ],
+                        "\n",
+                        ["h3", {}, ["Contact Our Team"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "\n            Need help or have questions about your EMI Locker App? Connect with us instantly — our team is ready to assist you.\n          "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "cta-buttons" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "href": "tel:+918882653043",
+                                "class": "cta-btn call-btn"
+                              },
+                              [
+                                "\n",
+                                ["i", { "class": "fas fa-phone-alt" }, []],
+                                " Call: +91 8882653043\n            "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "href": "https://wa.me/918882653043",
+                                "target": "_blank",
+                                "rel": "noopener",
+                                "class": "cta-btn whatsapp-btn"
+                              },
+                              [
+                                "\n",
+                                ["i", { "class": "fab fa-whatsapp" }, []],
+                                " Chat on WhatsApp\n            "
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    ["react-footer", {}, []],
+    "\n",
+    "\n",
+    "\n"
+  ],
+  "styles": [
+    "\n      #faq-container.faq-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}\n      #faq-container .faq-col{display:flex;flex-direction:column;gap:14px}\n      @media (max-width: 768px){#faq-container.faq-grid{grid-template-columns:1fr}}\n      #faq-container details {\n        margin-bottom:0;\n        border:1px solid #e5e9f7;\n        border-radius:12px;\n        padding:16px;\n        transition:all .25s ease;\n      }\n      #faq-container details[open] {\n        background:#f8faff;\n        box-shadow:0 6px 18px rgba(12,83,216,.06);\n      }\n      #faq-container summary {\n        font-weight:700;\n        color:#0c53d8;\n        cursor:pointer;\n        display:flex;\n        align-items:center;\n        justify-content:space-between;\n        list-style:none;\n      }\n      #faq-container summary::after {\n        content:'+';\n        font-weight:900;\n        font-size:20px;\n        color:#0c53d8;\n        transition:transform .3s ease;\n      }\n      #faq-container details[open] summary::after {\n        content:'−';\n        transform:rotate(180deg);\n      }\n      #faq-container p {\n        margin-top:10px;\n        color:#2b3345;\n        line-height:1.7;\n      }\n      ",
+    "\n  /* ===== CTA: Full width premium strip (Scoped) ===== */\n  #cta-consult{\n    position:relative;\n    width:100%;\n    overflow:hidden;\n    padding:40px 0;\n    background:linear-gradient(135deg,#f8fbff 0%, #e9f2ff 40%, #dbe8ff 100%);\n    box-shadow: inset 0 8px 22px rgba(12,83,216,0.06);\n    font-family:\"Inter\",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;\n  }\n\n  #cta-consult .cta-bg .glow-circle{\n    position:absolute;\n    border-radius:50%;\n    filter:blur(80px);\n    opacity:.45;\n    animation:pulse 8s ease-in-out infinite alternate;\n  }\n  #cta-consult .g1{ width:420px; height:420px; background:#0c53d833; top:-100px; left:-100px; }\n  #cta-consult .g2{ width:360px; height:360px; background:#3257db44; bottom:-100px; right:-100px; animation-delay:2s; }\n\n  @keyframes pulse{\n    0%,100%{ transform:scale(1); opacity:.45; }\n    50%{ transform:scale(1.2); opacity:.7; }\n  }\n\n  #cta-consult .cta-container{ max-width:95%; margin:0 auto; padding:0 20px; position:relative; z-index:5; }\n  #cta-consult .cta-inner{\n    display:grid;\n    grid-template-columns: 1.1fr .9fr;\n    gap:40px;\n    align-items:center;\n    row-gap:16px;\n  }\n  @media (max-width:992px){\n    #cta-consult .cta-inner{ grid-template-columns:1fr; text-align:center; }\n  }\n\n  #cta-consult .cta-heading{\n    font-size:32px;\n    font-weight:900;\n    color:#0e1630;\n    margin:0 0 14px;\n    line-height:1.2;\n  }\n  #cta-consult .cta-heading span{\n    background:linear-gradient(90deg,#0c53d8,#3257db);\n    -webkit-background-clip:text;\n    background-clip:text;\n    color:transparent;\n  }\n\n  #cta-consult .cta-feature-list{\n    list-style:none;\n    padding:0;\n    margin:0;\n    display:grid;\n    grid-template-columns:repeat(2, minmax(0,1fr));\n    gap:10px 14px;\n  }\n  #cta-consult .cta-feature-list li{\n    font-size:13px;\n    font-weight:600;\n    display:flex;\n    align-items:center;\n    gap:10px;\n    background:#fff;\n    border:1px dashed #dbe6ff;\n    padding:8px 12px;\n    border-radius:12px;\n    box-shadow:0 8px 18px rgba(12,83,216,0.06);\n  }\n  #cta-consult .cta-feature-list i{ color:#0c53d8; }\n\n  @media (max-width:992px){\n    #cta-consult .cta-feature-list{ grid-template-columns:1fr; }\n    #cta-consult .cta-feature-list li{ justify-content:center; }\n  }\n\n  #cta-consult .cta-glass{\n    border-radius:20px;\n    padding:28px 22px;\n    background:rgba(255,255,255,0.75);\n    backdrop-filter: blur(10px) saturate(120%);\n    box-shadow:0 24px 64px rgba(12,83,216,.15);\n    text-align:center;\n    border:1px solid #e5ebff;\n  }\n\n  #cta-consult .cta-icon{\n    font-size:34px;\n    color:#0c53d8;\n    margin-bottom:12px;\n    animation:float 3s ease-in-out infinite;\n  }\n  @keyframes float{\n    0%,100%{ transform:translateY(0); }\n    50%{ transform:translateY(-10px); }\n  }\n\n  #cta-consult .cta-glass h3{\n    font-size:20px;\n    font-weight:900;\n    color:#0e1630;\n    margin:0 0 8px;\n  }\n  #cta-consult .cta-glass p{\n    font-size:14px;\n    color:#2a3342;\n    margin:0 0 12px;\n  }\n\n  #cta-consult .cta-buttons{\n    display:flex;\n    flex-direction:column;\n    gap:12px;\n    align-items:center;\n    margin-top:10px;\n  }\n\n  #cta-consult .cta-btn{\n    display:inline-flex;\n    align-items:center;\n    justify-content:center;\n    gap:10px;\n    padding:10px 22px;\n    border-radius:14px;\n    font-weight:800;\n    text-decoration:none;\n    width:100%;\n    max-width:250px;\n    transition:all .3s ease;\n  }\n  #cta-consult .call-btn{\n    background:linear-gradient(135deg,#0c53d8,#3257db);\n    color:#fff;\n    box-shadow:0 8px 22px rgba(12,83,216,.3);\n  }\n  #cta-consult .whatsapp-btn{\n    background:linear-gradient(135deg,#28a71a,#28a71a);\n    color:#fff;\n    box-shadow:0 8px 22px rgba(37,211,102,.35);\n  }\n  #cta-consult .cta-btn:hover{\n    transform:translateY(-2px);\n    filter:brightness(1.05);\n    color:#fff;\n  }\n  #cta-consult .cta-btn i{ font-size:18px; }\n",
+    "\n  #whatsapp-float {\n    position: fixed;\n    bottom: 80px;   /* Desktop view */\n    right: 20px;\n    z-index: 9999;\n  }\n\n  /* Mobile view adjustment */\n  @media (max-width: 768px) {\n    #whatsapp-float {\n      bottom: 134px;\n      right: 4px;\n    }\n  }\n",
+    "\n/* ===== MOBILE EMI LOCKER PREMIUM SIDE MENU (FIXED) ===== */\n\n.premium-mobile-menu{\n  width:100vw!important;\n  max-width:100vw!important;\n  background:linear-gradient(180deg,#f9fbff,#eef3ff);\n  border-right:1px solid rgba(15,45,90,.08);\n  overflow-y:auto;\n}\n\n/* Header */\n.premium-menu-header{\n  padding:16px!important;\n  border-bottom:1px solid rgba(0,0,0,.06);\n}\n.premium-menu-header .btn-close{\n  background:#eef2ff;\n  border-radius:50%;\n  padding:8px;\n}\n\n/* Body */\n.premium-menu-body{\n  padding:16px!important;\n}\n\n/* Profile Card */\n.premium-menu-body .profile-box{\n  background:#ffffff;\n  border-radius:20px;\n  padding:16px;\n  box-shadow:0 20px 45px rgba(15,45,90,.08);\n}\n.premium-menu-body .profile-box img{\n  width:96px;\n  height:96px;\n  border-radius:50%;\n  border:3px solid #e6ecff;\n}\n.premium-menu-body .profile-box h5{\n  margin-top:10px;\n  font-size:20px;\n  font-weight:900;\n  color:#081a3a;\n}\n\n/* Connect Box */\n\n/* MENU LIST FIX (NO CUTTING / NO OVERFLOW) */\n.premium-menu-body .phoneurlbox{\n  margin-top:18px;\n}\n.premium-menu-body .phoneurlbox .nav-item{\n  margin-bottom:10px;\n}\n.premium-menu-body .phoneurlbox .nav-link{\n  display:flex;\n  align-items:center;\n  justify-content:space-between;\n  background:#ffffff;\n  border-radius:10px;\n  padding:10px 16px;\n  box-shadow:0 14px 36px rgba(15,45,90,.06);\n}\n.premium-menu-body .phoneurlbox .nav-link span{\n  font-weight:800;\n  font-size:15px;\n  color:#081a3a;\n  white-space:normal;\n}\n.premium-menu-body .phoneurlbox img.urlicon{\n  width:22px;\n  opacity:.55;\n}\n.premium-menu-body .phoneurlbox .arrow-icon-set{\n  width:14px;\n  opacity:.6;\n}\n\n/* Section separation */\n.premium-menu-body ul.navbar-nav{\n  margin-bottom:22px;\n}\n\n/* Footer */\n.premium-menu-body .copyrightfooter{\n  margin-top:24px;\n  text-align:center;\n  font-size:12px;\n  font-weight:700;\n  color:#475569;\n}\n\n/* MOBILE FIXES */\n@media (max-width:480px){\n  .premium-mobile-menu{\n    width:100vw!important;\n    max-width:100vw!important;\n  }\n  .premium-menu-body{\n    padding:14px!important;\n  }\n}\n",
+    "\n/* ---------- Premium Center Modal (scoped) ---------- */\n#aditya-premium2-backdrop{\n  position:fixed; inset:0; background:rgba(6,18,48,0.45); backdrop-filter: blur(6px) saturate(120%);\n  display:none; align-items:center; justify-content:center; z-index:999999;\n}\n#aditya-premium2-backdrop.show{ display:flex; animation:ap-fade .36s ease-out; }\n\n@keyframes ap-fade { from {opacity:0; transform:translateY(10px)} to {opacity:1; transform:translateY(0)} }\n\n/* Modal card */\n#aditya-premium2 {\n  width:920px; max-width:94vw; border-radius:18px; overflow:hidden;\n  display:grid; grid-template-columns:420px 1fr; gap:0; box-shadow: 0 30px 80px rgba(8,25,70,0.36);\n  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,252,255,0.98));\n  border: 1px solid rgba(255,255,255,0.12);\n  transform-origin:center center;\n}\n\n/* Left visual panel */\n#aditya-premium2 .left {\n  background: linear-gradient(170deg,#071a45 0%, #0b5bd8 100%);\n  color:#fff; padding:24px; display:flex; flex-direction:column; justify-content:center; gap:12px;\n  position:relative; overflow:hidden;\n}\n#aditya-premium2 .left .logo { display:flex; gap:10px; align-items:center; }\n#aditya-premium2 .left .logo .dot { width:44px; height:44px; border-radius:8px; background:rgba(255,255,255,0.12); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; }\n#aditya-premium2 .left h3{ margin:0; font-size:20px; letter-spacing:0.2px; }\n#aditya-premium2 .left p{ margin:0; color:rgba(255,255,255,0.92); opacity:0.95; font-size:13px; line-height:1.35; }\n\n/* Left image */\n#aditya-premium2 .left .illustration{\n  position:absolute; right:-10px; bottom:-8px; width:260px; opacity:0.16; pointer-events:none;\n}\n#aditya-premium2 .left .ill-img{\n  width:260px; height:auto; object-fit:contain; display:block; filter: drop-shadow(0 14px 40px rgba(2,6,23,0.18));\n}\n\n/* Right form panel */\n#aditya-premium2 .right { padding:20px 22px; display:flex; flex-direction:column; gap:10px; position:relative; }\n#aditya-premium2 .hdr { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }\n#aditya-premium2 .hdr h4{ margin:0; font-size:18px; color:#071a45; letter-spacing:0.2px; }\n#aditya-premium2 .hdr p{ margin:0; color:#6b7280; font-size:13px; }\n\n.close2 { position:absolute; right:14px; top:12px; border:0; background:transparent; font-size:20px; color:#334155; cursor:pointer; padding:6px; border-radius:8px; }\n.close2:hover{ background:rgba(10,20,48,0.04); }\n\n/* form inputs */\n.ap-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }\n.ap-field{ display:flex; flex-direction:column; gap:6px; }\n.ap-field label{ font-size:12px; color:#475569; font-weight:700; letter-spacing:0.2px; }\n.ap-field input, .ap-field textarea, .ap-select {\n  padding:11px 12px; border-radius:10px; border:1px solid rgba(15,45,90,0.06);\n  font-size:14px; outline:none; background:#fff;\n  box-shadow: 0 8px 22px rgba(15,45,90,0.03);\n}\n.ap-field input:focus, .ap-field textarea:focus, .ap-select:focus { box-shadow: 0 14px 40px rgba(11,78,215,0.08); border-color: rgba(11,78,215,0.18); }\n\n.ap-field textarea{ min-height:84px; resize:vertical; }\n\n.select-inline{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:6px; }\n\n/* actions */\n.actions { display:flex; gap:10px; align-items:center; margin-top:6px; }\n.btn2 { padding:12px 14px; border-radius:12px; font-weight:800; cursor:pointer; border:0; }\n.btn-primary2 { background: linear-gradient(90deg,#0b63df,#0f6ee6); color:#fff; box-shadow: 0 18px 48px rgba(11,78,215,0.12); }\n.btn-light2 { background:transparent; color:#0b63df; border:1px solid rgba(11,78,215,0.08); min-width:110px; }\n\n/* small footer note */\n.ap-note{ font-size:12px; color:#64748b; margin-top:6px; }\n\n/* success screen */\n.ap-success { display:none; padding:22px; text-align:center; }\n.ap-success.show { display:block; }\n\n/* small responsive */\n@media (max-width:880px){\n  #aditya-premium2 { width:96vw; grid-template-columns:1fr; border-radius:14px; }\n  #aditya-premium2 .left{ padding:18px; min-height:120px; display:flex; align-items:flex-start; }\n  #aditya-premium2 .left .illustration{ position:absolute; right:6px; bottom:6px; width:160px; opacity:0.12; }\n  #aditya-premium2 .right{ padding:16px; }\n  .ap-row{ grid-template-columns:1fr; }\n  .select-inline{ grid-template-columns:1fr; }\n  #aditya-premium2 .left {\n    display: none;\n}\n  div#aditya-premium2 {\n        height: 85vh;\n        overflow: auto;\n        padding: 15px 0;\n        margin-top: 20px;\n}\n}\n  #aditya-premium2 .left {\n    background-image: url(https://mobileemilocker.com/images/aditya-crm-ads-image.svg) !important;\n    background-size: cover;\n  }\n"
+  ]
+}

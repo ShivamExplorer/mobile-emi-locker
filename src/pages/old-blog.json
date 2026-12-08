@@ -1,0 +1,935 @@
+{
+  "title": "Mobile EMI Locker App Development — Distributor, Retailer, Customer Apps & Super Admin | Devolyt",
+  "links": [
+    {
+      "rel": "canonical",
+      "href": "https://mobileemilocker.com/app-development"
+    },
+    {
+      "href": "/Mobile-EMI-Locker.svg",
+      "rel": "icon",
+      "type": "image/svg+xml"
+    },
+    {
+      "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css",
+      "rel": "stylesheet"
+    },
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap",
+      "rel": "stylesheet"
+    },
+    { "href": "/css/bootstrap.min.css", "rel": "stylesheet" },
+    { "href": "/css/plugin.min.css", "rel": "stylesheet" },
+    { "href": "/css/style.css?v=1", "rel": "stylesheet" },
+    { "href": "/css/responsive.css", "rel": "stylesheet" },
+    { "href": "/css/darkmode.css", "rel": "stylesheet" }
+  ],
+  "meta": [
+    { "charset": "utf-8" },
+    {
+      "name": "description",
+      "content": "Build a complete Mobile EMI Locker system: Distributor App, Retailer App, Customer App, Web Panels, Super Admin & Premium Website. Simple language, real benefits, 1-year support & hosting."
+    },
+    {
+      "name": "keywords",
+      "content": "Mobile EMI Locker app development, Distributor app, Retailer app, Customer app, Super Admin panel, EMI lock system, phone EMI control, Devolyt Technologies, Aditya Gupta"
+    },
+    { "name": "author", "content": "Devolyt Technologies Private Limited" },
+    { "name": "viewport", "content": "width=device-width, initial-scale=1.0" },
+    { "http-equiv": "X-UA-Compatible", "content": "IE=edge" },
+    { "name": "theme-color", "content": "#0c53d8" },
+    {
+      "property": "og:title",
+      "content": "Mobile EMI Locker App Development — Devolyt Technologies"
+    },
+    {
+      "property": "og:description",
+      "content": "Distributor, Retailer, Customer Apps + Super Admin & Web Panels. Fast go-live, simple to use, secure EMI control."
+    },
+    { "property": "og:type", "content": "website" },
+    {
+      "property": "og:url",
+      "content": "https://mobileemilocker.com/app-development"
+    },
+    {
+      "property": "og:image",
+      "content": "https://mobileemilocker.com/Mobile-EMI-Locker.svg"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Mobile EMI Locker — Devolyt Technologies"
+    },
+    { "name": "twitter:card", "content": "summary_large_image" },
+    {
+      "name": "twitter:title",
+      "content": "Mobile EMI Locker App Development — Devolyt"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Full EMI Locker suite: Apps + Panels + Website + Support."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://mobileemilocker.com/Mobile-EMI-Locker.svg"
+    }
+  ],
+  "scripts": [
+    {
+      "schema": "\n  {\n    \"@context\":\"https://schema.org\",\n    \"@type\":\"Blog\",\n    \"name\":\"Aditya CRM Blog\",\n    \"url\":\"https://adityacrm.com/blog\",\n    \"publisher\":{\"@type\":\"Organization\",\"name\":\"Aditya CRM\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://adityacrm.com/images/aditya-crm-logo.png\"}},\n    \"inLanguage\":\"en-IN\",\n    \"description\":\"Insights on CRM, sales automation, WhatsApp funnels, and SaaS growth.\",\n    \"blogPost\": [\n      {\"@type\":\"BlogPosting\",\"headline\":\"WhatsApp CRM: From Lead to Paid in 24 Hours\",\"datePublished\":\"2025-08-21\",\"author\":{\"@type\":\"Person\",\"name\":\"Aditya Gupta\"}},\n      {\"@type\":\"BlogPosting\",\"headline\":\"How to Clean Your CRM Data Without Breaking Sales\",\"datePublished\":\"2025-07-02\",\"author\":{\"@type\":\"Person\",\"name\":\"Aditya Gupta\"}},\n      {\"@type\":\"BlogPosting\",\"headline\":\"Sales Playbooks for Indian SMEs: The 5-Stage Pipeline\",\"datePublished\":\"2025-06-11\",\"author\":{\"@type\":\"Person\",\"name\":\"Aditya Gupta\"}}\n    ]\n  }\n  "
+    },
+    {
+      "schema": "\n  {\n    \"@context\":\"https://schema.org\",\n    \"@type\":\"Service\",\n    \"name\":\"Mobile EMI Locker App Development\",\n    \"provider\":{\n      \"@type\":\"Organization\",\n      \"name\":\"Devolyt Technologies Private Limited\",\n      \"brand\":\"Mobile EMI Locker\",\n      \"founder\":{\n        \"@type\":\"Person\",\n        \"name\":\"Aditya Gupta\",\n        \"jobTitle\":\"Founder & CEO\"\n      }\n    },\n    \"areaServed\":\"IN\",\n    \"description\":\"Complete EMI Locker suite: Distributor, Retailer, Customer apps; Web Panels; Super Admin; Website; 1-year hosting & support.\"\n  }\n  "
+    },
+    {
+      "schema": "\n  {\n    \"@context\":\"https://schema.org\",\n    \"@type\":\"FAQPage\",\n    \"mainEntity\":[\n      {\"@type\":\"Question\",\"name\":\"Is it easy for staff to use?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Simple screens and clear buttons. We also provide training videos.\"}},\n      {\"@type\":\"Question\",\"name\":\"How fast can we go live?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Typical go-live is 30–90 days depending on features.\"}},\n      {\"@type\":\"Question\",\"name\":\"Do you give 1-year support?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, 1-year hosting, support and maintenance are included in plans.\"}},\n      {\"@type\":\"Question\",\"name\":\"Can the customer reset the phone?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Hard/soft lock with IMEI binding prevents misuse until EMI is closed.\"}},\n      {\"@type\":\"Question\",\"name\":\"Can we add custom features?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, we can customize modules as per your business flow.\"}}\n    ]\n  }\n  "
+    },
+    {
+      "code": "\n  // Minimal slider (autoplay + dots + swipe)\n  (function(){\n    const root = document.getElementById('heroSlides');\n    if(!root) return;\n    const slides = Array.from(root.querySelectorAll('.slide'));\n    const dotsWrap = document.getElementById('heroDots');\n    if(!dotsWrap) return;\n    let idx = 0, timer;\n\n    // dots\n    slides.forEach((_,i)=>{\n      const d=document.createElement('div');\n      d.className='dot'+(i===0?' active':'');\n      d.dataset.i=i;\n      dotsWrap.appendChild(d);\n    });\n    const dots = Array.from(dotsWrap.children);\n\n    function show(i){\n      slides[idx].classList.remove('active'); dots[idx].classList.remove('active');\n      idx = (i+slides.length)%slides.length;\n      slides[idx].classList.add('active'); dots[idx].classList.add('active');\n    }\n    function auto(){ timer = setInterval(()=>show(idx+1), 4500); }\n    function stop(){ clearInterval(timer); }\n\n    dotsWrap.addEventListener('click', e=>{\n      const d=e.target.closest('.dot'); if(!d) return;\n      stop(); show(+d.dataset.i); auto();\n    });\n\n    // swipe\n    let startX=0, dx=0;\n    root.addEventListener('touchstart', e=>{ startX = e.touches[0].clientX; stop(); }, {passive:true});\n    root.addEventListener('touchmove', e=>{ dx = e.touches[0].clientX - startX; }, {passive:true});\n    root.addEventListener('touchend', ()=>{ if(Math.abs(dx)>40){ show(idx + (dx<0?1:-1)); } auto(); dx=0; });\n\n    auto();\n  })();\n\n  // FAQ accordion (default closed)\n  (function(){\n    const grid = document.getElementById('faqGrid');\n    if(!grid) return;\n    grid.addEventListener('click', (e)=>{\n      const btn = e.target.closest('.faq-q'); if(!btn) return;\n      const item = btn.closest('.faq-item');\n      const panel = item.querySelector('.faq-a');\n      const open = item.classList.contains('open');\n\n      // close any open\n      grid.querySelectorAll('.faq-item.open').forEach(it=>{\n        if(it!==item){\n          const p=it.querySelector('.faq-a'); p.style.height=p.scrollHeight+'px';\n          requestAnimationFrame(()=> p.style.height='0px'); it.classList.remove('open');\n        }\n      });\n\n      if(open){\n        panel.style.height = panel.scrollHeight+'px';\n        requestAnimationFrame(()=> panel.style.height='0px');\n        item.classList.remove('open');\n      }else{\n        panel.style.height='0px';\n        item.classList.add('open');\n        requestAnimationFrame(()=> panel.style.height=panel.scrollHeight+'px');\n        panel.addEventListener('transitionend', ()=>{ if(item.classList.contains('open')) panel.style.height='auto'; }, {once:true});\n      }\n    });\n  })();\n"
+    },
+    {
+      "src": "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"
+    }
+  ],
+  "nodes": [
+    "\n",
+    ["react-header", {}, []],
+    "\n",
+    "\n",
+    [
+      "header",
+      { "class": "hero mel-hero" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "container" },
+          [
+            "\n",
+            ["div", { "class": "blob", "aria-hidden": "true" }, []],
+            "\n",
+            ["div", { "class": "blob2", "aria-hidden": "true" }, []],
+            "\n",
+            [
+              "div",
+              { "class": "mel-hero-content text-center" },
+              [
+                "\n",
+                [
+                  "h1",
+                  { "class": "mel-hero-title" },
+                  [
+                    "\n",
+                    [
+                      "span",
+                      { "class": "gradient-text" },
+                      ["Mobile EMI Locker"]
+                    ],
+                    " Blog\n      "
+                  ]
+                ],
+                "\n",
+                [
+                  "p",
+                  { "class": "mel-hero-sub" },
+                  [
+                    "\n        Discover insights on ",
+                    [
+                      "strong",
+                      {},
+                      [
+                        "app development, EMI control systems, fintech automation,"
+                      ]
+                    ],
+                    " and\n        ",
+                    ["strong", {}, ["scalable SaaS"]],
+                    " — built and tested by the ",
+                    ["b", {}, ["Devolyt"]],
+                    " team.\n      "
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cta-row" },
+                  [
+                    "\n",
+                    [
+                      "a",
+                      { "href": "#grid", "class": "cta-pill cta-plan" },
+                      [
+                        ["i", { "class": "fas fa-book-open" }, []],
+                        " Explore Articles"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "a",
+                      {
+                        "href": "tel:+918882653043",
+                        "class": "cta-pill cta-call"
+                      },
+                      [["i", { "class": "fas fa-phone" }, []], " Call Us"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "mel-hero-media" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "phone-grid" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "phone" },
+                      [
+                        ["div", { "class": "bar b1" }, []],
+                        ["div", { "class": "bar b2" }, []]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "phone" },
+                      [
+                        ["div", { "class": "bar b1" }, []],
+                        ["div", { "class": "bar b2" }, []],
+                        ["div", { "class": "bar b3" }, []]
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "phone" },
+                      [
+                        ["div", { "class": "bar b1" }, []],
+                        ["div", { "class": "bar b2" }, []],
+                        ["div", { "class": "bar b3" }, []],
+                        ["div", { "class": "bar b4" }, []]
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    [
+      "section",
+      { "class": "main" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "layout" },
+              [
+                "\n",
+                [
+                  "main",
+                  { "id": "blog-list", "aria-live": "polite" },
+                  [
+                    "\n",
+                    [
+                      "section",
+                      { "class": "grid", "id": "grid" },
+                      [
+                        "\n",
+                        "\n",
+                        [
+                          "article",
+                          {
+                            "class": "card reveal",
+                            "data-tags": "whatsapp sales crm",
+                            "data-cat": "whatsapp"
+                          },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "thumb" },
+                              [
+                                "\n",
+                                ["span", { "class": "badge" }, ["WhatsApp"]],
+                                "\n",
+                                [
+                                  "img",
+                                  {
+                                    "src": "https://images.unsplash.com/photo-1516321165247-4aa89a48be28?q=80&w=1400&auto=format&fit=crop",
+                                    "alt": "Phone showing WhatsApp chat automations",
+                                    "loading": "lazy"
+                                  },
+                                  []
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "content" },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "meta" },
+                                  [
+                                    ["span", {}, ["Aug 21, 2025"]],
+                                    ["span", { "class": "dot" }, []],
+                                    ["span", {}, ["8 min read"]]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "h2",
+                                  { "class": "post-title" },
+                                  [
+                                    "WhatsApp CRM: From Lead to Paid in 24 Hours"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "p",
+                                  { "class": "excerpt" },
+                                  [
+                                    "A 6-step workflow Aditya Gupta uses to turn inbound WhatsApp leads into confirmed payments with Aditya CRM templates, reminders, and UPI links."
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "card-footer" },
+                                  [
+                                    "\n",
+                                    [
+                                      "a",
+                                      {
+                                        "class": "read",
+                                        "href": "#",
+                                        "aria-label": "Read WhatsApp CRM article"
+                                      },
+                                      [
+                                        "Read More\n                    ",
+                                        [
+                                          "svg",
+                                          {
+                                            "width": "16",
+                                            "height": "16",
+                                            "viewbox": "0 0 24 24",
+                                            "fill": "none",
+                                            "aria-hidden": "true"
+                                          },
+                                          [
+                                            [
+                                              "path",
+                                              {
+                                                "d": "M5 12h14M13 5l7 7-7 7",
+                                                "stroke": "#cfe0ff",
+                                                "stroke-width": "2",
+                                                "stroke-linecap": "round",
+                                                "stroke-linejoin": "round"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        "\n",
+                        [
+                          "article",
+                          {
+                            "class": "card reveal",
+                            "data-tags": "data hygiene cleaning duplicates",
+                            "data-cat": "data"
+                          },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "thumb" },
+                              [
+                                "\n",
+                                ["span", { "class": "badge" }, ["Data"]],
+                                "\n",
+                                [
+                                  "img",
+                                  {
+                                    "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop",
+                                    "alt": "Clean spreadsheet and graphs",
+                                    "loading": "lazy"
+                                  },
+                                  []
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "content" },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "meta" },
+                                  [
+                                    ["span", {}, ["Jul 2, 2025"]],
+                                    ["span", { "class": "dot" }, []],
+                                    ["span", {}, ["7 min read"]]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "h2",
+                                  { "class": "post-title" },
+                                  [
+                                    "How to Clean Your CRM Data Without Breaking Sales"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "p",
+                                  { "class": "excerpt" },
+                                  [
+                                    "De-dup rules, field-level validation, and safe merge strategies you can deploy in Aditya CRM to improve reporting without slowing reps."
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "card-footer" },
+                                  [
+                                    "\n",
+                                    [
+                                      "a",
+                                      { "class": "read", "href": "#" },
+                                      [
+                                        "Read More\n                    ",
+                                        [
+                                          "svg",
+                                          {
+                                            "width": "16",
+                                            "height": "16",
+                                            "viewbox": "0 0 24 24",
+                                            "fill": "none"
+                                          },
+                                          [
+                                            [
+                                              "path",
+                                              {
+                                                "d": "M5 12h14M13 5l7 7-7 7",
+                                                "stroke": "#cfe0ff",
+                                                "stroke-width": "2"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        "\n",
+                        [
+                          "article",
+                          {
+                            "class": "card reveal",
+                            "data-tags": "sales pipeline playbook india sme",
+                            "data-cat": "sales"
+                          },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "thumb" },
+                              [
+                                "\n",
+                                ["span", { "class": "badge" }, ["Sales"]],
+                                "\n",
+                                [
+                                  "img",
+                                  {
+                                    "src": "https://images.unsplash.com/photo-1542744173-05336fcc7ad4?q=80&w=1400&auto=format&fit=crop",
+                                    "alt": "Team discussing a sales pipeline on a whiteboard",
+                                    "loading": "lazy"
+                                  },
+                                  []
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "content" },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "meta" },
+                                  [
+                                    ["span", {}, ["Jun 11, 2025"]],
+                                    ["span", { "class": "dot" }, []],
+                                    ["span", {}, ["9 min read"]]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "h2",
+                                  { "class": "post-title" },
+                                  [
+                                    "Sales Playbooks for Indian SMEs: The 5-Stage Pipeline"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "p",
+                                  { "class": "excerpt" },
+                                  [
+                                    "Discovery to Won: the exact fields, SLA timers, and automation rules we preset for fast-moving Indian teams in Aditya CRM."
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "card-footer" },
+                                  [
+                                    "\n",
+                                    [
+                                      "a",
+                                      { "class": "read", "href": "#" },
+                                      [
+                                        "Read More\n                    ",
+                                        [
+                                          "svg",
+                                          {
+                                            "width": "16",
+                                            "height": "16",
+                                            "viewbox": "0 0 24 24",
+                                            "fill": "none"
+                                          },
+                                          [
+                                            [
+                                              "path",
+                                              {
+                                                "d": "M5 12h14M13 5l7 7-7 7",
+                                                "stroke": "#cfe0ff",
+                                                "stroke-width": "2"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        "\n",
+                        [
+                          "article",
+                          {
+                            "class": "card reveal",
+                            "data-tags": "integrations tally whatsapp email sms api",
+                            "data-cat": "integrations"
+                          },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "thumb" },
+                              [
+                                "\n",
+                                [
+                                  "span",
+                                  { "class": "badge" },
+                                  ["Integrations"]
+                                ],
+                                "\n",
+                                [
+                                  "img",
+                                  {
+                                    "src": "https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=1400&auto=format&fit=crop",
+                                    "alt": "API integrations and connectors",
+                                    "loading": "lazy"
+                                  },
+                                  []
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "content" },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "meta" },
+                                  [
+                                    ["span", {}, ["May 26, 2025"]],
+                                    ["span", { "class": "dot" }, []],
+                                    ["span", {}, ["6 min read"]]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "h2",
+                                  { "class": "post-title" },
+                                  [
+                                    "Connect Aditya CRM with Tally, Email & WhatsApp — Safely"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "p",
+                                  { "class": "excerpt" },
+                                  [
+                                    "Best practices for API keys, DLT, WhatsApp templates, and error-proof webhooks so your stack stays compliant and reliable."
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "card-footer" },
+                                  [
+                                    "\n",
+                                    [
+                                      "a",
+                                      { "class": "read", "href": "#" },
+                                      [
+                                        "Read More\n                    ",
+                                        [
+                                          "svg",
+                                          {
+                                            "width": "16",
+                                            "height": "16",
+                                            "viewbox": "0 0 24 24",
+                                            "fill": "none"
+                                          },
+                                          [
+                                            [
+                                              "path",
+                                              {
+                                                "d": "M5 12h14M13 5l7 7-7 7",
+                                                "stroke": "#cfe0ff",
+                                                "stroke-width": "2"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        "\n",
+                        [
+                          "article",
+                          {
+                            "class": "card reveal",
+                            "data-tags": "crm onboarding adoption training",
+                            "data-cat": "crm"
+                          },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "thumb" },
+                              [
+                                "\n",
+                                ["span", { "class": "badge" }, ["CRM"]],
+                                "\n",
+                                [
+                                  "img",
+                                  {
+                                    "src": "https://images.unsplash.com/photo-1529336953121-ad5a0d43d0d2?q=80&w=1400&auto=format&fit=crop",
+                                    "alt": "Laptop onboarding checklist",
+                                    "loading": "lazy"
+                                  },
+                                  []
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "content" },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "meta" },
+                                  [
+                                    ["span", {}, ["Apr 9, 2025"]],
+                                    ["span", { "class": "dot" }, []],
+                                    ["span", {}, ["5 min read"]]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "h2",
+                                  { "class": "post-title" },
+                                  [
+                                    "90-Day CRM Onboarding: Adoption Checklist That Works"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "p",
+                                  { "class": "excerpt" },
+                                  [
+                                    "From imports to playbooks: the minimal steps your managers must drive in 3 sprints to get consistent usage and reporting."
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "card-footer" },
+                                  [
+                                    "\n",
+                                    [
+                                      "a",
+                                      { "class": "read", "href": "#" },
+                                      [
+                                        "Read More\n                    ",
+                                        [
+                                          "svg",
+                                          {
+                                            "width": "16",
+                                            "height": "16",
+                                            "viewbox": "0 0 24 24",
+                                            "fill": "none"
+                                          },
+                                          [
+                                            [
+                                              "path",
+                                              {
+                                                "d": "M5 12h14M13 5l7 7-7 7",
+                                                "stroke": "#cfe0ff",
+                                                "stroke-width": "2"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        "\n",
+                        [
+                          "article",
+                          {
+                            "class": "card reveal",
+                            "data-tags": "gdpr privacy security india compliance",
+                            "data-cat": "data"
+                          },
+                          [
+                            "\n",
+                            [
+                              "div",
+                              { "class": "thumb" },
+                              [
+                                "\n",
+                                ["span", { "class": "badge" }, ["Data"]],
+                                "\n",
+                                [
+                                  "img",
+                                  {
+                                    "src": "https://images.unsplash.com/photo-1555949963-aa79dcee981d?q=80&w=1400&auto=format&fit=crop",
+                                    "alt": "Lock and server symbolizing data privacy",
+                                    "loading": "lazy"
+                                  },
+                                  []
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "div",
+                              { "class": "content" },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "meta" },
+                                  [
+                                    ["span", {}, ["Mar 22, 2025"]],
+                                    ["span", { "class": "dot" }, []],
+                                    ["span", {}, ["6 min read"]]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "h2",
+                                  { "class": "post-title" },
+                                  [
+                                    "Privacy by Design in Aditya CRM (GDPR/India Draft DPDP)"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "p",
+                                  { "class": "excerpt" },
+                                  [
+                                    "Field masking, role-based exports, consent capture, and backup policies you can enable today to stay audit-ready."
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "card-footer" },
+                                  [
+                                    "\n",
+                                    [
+                                      "a",
+                                      { "class": "read", "href": "#" },
+                                      [
+                                        "Read More\n                    ",
+                                        [
+                                          "svg",
+                                          {
+                                            "width": "16",
+                                            "height": "16",
+                                            "viewbox": "0 0 24 24",
+                                            "fill": "none"
+                                          },
+                                          [
+                                            [
+                                              "path",
+                                              {
+                                                "d": "M5 12h14M13 5l7 7-7 7",
+                                                "stroke": "#cfe0ff",
+                                                "stroke-width": "2"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    [
+      "div",
+      {
+        "id": "toast",
+        "class": "toast",
+        "role": "status",
+        "aria-live": "polite"
+      },
+      ["Thanks! We’ve received your request."]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    ["react-footer", {}, []],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n"
+  ],
+  "styles": [
+    "\n    :root{\n      --ink:#0c53d8; --ink2:#3257db; --muted:#5b6476; --paper:#ffffff;\n      --ring:#dbe6ff; --bg1:#f7faff; --bg2:#eef4ff; --ok:#17b26a; --bad:#ff3b30;\n      --shadow-soft: 0 12px 32px rgba(12,83,216,.10);\n    }\n    html,body{width:100%;max-width:100%;overflow-x:hidden}\n    .container{max-width:1440px;margin:0 auto;padding:0 var(--xpad)}\n    body{font-family:\"Inter\",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#0e1630}\n\n    /* =============== HERO SLIDER =============== */\n    .mel-hero{\n      position:relative; isolation:isolate; background:linear-gradient(135deg,var(--bg1),var(--bg2));\n      padding-top:60px; overflow:hidden;\n    }\n    .mel-hero .slides{position:relative;width:100%;height:min(70vh,560px)}\n    .mel-hero .slide{\n      position:absolute; inset:0; display:grid; grid-template-columns:1.05fr .95fr; gap:24px;\n      align-items:center; padding:24px clamp(16px,4vw,42px);\n      opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;\n      background:\n        radial-gradient(800px 800px at 90% 10%, rgba(12,83,216,.08), transparent 60%),\n        radial-gradient(600px 600px at 0% 100%, rgba(50,87,219,.08), transparent 60%);\n    }\n    .mel-hero .slide.active{opacity:1; transform:none}\n    .mel-hero h1{\n      font-weight:900; font-size: 30px; line-height:1.15; margin:0 0 10px;\n      background:linear-gradient(90deg,var(--ink),var(--ink2)); -webkit-background-clip:text; color:transparent;\n    }\n    .mel-hero p.sub{\n      font-size: clamp(14px,1.3vw,16px); color:#2a3342; max-width:620px; margin: 0 0 16px;\n    }\n    .mel-hero .cta-row{display:flex; gap:12px; flex-wrap:wrap}\n\n    /* ===== Premium CTA Pills (hero slider buttons) ===== */\n    .cta-pill{\n      display:inline-flex; align-items:center; justify-content:center; gap:10px;\n      width:360px; height:35px; min-height:35px;\n      padding:0 18px;\n      border-radius:10px; border:none; text-decoration:none;\n      font-weight:600; letter-spacing:.3px;\n      font-size:15px;\n      color:#fff; position:relative; overflow:hidden;\n      box-shadow:0 20px 50px rgba(12,83,216,.25);\n      transition:transform .25s ease, box-shadow .25s ease, opacity .25s ease;\n      will-change: transform;\n    }\n    .cta-pill i{font-size:16px}\n    .cta-pill::after{\n      content:\"\"; position:absolute; inset:0; background:linear-gradient(90deg,rgba(255,255,255,.18),transparent 40%,rgba(255,255,255,.18));\n      transform:translateX(-100%); transition:transform .6s ease;\n    }\n    .cta-pill:hover{ transform:translateY(-3px); box-shadow:0 26px 64px rgba(12,83,216,.35) }\n    .cta-pill:hover::after{ transform:translateX(100%) }\n\n    /* color variants (Hero slider only) */\n    .cta-call{\n      /* Thicker / deeper blue for Call */\n      background:#0b3fd6; /* solid brand-deep */\n      box-shadow:0 22px 56px rgba(11,63,214,.40);\n      border:2px solid rgba(255,255,255,.18);\n    }\n    .cta-wa{\n      /* Thicker / deeper WhatsApp green */\n      background:#28a71a; /* solid WhatsApp green */\n      box-shadow:0 22px 56px rgba(18,140,126,.40);\n      border:2px solid rgba(255,255,255,.18);\n    }\n    .cta-plan{\n      /* All other slider buttons — solid brand blue */\n      background:#0c53d8;\n      box-shadow:0 22px 56px rgba(12,83,216,.40);\n      border:2px solid rgba(255,255,255,.18);\n    }\n\n    /* Responsive: slightly slimmer on small screens */\n    @media (max-width: 560px){\n      .cta-pill{ width:100%; max-width:100%; height:42px; min-height:42px; font-size:16px; border-radius:18px; padding:0 16px }\n    }\n    .btn-primary {\n      background: linear-gradient(135deg, var(--ink) 0%, var(--ink2) 100%);\n      border: none;\n      color: #fff;\n      font-weight: 900;\n      padding: 12px 26px;\n      border-radius: 50px;\n      box-shadow: 0 10px 25px rgba(12,83,216,0.35);\n      text-decoration: none;\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 10px;\n      font-size: 15px;\n      letter-spacing: 0.4px;\n      transition: all 0.3s ease;\n      position: relative;\n      overflow: hidden;\n    }\n    .btn-primary::after {\n      content: \"\";\n      position: absolute;\n      top: 0; left: -100%;\n      width: 100%; height: 100%;\n      background: rgba(255,255,255,0.2);\n      transition: left 0.4s ease;\n    }\n    .btn-primary:hover::after {\n      left: 100%;\n    }\n    .btn-primary:hover {\n      transform: translateY(-3px);\n      box-shadow: 0 14px 32px rgba(12,83,216,0.45);\n    }\n\n    .btn-outline {\n      background: #fff;\n      border: 2px solid var(--ink);\n      color: var(--ink);\n      font-weight: 900;\n      padding: 12px 26px;\n      border-radius: 50px;\n      text-decoration: none;\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 10px;\n      font-size: 15px;\n      letter-spacing: 0.4px;\n      transition: all 0.3s ease;\n      box-shadow: 0 10px 25px rgba(12,83,216,0.15);\n    }\n    .btn-outline:hover {\n      background: linear-gradient(135deg, var(--ink), var(--ink2));\n      color: #fff;\n      box-shadow: 0 14px 34px rgba(12,83,216,0.35);\n      transform: translateY(-3px);\n    }\n    .mel-hero .media{\n      justify-self:end; position:relative; width:100%; max-width:520px; aspect-ratio: 4/3;\n      border-radius:22px; background: #fff; border:1px solid var(--ring); box-shadow:0 20px 64px rgba(12,83,216,.18);\n      overflow:hidden; display:grid; place-items:center;\n    }\n    /* simple phone grid illustration */\n    .phone-grid{display:grid; grid-template-columns: repeat(3, 90px); gap:14px}\n    .phone{\n      width:90px; height:160px; border:2px solid #e7edff; border-radius:18px; position:relative; background:#fafdff;\n      box-shadow: inset 0 0 0 6px #f1f5ff;\n    }\n    .phone:before{content:\"\"; position:absolute; width:44px; height:6px; border-radius:4px; background:#dfe8ff; left:50%; transform:translateX(-50%); top:8px;}\n    .phone .bar{position:absolute; left:10px; right:10px; height:8px; background:#e8f0ff; border-radius:6px}\n    .phone .bar.b1{top:34px} .phone .bar.b2{top:54px} .phone .bar.b3{top:74px} .phone .bar.b4{top:94px}\n    /* slider controls dots */\n    .mel-hero .dots{position:absolute; left:50%; bottom:14px; transform:translateX(-50%); display:flex; gap:8px}\n    .mel-hero .dot{width:10px; height:10px; border-radius:50%; background:#cfe0ff; cursor:pointer; transition:all .2s}\n    .mel-hero .dot.active{background:linear-gradient(135deg,var(--ink),var(--ink2)); width:26px; border-radius:999px}\n\n    @media (max-width: 992px){\n      .mel-hero .slide{grid-template-columns:1fr; text-align:center}\n      .mel-hero .media{justify-self:center}\n      .phone-grid{grid-template-columns: repeat(3, 70px)}\n      .phone{width:70px;height:128px}\n    }\n\n    /* ============ SECTION WRAPPER ============ */\n    .section{padding:64px 0}\n    .wrap{max-width: 95% ;margin:0 auto;padding:0 18px}\n\n    /* ============ ALTERNATING FEATURE SECTIONS (6 unique styles) ============ */\n    .split{display:grid; grid-template-columns: 1.05fr .95fr; gap:28px; align-items:center}\n    .split .illus{border:1px solid var(--ring); border-radius:18px; background:#fff; padding:18px; box-shadow: var(--shadow-soft)}\n    /* Distributor illustration icon inside the right panel box */\n    .split .illus .brand-illus-img{\n      display:block;\n      width:500px;\n      height:500px;\n      max-width:100%;\n      margin:4px auto 14px auto;\n      object-fit:contain;\n      filter: drop-shadow(0 8px 18px rgba(12,83,216,.18));\n    }\n    @media (max-width: 992px){\n      .split .illus .brand-illus-img{ margin:0 auto 12px auto; width:100%; height:auto; }\n    }\n    .split h2{font-size:28px; font-weight:900; color:#0e1630; margin:0 0 8px}\n    .split p{color:#2a3342; margin:0 0 12px}\n    .kicker{display:inline-block; font-size:12px; letter-spacing:.16em; color:var(--ink); font-weight:800; text-transform:uppercase; margin-bottom:8px}\n\n    .features{list-style:none; margin:0; padding:0; display:grid; gap:10px}\n    .features li{display:flex; gap:10px; align-items:center; padding:10px 12px; border:1px dashed #000000; border-radius:12px; background:#fff}\n    .features i{color:var(--ink)}\n    /* two-column features layout for Distributor section */\n    .features-2col{\n      display:grid;\n      grid-template-columns:1fr 1fr;\n      gap:12px;\n    }\n    .features-2col .features{\n      display:grid;\n      gap:10px;\n      margin:0;\n      padding:0;\n    }\n    @media (max-width: 768px){\n      .features-2col{\n        grid-template-columns:1fr;\n      }\n    }\n\n    /* Distinct backgrounds per block */\n    .s1{background:linear-gradient(180deg,#fff,#f7faff)}\n    .s2{background:linear-gradient(180deg,#f9fbff,#eef3ff)}\n    .s3{background:linear-gradient(180deg,#ffffff,#f6f8ff)}\n    .s4{background:linear-gradient(180deg,#fafcff,#eef3ff)}\n    .s5{background:linear-gradient(180deg,#ffffff,#f5f7ff)}\n    .s6{background:linear-gradient(180deg,#f9fbff,#eef4ff)}\n\n    /* small “app panel” cards */\n    .panel{display:grid; gap:10px; grid-template-columns: repeat(2, minmax(0,1fr))}\n    .card{\n      border:1px solid var(--ring); border-radius:14px; background:#fff; padding:12px; box-shadow:0 10px 24px rgba(12,83,216,.07);\n    }\n    .card h4{margin:0 0 6px; font-weight:800; font-size:15px}\n    .card p{margin:0; font-size:13px; color:#2a3342}\n\n    @media (max-width: 992px){\n      .split{grid-template-columns:1fr}\n    }\n\n    /* ============ BENEFITS ============ */\n    .benefits{background:linear-gradient(135deg,#f8fbff 0%, #e9f2ff 40%, #dbe8ff 100%)}\n    .benef-grid{display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap:14px}\n    .benef{background:#fff; border:1px solid var(--ring); border-radius:16px; padding:14px; box-shadow: var(--shadow-soft)}\n    .benef i{color:var(--ink)}\n    .benef h4{margin:6px 0 6px; font-size:16px; font-weight:900}\n    .benef p{margin:0; font-size:14px; color:#2a3342}\n    @media (max-width: 992px){ .benef-grid{grid-template-columns:1fr 1fr} }\n    @media (max-width: 560px){ .benef-grid{grid-template-columns:1fr} }\n\n    /* ============ SIMPLE HIGHLIGHTS (NON-TECH LANGUAGE) ============ */\n    .highlights{background:#fff}\n    .hl-list{list-style:none; padding:0; margin:0; display:grid; gap:10px}\n    .hl-list li{display:flex; gap:10px; align-items:center; border:1px dashed var(--ring); border-radius:12px; padding:10px 12px; background:#fff}\n    .hl-list i{color:var(--ink)}\n    .hl-note{font-size:13px; color:#41506a}\n\n    /* ============ FAQs ============ */\n    .faq{background:linear-gradient(180deg,#ffffff 0%, #f6f8ff 100%)}\n    .faq .grid{display:grid; gap:12px}\n    .faq-item{\n      position:relative; border-radius:16px; background:#fff; border:1px solid var(--ring);\n      box-shadow:0 10px 25px rgba(12,83,216,.06); overflow:hidden;\n    }\n    .faq-q{\n      width:100%; background:transparent; border:0; text-align:left; padding:14px 46px 14px 14px; cursor:pointer;\n      font-weight:800; color:#0e1630; position:relative;\n    }\n    .faq-q .k{color:var(--ink); font-size:12px; letter-spacing:.14em; text-transform:uppercase; margin-right:8px}\n    .faq-q .ico{\n      position:absolute; right:12px; top:50%; transform:translateY(-50%); width:28px; height:28px; border-radius:50%;\n      background:#fff; box-shadow:0 8px 20px rgba(12,83,216,.15);\n    }\n    .faq-q .ico::before, .faq-q .ico::after{\n      content:\"\"; position:absolute; background:#2c56db; left:7px; right:7px; height:2px; top:13px; border-radius:2px;\n    }\n    .faq-q .ico::after{ transform:rotate(90deg); transition: transform .25s ease; }\n    .faq-item.open .faq-q .ico::after{ transform:rotate(0deg) }\n    .faq-a{height:0; overflow:hidden; transition:height .3s ease}\n    .faq-a .inner{padding:0 14px 14px; font-size:14px; color:#2a3342; background:#fff}\n\n    /* Helpers */\n    .mb8{margin-bottom:8px}.mb12{margin-bottom:12px}.mb16{margin-bottom:16px}.mb20{margin-bottom:20px}\n    .title{font-size:26px; font-weight:900; margin:0 0 8px}\n    .lead{color:#2a3342; font-size:15px}\n\n  ",
+    "\n    :root{\n      --bg: #fff;\n      --ink: #0c53d8;\n      --card: #f7faff;\n      --card-2: #eef4ff;\n      --text: #0e1630;\n      --muted: #5b6476;\n      --brand: #0c53d8;\n      --brand-2: #3257db;\n      --glow: 0 20px 60px rgba(12,83,216,.17);\n      --shadow: 0 14px 30px rgba(12,83,216,.10);\n      --radius:18px;\n      --xpad: clamp(12px, 2vw, 28px);\n    }\n\n    *{box-sizing:border-box}\n    html,body{margin:0;padding:0;width:100%}\n    body{\n      font-family: \"Arial,sans-serif\", sans-serif;\n      background:\n        linear-gradient(135deg, #fff 0%, #f7faff 100%);\n      color:var(--text);\n      line-height:1.6;\n      -webkit-font-smoothing:antialiased;\n      -moz-osx-font-smoothing:grayscale;\n      overflow-x:hidden;\n    }\n\n    a{color:inherit;text-decoration:none}\n\n    /* FULL-WIDTH CONTAINER */\n    .container{width:100%;max-width:1440px;margin:0 auto;padding:0 var(--xpad)}\n\n    /* ======= FULLSCREEN HERO (SEARCH ONLY) ======= */\n    .hero{\n      position:relative;min-height:72vh;padding:40px 0 60px;overflow:hidden;display:grid;place-items:center\n    }\n    .blob, .blob2{position:absolute;filter:blur(40px);opacity:.35;pointer-events:none;z-index:0}\n    .blob{width:28vw;max-width:420px;aspect-ratio:1/1;left:-6vw;top:-4vw;background:radial-gradient(circle at 30% 30%, #0c53d8, transparent 60%)}\n    .blob2{width:24vw;max-width:360px;aspect-ratio:1/1;right:-4vw;bottom:-6vw;background:radial-gradient(circle at 70% 40%, #3257db, transparent 60%)}\n\n    .hero-inner{width:100%;max-width:1440px;margin:0 auto;text-align:center;z-index:1;padding:0 var(--xpad)}\n    .title{\n      font-size:clamp(28px,4vw,48px);\n      line-height:1.02;\n      margin:0 0 10px;\n      letter-spacing:.3px;\n      font-weight:900;\n      display:inline-block;\n      background:linear-gradient(90deg, var(--brand), var(--brand-2));\n      -webkit-background-clip:text; background-clip:text; color:transparent;\n      position:relative;\n      animation:shine 6s linear infinite;\n    }\n    .kicker{display:inline-block;margin-bottom:8px;padding:6px 10px;border:1px solid #dbe6ff;border-radius:999px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:linear-gradient(135deg,#f7faff,#eef4ff);color:var(--brand);font-weight:800;box-shadow:var(--shadow)}\n    .title::after{content:\"\";position:absolute;left:50%;transform:translateX(-50%);bottom:-8px;width:68%;height:6px;border-radius:6px;background:linear-gradient(90deg,rgba(12,83,216,.0),rgba(12,83,216,.25),rgba(50,87,219,.0));filter:blur(6px)}\n    .title .glow{background:linear-gradient(90deg, var(--brand), var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}\n    @keyframes shine{0%{background-position:0% 50%}100%{background-position:200% 50%}}\n    .subtitle{color:var(--muted);font-size:clamp(14px,1.3vw,18px);margin:6px auto 20px;max-width:800px}\n\n    /* ======= ULTRA-PREMIUM HERO CARD ======= */\n    .hero{position:relative;min-height:64vh;padding:52px 0 70px;overflow:hidden;display:grid;place-items:center}\n    .hero-card{\n      position:relative;\n      max-width: 980px;\n      margin: 0 auto;\n      padding: clamp(18px,2.4vw,28px) clamp(18px,2.4vw,32px);\n      border-radius: 22px;\n      background: rgba(255,255,255,.82);\n      backdrop-filter: blur(10px) saturate(140%);\n      border: 1px solid #dbe6ff;\n      box-shadow: 0 28px 64px rgba(12,83,216,.18), inset 0 1px 0 rgba(255,255,255,.6);\n    }\n    .hero-card:before{\n      content:\"\";\n      position:absolute; inset:-1px;\n      border-radius: inherit;\n      background: linear-gradient(135deg, rgba(12,83,216,.22), rgba(50,87,219,.14), rgba(255,255,255,0));\n      z-index:-1;\n      filter: blur(12px);\n    }\n    .hero-badges{\n      display:flex; flex-wrap:wrap; gap:8px;\n      margin-bottom:12px;\n    }\n    .pill{\n      display:inline-flex; align-items:center; gap:8px;\n      padding:7px 12px; border-radius:999px;\n      font-size:12px; font-weight:800; letter-spacing:.14em; text-transform:uppercase;\n      background:#ffffff; color:#0c53d8; border:1px solid #dbe6ff;\n      box-shadow: 0 10px 24px rgba(12,83,216,.08);\n    }\n    .pill-blue{ background:linear-gradient(135deg,#0c53d8,#3257db); color:#fff; border-color:transparent }\n    .pill-outline{ background:linear-gradient(135deg,#f7faff,#eef4ff); color:#3257db }\n    .hero-head{\n      margin:0;\n      font-size: clamp(34px,5.4vw,62px);\n      line-height: 1.02;\n      font-weight: 900;\n      letter-spacing:.2px;\n      background: linear-gradient(90deg,#0c53d8,#3257db);\n      -webkit-background-clip:text; background-clip:text; color: transparent;\n      text-wrap: balance;\n    }\n    .hero-head em{\n      font-style: normal;\n      background: linear-gradient(90deg,#3257db,#0c53d8);\n      -webkit-background-clip:text; background-clip:text; color: transparent;\n    }\n    .hero-sub{\n      margin: 10px 0 14px;\n      color:#41506a;\n      font-size: clamp(14px,1.4vw,18px);\n      line-height: 1.6;\n    }\n    .shine-line{\n      height: 8px; width: 64%;\n      margin-top: 10px;\n      border-radius: 999px;\n      background: linear-gradient(90deg, rgba(12,83,216,0), rgba(12,83,216,.35), rgba(50,87,219,0));\n      filter: blur(6px);\n    }\n    @media (max-width: 680px){\n      .hero-card{ padding: 18px 16px; border-radius:18px }\n      .hero-badges{ justify-content:center }\n      .shine-line{ width: 78% }\n    }\n\n    /* ======= MAIN LAYOUT: FULL-WIDTH BLOG ======= */\n    .main{margin-top:-40px;position:relative;z-index:2}\n    .layout{display:grid;grid-template-columns:1fr;gap:22px;align-items:start;width:100%}\n\n    .grid{display:grid;grid-template-columns:repeat(4,minmax(240px,1fr));gap:22px;width:100%;max-width:1600px;margin:0 auto}\n    .card{position:relative;overflow:hidden;border-radius:18px;background:linear-gradient(180deg,#ffffff 0%,#f7faff 100%);border:1px solid #dbe6ff;box-shadow:0 18px 42px rgba(12,83,216,.12);transition:transform .35s ease, box-shadow .35s ease, border-color .35s ease, filter .35s ease;backdrop-filter:saturate(110%)}\n    .card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 26px 64px rgba(12,83,216,.22);border-color:#c8d9ff;filter:drop-shadow(0 8px 24px rgba(12,83,216,.15))}\n    .thumb{position:relative;height:200px;overflow:hidden;border-bottom:1px solid #dbe6ff}\n    .thumb img{width:100%;height:100%;object-fit:cover;transform:scale(1.02);transition:transform .6s ease}\n    .card:hover .thumb img{transform:scale(1.1)}\n    .badge{position:absolute;left:12px;top:12px;padding:6px 10px;border-radius:999px;font-size:12px;color:#fff;background:linear-gradient(90deg,#0c53d8,#3257db);font-weight:700;box-shadow:0 10px 28px rgba(12,83,216,.13)}\n    .content{padding:12px 14px 16px}\n    .meta{display:flex;gap:12px;align-items:center;color:#3257db;font-size:12px;margin-bottom:6px}\n    .meta .dot{width:6px;height:6px;border-radius:50%;background:rgba(12,83,216,.14)}\n    .post-title{font-size:18px;font-weight:800;color:#0e1630;margin:6px 0 6px;line-height:1.22;letter-spacing:.2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 1px 0 rgba(255,255,255,.6);text-wrap:balance}\n    .excerpt{color:#4a5a7a;font-size:14px;margin:4px 0 12px;line-height:1.58;letter-spacing:.15px;opacity:.98;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}\n    .card-footer{display:flex;align-items:center;justify-content:center;margin-top:12px;gap:10px;color:#3257db;font-size:12px;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}\n    .read{display:inline-flex;align-items:center;justify-content:center;gap:6px;width:350px;height:30px;border-radius:10px;background:linear-gradient(90deg,#0c53d8,#3257db);color:#fff!important;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:.2px;transition:all .3s ease}\n    .read:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(12,83,216,.18);color:#fff!important}\n\n    @media (max-width:992px){.grid{grid-template-columns:repeat(2,minmax(240px,1fr))}}\n    @media (max-width:600px){.grid{grid-template-columns:repeat(1,1fr)}}\n    @media (max-width:480px){.thumb{height:140px}.post-title{min-height:auto}.excerpt{min-height:auto}}\n\n    /* ===== Footer & bottom-gap fix ===== */\n    :where(footer, .site-footer){padding:16px 0!important;margin:0!important}\n    html,body{margin:0!important;padding:0!important;overflow-x:hidden}\n    .main{padding-bottom:0!important;margin-bottom:0!important}\n    .container:last-child{margin-bottom:0!important;padding-bottom:0!important}\n    body &gt; *:last-child{margin-bottom:0!important}\n    #blog-list{margin-bottom:0!important}\n    #grid{margin-bottom:0!important}\n    .pager{display:none!important}\n    body{padding-bottom:0!important}\n    footer,.site-footer{margin-bottom:0!important;padding-bottom:16px!important}\n    body &gt; .spacer:last-child, body &gt; .space:last-child, body &gt; .pb-100:last-child, body &gt; .pb-90:last-child, body &gt; .section-space:last-child{display:none!important;height:0!important;margin:0!important;padding:0!important}\n    #wh-widget-send-button,.wa__btn_popup,.whatsapp_float,.whatsappchat__box,.wa-chat-box{bottom:16px!important}\n \n    .mel-hero-content{\n  z-index:2;\n  position:relative;\n  text-align:center;\n  padding:60px 0;\n}\n.mel-hero-title{\n  font-size:clamp(32px,5vw,56px);\n  font-weight:900;\n  background:linear-gradient(90deg,#0c53d8,#3257db);\n  -webkit-background-clip:text; background-clip:text; color:transparent;\n  margin-bottom:12px;\n  letter-spacing:.4px;\n}\n.mel-hero-sub{\n  font-size:clamp(15px,1.5vw,18px);\n  color:#32435c;\n  max-width:720px;\n  margin:0 auto 28px;\n  line-height:1.6;\n}\n    .mel-hero-media{\n      margin-top:40px;\n      display:flex;\n      justify-content:center;\n      flex-wrap:wrap;\n      max-width:100%;\n      overflow:hidden;\n    }\n",
+    "\n  #whatsapp-float {\n    position: fixed;\n    bottom: 80px;   /* Desktop view */\n    right: 20px;\n    z-index: 9999;\n  }\n\n  /* Mobile view adjustment */\n  @media (max-width: 768px) {\n    #whatsapp-float {\n      bottom: 134px;\n      right: 4px;\n    }\n  }\n",
+    "\n/* ===== MOBILE EMI LOCKER PREMIUM SIDE MENU (FIXED) ===== */\n\n.premium-mobile-menu{\n  width:100vw!important;\n  max-width:100vw!important;\n  background:linear-gradient(180deg,#f9fbff,#eef3ff);\n  border-right:1px solid rgba(15,45,90,.08);\n  overflow-y:auto;\n}\n\n/* Header */\n.premium-menu-header{\n  padding:16px!important;\n  border-bottom:1px solid rgba(0,0,0,.06);\n}\n.premium-menu-header .btn-close{\n  background:#eef2ff;\n  border-radius:50%;\n  padding:8px;\n}\n\n/* Body */\n.premium-menu-body{\n  padding:16px!important;\n}\n\n/* Profile Card */\n.premium-menu-body .profile-box{\n  background:#ffffff;\n  border-radius:20px;\n  padding:16px;\n  box-shadow:0 20px 45px rgba(15,45,90,.08);\n}\n.premium-menu-body .profile-box img{\n  width:96px;\n  height:96px;\n  border-radius:50%;\n  border:3px solid #e6ecff;\n}\n.premium-menu-body .profile-box h5{\n  margin-top:10px;\n  font-size:20px;\n  font-weight:900;\n  color:#081a3a;\n}\n\n/* Connect Box */\n\n/* MENU LIST FIX (NO CUTTING / NO OVERFLOW) */\n.premium-menu-body .phoneurlbox{\n  margin-top:18px;\n}\n.premium-menu-body .phoneurlbox .nav-item{\n  margin-bottom:10px;\n}\n.premium-menu-body .phoneurlbox .nav-link{\n  display:flex;\n  align-items:center;\n  justify-content:space-between;\n  background:#ffffff;\n  border-radius:10px;\n  padding:10px 16px;\n  box-shadow:0 14px 36px rgba(15,45,90,.06);\n}\n.premium-menu-body .phoneurlbox .nav-link span{\n  font-weight:800;\n  font-size:15px;\n  color:#081a3a;\n  white-space:normal;\n}\n.premium-menu-body .phoneurlbox img.urlicon{\n  width:22px;\n  opacity:.55;\n}\n.premium-menu-body .phoneurlbox .arrow-icon-set{\n  width:14px;\n  opacity:.6;\n}\n\n/* Section separation */\n.premium-menu-body ul.navbar-nav{\n  margin-bottom:22px;\n}\n\n/* Footer */\n.premium-menu-body .copyrightfooter{\n  margin-top:24px;\n  text-align:center;\n  font-size:12px;\n  font-weight:700;\n  color:#475569;\n}\n\n/* MOBILE FIXES */\n@media (max-width:480px){\n  .premium-mobile-menu{\n    width:100vw!important;\n    max-width:100vw!important;\n  }\n  .premium-menu-body{\n    padding:14px!important;\n  }\n}\n",
+    "\n/* ---------- Premium Center Modal (scoped) ---------- */\n#aditya-premium2-backdrop{\n  position:fixed; inset:0; background:rgba(6,18,48,0.45); backdrop-filter: blur(6px) saturate(120%);\n  display:none; align-items:center; justify-content:center; z-index:999999;\n}\n#aditya-premium2-backdrop.show{ display:flex; animation:ap-fade .36s ease-out; }\n\n@keyframes ap-fade { from {opacity:0; transform:translateY(10px)} to {opacity:1; transform:translateY(0)} }\n\n/* Modal card */\n#aditya-premium2 {\n  width:920px; max-width:94vw; border-radius:18px; overflow:hidden;\n  display:grid; grid-template-columns:420px 1fr; gap:0; box-shadow: 0 30px 80px rgba(8,25,70,0.36);\n  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,252,255,0.98));\n  border: 1px solid rgba(255,255,255,0.12);\n  transform-origin:center center;\n}\n\n/* Left visual panel */\n#aditya-premium2 .left {\n  background: linear-gradient(170deg,#071a45 0%, #0b5bd8 100%);\n  color:#fff; padding:24px; display:flex; flex-direction:column; justify-content:center; gap:12px;\n  position:relative; overflow:hidden;\n}\n#aditya-premium2 .left .logo { display:flex; gap:10px; align-items:center; }\n#aditya-premium2 .left .logo .dot { width:44px; height:44px; border-radius:8px; background:rgba(255,255,255,0.12); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; }\n#aditya-premium2 .left h3{ margin:0; font-size:20px; letter-spacing:0.2px; }\n#aditya-premium2 .left p{ margin:0; color:rgba(255,255,255,0.92); opacity:0.95; font-size:13px; line-height:1.35; }\n\n/* Left image */\n#aditya-premium2 .left .illustration{\n  position:absolute; right:-10px; bottom:-8px; width:260px; opacity:0.16; pointer-events:none;\n}\n#aditya-premium2 .left .ill-img{\n  width:260px; height:auto; object-fit:contain; display:block; filter: drop-shadow(0 14px 40px rgba(2,6,23,0.18));\n}\n\n/* Right form panel */\n#aditya-premium2 .right { padding:20px 22px; display:flex; flex-direction:column; gap:10px; position:relative; }\n#aditya-premium2 .hdr { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }\n#aditya-premium2 .hdr h4{ margin:0; font-size:18px; color:#071a45; letter-spacing:0.2px; }\n#aditya-premium2 .hdr p{ margin:0; color:#6b7280; font-size:13px; }\n\n.close2 { position:absolute; right:14px; top:12px; border:0; background:transparent; font-size:20px; color:#334155; cursor:pointer; padding:6px; border-radius:8px; }\n.close2:hover{ background:rgba(10,20,48,0.04); }\n\n/* form inputs */\n.ap-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }\n.ap-field{ display:flex; flex-direction:column; gap:6px; }\n.ap-field label{ font-size:12px; color:#475569; font-weight:700; letter-spacing:0.2px; }\n.ap-field input, .ap-field textarea, .ap-select {\n  padding:11px 12px; border-radius:10px; border:1px solid rgba(15,45,90,0.06);\n  font-size:14px; outline:none; background:#fff;\n  box-shadow: 0 8px 22px rgba(15,45,90,0.03);\n}\n.ap-field input:focus, .ap-field textarea:focus, .ap-select:focus { box-shadow: 0 14px 40px rgba(11,78,215,0.08); border-color: rgba(11,78,215,0.18); }\n\n.ap-field textarea{ min-height:84px; resize:vertical; }\n\n.select-inline{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:6px; }\n\n/* actions */\n.actions { display:flex; gap:10px; align-items:center; margin-top:6px; }\n.btn2 { padding:12px 14px; border-radius:12px; font-weight:800; cursor:pointer; border:0; }\n.btn-primary2 { background: linear-gradient(90deg,#0b63df,#0f6ee6); color:#fff; box-shadow: 0 18px 48px rgba(11,78,215,0.12); }\n.btn-light2 { background:transparent; color:#0b63df; border:1px solid rgba(11,78,215,0.08); min-width:110px; }\n\n/* small footer note */\n.ap-note{ font-size:12px; color:#64748b; margin-top:6px; }\n\n/* success screen */\n.ap-success { display:none; padding:22px; text-align:center; }\n.ap-success.show { display:block; }\n\n/* small responsive */\n@media (max-width:880px){\n  #aditya-premium2 { width:96vw; grid-template-columns:1fr; border-radius:14px; }\n  #aditya-premium2 .left{ padding:18px; min-height:120px; display:flex; align-items:flex-start; }\n  #aditya-premium2 .left .illustration{ position:absolute; right:6px; bottom:6px; width:160px; opacity:0.12; }\n  #aditya-premium2 .right{ padding:16px; }\n  .ap-row{ grid-template-columns:1fr; }\n  .select-inline{ grid-template-columns:1fr; }\n  #aditya-premium2 .left {\n    display: none;\n}\n  div#aditya-premium2 {\n        height: 85vh;\n        overflow: auto;\n        padding: 15px 0;\n        margin-top: 20px;\n}\n}\n  #aditya-premium2 .left {\n    background-image: url(https://mobileemilocker.com/images/aditya-crm-ads-image.svg) !important;\n    background-size: cover;\n  }\n"
+  ]
+}

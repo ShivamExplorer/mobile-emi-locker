@@ -1,0 +1,2692 @@
+{
+  "title": "Top Rated Mobile App Development Company",
+  "links": [
+    { "href": "/images/aditya-gupta-noida-logo.png", "rel": "icon" },
+    { "href": "/css/bootstrap.min.css", "rel": "stylesheet" },
+    { "href": "/css/plugin.min.css", "rel": "stylesheet" },
+    { "href": "/css/swiper.min.css", "rel": "stylesheet" },
+    {
+      "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css",
+      "rel": "stylesheet"
+    },
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap",
+      "rel": "stylesheet"
+    },
+    { "href": "/css/style.css", "rel": "stylesheet" },
+    { "href": "/css/responsive.css", "rel": "stylesheet" },
+    { "href": "/css/darkmode.css", "rel": "stylesheet" },
+    { "href": "/css/gdpr-cookie.css", "rel": "stylesheet" },
+    { "href": "/css/swiper.min.css", "rel": "stylesheet" },
+    {
+      "rel": "stylesheet",
+      "href": "https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css"
+    }
+  ],
+  "meta": [
+    { "charset": "utf-8" },
+    {
+      "name": "description",
+      "content": "We're committed to building Apps, CRM & Portals that helps people doing the business with ease & minimum investment on IT & technology."
+    },
+    {
+      "name": "keywords",
+      "content": "Business Solutions, App Development, Application Development, Mobile App Development, iOS App, development, Flutter App, Development, eCommerce Website Development, eCommerce App Development, Website Development, Portal Development, CRM Developent, Server & Hosting, Digital, Marketing, IT Consulting, Aditya CRM, Aditya CRM Noida, Aditya Noida, Aditya"
+    },
+    { "name": "author", "content": "Aditya CRM" },
+    { "name": "viewport", "content": "width=device-width,initial-scale=1" },
+    { "http-equiv": "X-UA-Compatible", "content": "IE=edge" },
+    { "name": "theme-color", "content": "#2e2a8f" }
+  ],
+  "scripts": [
+    { "src": "/js/vendor/modernizr-3.5.0.min.js" },
+    { "src": "/js/jquery.min.js" },
+    { "src": "/js/bootstrap.bundle.min.js" },
+    { "src": "/js/plugin.min.js" },
+    { "src": "/js/swiper.min.js" },
+    { "src": "/js/preloader.js" },
+    { "src": "/js/tweenmax.min.js" },
+    { "src": "/js/gdprcookies.js" },
+    { "src": "/js/dark-mode.js" },
+    { "src": "/js/main.js" },
+    {
+      "code": "\r\n         gdprCookieNotice({\r\n           statement: 'https://themeforest.net/user/rajesh-doot/portfolio',\r\n           performance: ['JSESSIONID'],\r\n           analytics: ['xxxx', 'ga'],\r\n           marketing: ['SSID']\r\n         });\r\n         "
+    }
+  ],
+  "nodes": [
+    "\n",
+    ["react-header", {}, []],
+    "\n",
+    "\n",
+    [
+      "section",
+      { "class": "hero-slider hero-style" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "swiper-container" },
+          [
+            "\n",
+            "\n",
+            [
+              "div",
+              { "class": "swiper-wrapper" },
+              [
+                "\n",
+                "\n",
+                [
+                  "div",
+                  { "class": "swiper-slide" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "slide-inner slide-bg-image" },
+                      [
+                        "\n",
+                        [
+                          "img",
+                          {
+                            "class": "sliderimg",
+                            "src": "/images/hero/3959ad9f670aeeeb.webp"
+                          },
+                          []
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "swiper-slide" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "slide-inner slide-bg-image" },
+                      [
+                        "\n",
+                        [
+                          "img",
+                          {
+                            "class": "sliderimg",
+                            "src": "/images/hero/efba43015ee66fb2.webp"
+                          },
+                          []
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                "\n",
+                "\n",
+                "\n",
+                "\n"
+              ]
+            ],
+            "\n",
+            "\n",
+            "\n",
+            ["div", { "class": "swiper-pagination" }, []],
+            "\n",
+            ["div", { "class": "swiper-button-next" }, []],
+            "\n",
+            ["div", { "class": "swiper-button-prev" }, []],
+            "\n",
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    [
+      "section",
+      {
+        "class": "hero-section niwax-lp1",
+        "data-background": "img/aditya-gupta-noida-home-page-images-min-min.jpg",
+        "id": "home"
+      },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "text-block" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "container" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "row v-center justify-content-between" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "col-lg-6" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "header-headings" },
+                          [
+                            "\n",
+                            [
+                              "h1",
+                              {
+                                "class": "wow fadeIn mt20 mb30 cd-headline clip"
+                              },
+                              [
+                                "Top Rated Mobile App Development Company\r\n                  ",
+                                [
+                                  "span",
+                                  { "class": "cd-words-wrapper" },
+                                  [
+                                    " ",
+                                    [
+                                      "b",
+                                      { "class": "is-visible" },
+                                      ["Mobile App "]
+                                    ],
+                                    " ",
+                                    ["b", {}, ["Website "]],
+                                    " ",
+                                    ["b", {}, ["CRM & ERP"]],
+                                    " ",
+                                    ["b", {}, ["eCommerce "]],
+                                    " ",
+                                    ["b", {}, [" Marketing"]],
+                                    " "
+                                  ]
+                                ],
+                                " "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "p",
+                              { "class": "wow fadeIn" },
+                              [
+                                "We're committed to building Apps, CRM & Portals that helps people doing the business with ease & minimum investment on IT & technology."
+                              ]
+                            ],
+                            "\n",
+                            "\n",
+                            [
+                              "div",
+                              { "class": "niwaxbtnvideo mt30" },
+                              [
+                                "\n",
+                                [
+                                  "button",
+                                  {
+                                    "type": "submit",
+                                    "class": "bg-btn5 smllbtnn lnk",
+                                    "name": "#",
+                                    "value": "Update cart"
+                                  },
+                                  ["Contact Me ", "\n"]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "col-lg-6 v-center" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "form-block formcover shadow" },
+                          [
+                            "\n",
+                            ["h4", {}, ["Request a call back"]],
+                            "\n",
+                            ["p", { "id": "vmsg", "style": "color:red;" }, []],
+                            "\n",
+                            [
+                              "form",
+                              {
+                                "id": "contactForm",
+                                "data-bs-toggle": "validator",
+                                "class": "shake mt30"
+                              },
+                              [
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "row" },
+                                  [
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "form-group col-sm-6" },
+                                      [
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "formicon" },
+                                          [
+                                            [
+                                              "i",
+                                              {
+                                                "class": "fas fa-user",
+                                                "style": "padding-top: 0px;color: #757575;"
+                                              },
+                                              []
+                                            ],
+                                            " "
+                                          ]
+                                        ],
+                                        "\n",
+                                        [
+                                          "input",
+                                          {
+                                            "type": "text",
+                                            "id": "name",
+                                            "placeholder": "Enter name",
+                                            "required": "",
+                                            "data-error": "Please fill Out",
+                                            "style": "padding-left: 30px;"
+                                          },
+                                          []
+                                        ],
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "help-block with-errors" },
+                                          []
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "form-group col-sm-6" },
+                                      [
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "formicon" },
+                                          [
+                                            [
+                                              "i",
+                                              {
+                                                "class": "fas fa-envelope",
+                                                "style": "padding-top: 0px;color: #757575;"
+                                              },
+                                              []
+                                            ],
+                                            " "
+                                          ]
+                                        ],
+                                        "\n",
+                                        [
+                                          "input",
+                                          {
+                                            "style": "padding-left: 30px;",
+                                            "type": "email",
+                                            "id": "email",
+                                            "placeholder": "Enter email",
+                                            "required": ""
+                                          },
+                                          []
+                                        ],
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "help-block with-errors" },
+                                          []
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "row" },
+                                  [
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "form-group col-sm-6" },
+                                      [
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "formicon" },
+                                          [
+                                            [
+                                              "i",
+                                              {
+                                                "class": "fas fa-phone-alt",
+                                                "style": "padding-top: 0px;color: #757575;"
+                                              },
+                                              []
+                                            ],
+                                            " "
+                                          ]
+                                        ],
+                                        "\n",
+                                        [
+                                          "input",
+                                          {
+                                            "type": "text",
+                                            "id": "mobile",
+                                            "placeholder": "Enter mobile",
+                                            "required": "",
+                                            "data-error": "Please fill Out",
+                                            "style": "padding-left: 30px;"
+                                          },
+                                          []
+                                        ],
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "help-block with-errors" },
+                                          []
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "form-group col-sm-6" },
+                                      [
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "formicon" },
+                                          [
+                                            [
+                                              "i",
+                                              {
+                                                "class": "fab fa-skype",
+                                                "style": "padding-top: 0px;color: #757575;"
+                                              },
+                                              []
+                                            ],
+                                            " "
+                                          ]
+                                        ],
+                                        "\n",
+                                        [
+                                          "input",
+                                          {
+                                            "type": "text",
+                                            "id": "mobile",
+                                            "placeholder": "Skype ID/Whatsapp No.*",
+                                            "required": "",
+                                            "data-error": "Please fill Out",
+                                            "style": "padding-left: 30px;"
+                                          },
+                                          []
+                                        ],
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "help-block with-errors" },
+                                          []
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "row" },
+                                  [
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "form-group col-sm-6" },
+                                      [
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "formicon" },
+                                          [
+                                            [
+                                              "i",
+                                              {
+                                                "class": "fas fa-file-alt",
+                                                "style": "padding-top: 5px;color: #757575;"
+                                              },
+                                              []
+                                            ],
+                                            " "
+                                          ]
+                                        ],
+                                        "\n",
+                                        [
+                                          "select",
+                                          {
+                                            "name": "requirement",
+                                            "id": "requirement",
+                                            "required": "",
+                                            "style": "padding-left: 30px;"
+                                          },
+                                          [
+                                            "\n",
+                                            [
+                                              "option",
+                                              { "value": "" },
+                                              ["Select Requirement*"]
+                                            ],
+                                            "\n",
+                                            [
+                                              "option",
+                                              { "value": "web" },
+                                              ["Website Development"]
+                                            ],
+                                            "\n",
+                                            [
+                                              "option",
+                                              { "value": "graphic" },
+                                              ["App Development"]
+                                            ],
+                                            "\n",
+                                            [
+                                              "option",
+                                              { "value": "video" },
+                                              ["CRM Development"]
+                                            ],
+                                            "\n"
+                                          ]
+                                        ],
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "help-block with-errors" },
+                                          []
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "form-group col-sm-6" },
+                                      [
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "formicon" },
+                                          [
+                                            [
+                                              "i",
+                                              {
+                                                "class": "fas fa-file-alt",
+                                                "style": "padding-top: 5px;color: #757575;"
+                                              },
+                                              []
+                                            ],
+                                            " "
+                                          ]
+                                        ],
+                                        "\n",
+                                        [
+                                          "select",
+                                          {
+                                            "name": "requirement",
+                                            "id": "requirement",
+                                            "required": "",
+                                            "style": "padding-left: 30px;"
+                                          },
+                                          [
+                                            "\n",
+                                            [
+                                              "option",
+                                              { "value": "" },
+                                              ["Your Budget Range*"]
+                                            ],
+                                            "\n",
+                                            [
+                                              "option",
+                                              { "value": "web" },
+                                              ["Website Development"]
+                                            ],
+                                            "\n",
+                                            [
+                                              "option",
+                                              { "value": "graphic" },
+                                              ["App Development"]
+                                            ],
+                                            "\n",
+                                            [
+                                              "option",
+                                              { "value": "video" },
+                                              ["CRM Development"]
+                                            ],
+                                            "\n"
+                                          ]
+                                        ],
+                                        "\n",
+                                        [
+                                          "div",
+                                          { "class": "help-block with-errors" },
+                                          []
+                                        ],
+                                        "\n"
+                                      ]
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  { "class": "form-group" },
+                                  [
+                                    "\n",
+                                    [
+                                      "textarea",
+                                      {
+                                        "id": "message",
+                                        "rows": "5",
+                                        "placeholder": "Enter your message",
+                                        "required": ""
+                                      },
+                                      []
+                                    ],
+                                    "\n",
+                                    [
+                                      "div",
+                                      { "class": "help-block with-errors" },
+                                      []
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "button",
+                                  {
+                                    "type": "button",
+                                    "class": "bg-btn5 smllbtnn lnk"
+                                  },
+                                  ["Submit"]
+                                ],
+                                "\n",
+                                [
+                                  "div",
+                                  {
+                                    "id": "msgSubmit",
+                                    "class": "h3 text-center hidden"
+                                  },
+                                  []
+                                ],
+                                "\n",
+                                ["div", { "class": "clearfix" }, []],
+                                "\n",
+                                [
+                                  "p",
+                                  { "class": "trm" },
+                                  [
+                                    ["i", { "class": "fas fa-lock" }, []],
+                                    "We hate spam, and we respect your privacy."
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    [
+      "section",
+      { "class": "service-section-app pad-tb dark-bg2" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "row justify-content-center" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-12" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "common-heading ptag" },
+                      [
+                        "\n",
+                        ["h2", {}, ["What Exactly We Do Here - IT Services"]],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "mb30" },
+                          [
+                            "We create pixel-perfect websites, CRM and applications! from initial planning to going live and beyond; we do all the heavy-lifting to make your online presence a big reality!"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "row upset" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-4 col-md-6 mt30 wow fadeIn" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "service-card-app hoshd" },
+                      [
+                        "\n",
+                        ["h4", {}, ["Applications  Development"]],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "-service-list mt10" },
+                          [
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["iOS"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["Android"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["Flutter"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                " ",
+                                ["a", { "href": "#" }, ["Cross Platform"]],
+                                " "
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "tec-icon mt30" },
+                          [
+                            "\n",
+                            [
+                              "ul",
+                              { "class": "servc-icon-sldr" },
+                              [
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/android.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ],
+                                        " "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/apple.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ],
+                                        " "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/tablet.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ],
+                                        " "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "mt20" },
+                          [
+                            "Native Android & iOS Applications Design & Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "a",
+                          {
+                            "href": "javascript:void(0)",
+                            "class": "mt20 link-prbs"
+                          },
+                          [
+                            "Read More ",
+                            [
+                              "i",
+                              { "class": "fas fa fa-arrow-circle-right" },
+                              []
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-4 col-md-6 mt30 wow fadeIn" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "service-card-app hoshd" },
+                      [
+                        "\n",
+                        ["h4", {}, ["Website Development"]],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "-service-list mt10" },
+                          [
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["UI/UX"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["PHP"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["Java"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["WordPress"]]]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "tec-icon mt30" },
+                          [
+                            "\n",
+                            [
+                              "ul",
+                              { "class": "servc-icon-sldr" },
+                              [
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/ux.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/php.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/java.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/wordpress.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "mt20" },
+                          [
+                            "Unique online website, platforms and web portals development."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "a",
+                          {
+                            "href": "javascript:void(0)",
+                            "class": "mt20 link-prbs"
+                          },
+                          [
+                            "Read More ",
+                            [
+                              "i",
+                              { "class": "fas fa fa-arrow-circle-right" },
+                              []
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-4 col-md-6 mt30 wow fadeIn" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "service-card-app hoshd" },
+                      [
+                        "\n",
+                        ["h4", {}, ["eCommerce Development"]],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "-service-list mt10" },
+                          [
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["Magento"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["Shopify"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["Woo-commerce"]]]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "tec-icon mt30" },
+                          [
+                            "\n",
+                            [
+                              "ul",
+                              { "class": "servc-icon-sldr" },
+                              [
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/magento.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/shopify.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/woocommerce.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "mt20" },
+                          [
+                            "B2B, B2C, Marketplace & Muti-Vendor eCommerce Solutions."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "a",
+                          {
+                            "href": "javascript:void(0)",
+                            "class": "mt20 link-prbs"
+                          },
+                          [
+                            "Read More ",
+                            [
+                              "i",
+                              { "class": "fas fa fa-arrow-circle-right" },
+                              []
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-4 col-md-6 mt30 wow fadeIn" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "service-card-app hoshd" },
+                      [
+                        "\n",
+                        ["h4", {}, ["ERP & CRM Development"]],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "-service-list mt10" },
+                          [
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["ERP"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["CRM"]], " "]
+                            ],
+                            "\n",
+                            ["li", {}, [" ", ["a", { "href": "#" }, ["HRM"]]]],
+                            "\n",
+                            ["li", {}, [" ", ["a", { "href": "#" }, ["POS"]]]],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "tec-icon mt30" },
+                          [
+                            "\n",
+                            [
+                              "ul",
+                              { "class": "servc-icon-sldr" },
+                              [
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/magento.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/shopify.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/woocommerce.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "mt20" },
+                          [
+                            "B2B, B2C, Marketplace & Muti-Vendor eCommerce Solutions."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "a",
+                          {
+                            "href": "javascript:void(0)",
+                            "class": "mt20 link-prbs"
+                          },
+                          [
+                            "Read More ",
+                            [
+                              "i",
+                              { "class": "fas fa fa-arrow-circle-right" },
+                              []
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-4 col-md-6 mt30 wow fadeIn" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "service-card-app hoshd" },
+                      [
+                        "\n",
+                        ["h4", {}, ["Digital Marketing"]],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "-service-list mt10" },
+                          [
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["SEO"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["SMO"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["PPC"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["PPC"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["Google Ads"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                " ",
+                                ["a", { "href": "#" }, ["YouTube Ads"]],
+                                " "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                " ",
+                                ["a", { "href": "#" }, ["Facebook Ads"]],
+                                " "
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "tec-icon mt30" },
+                          [
+                            "\n",
+                            [
+                              "ul",
+                              { "class": "servc-icon-sldr" },
+                              [
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/magento.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/shopify.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/woocommerce.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "mt20" },
+                          [
+                            "B2B, B2C, Marketplace & Muti-Vendor eCommerce Solutions."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "a",
+                          {
+                            "href": "javascript:void(0)",
+                            "class": "mt20 link-prbs"
+                          },
+                          [
+                            "Read More ",
+                            [
+                              "i",
+                              { "class": "fas fa fa-arrow-circle-right" },
+                              []
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-4 col-md-6 mt30 wow fadeIn" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "service-card-app hoshd" },
+                      [
+                        "\n",
+                        ["h4", {}, ["Server & Hosting"]],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "-service-list mt10" },
+                          [
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                " ",
+                                ["a", { "href": "#" }, ["VPS Server "]],
+                                " "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                " ",
+                                ["a", { "href": "#" }, ["Cloud Server "]],
+                                " "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                " ",
+                                ["a", { "href": "#" }, ["Dedicated Servers"]]
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "tec-icon mt30" },
+                          [
+                            "\n",
+                            [
+                              "ul",
+                              { "class": "servc-icon-sldr" },
+                              [
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/magento.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/shopify.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/woocommerce.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "mt20" },
+                          [
+                            "B2B, B2C, Marketplace & Muti-Vendor eCommerce Solutions."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "a",
+                          {
+                            "href": "javascript:void(0)",
+                            "class": "mt20 link-prbs"
+                          },
+                          [
+                            "Read More ",
+                            [
+                              "i",
+                              { "class": "fas fa fa-arrow-circle-right" },
+                              []
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-4 col-md-6 mt30 wow fadeIn" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "service-card-app hoshd" },
+                      [
+                        "\n",
+                        ["h4", {}, ["Game Development"]],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "-service-list mt10" },
+                          [
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["Casino"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["Rummy"]], " "]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["Roulette"]]]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["Aviator"]]]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["Dragon tiger"]]]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [" ", ["a", { "href": "#" }, ["Teen Patti"]]]
+                            ],
+                            "\n",
+                            ["li", {}, [" ", ["a", { "href": "#" }, ["Ludo"]]]],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "tec-icon mt30" },
+                          [
+                            "\n",
+                            [
+                              "ul",
+                              { "class": "servc-icon-sldr" },
+                              [
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/magento.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/shopify.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "li",
+                                  {},
+                                  [
+                                    [
+                                      "a",
+                                      { "href": "#" },
+                                      [
+                                        [
+                                          "div",
+                                          { "class": "img-iconbb" },
+                                          [
+                                            [
+                                              "img",
+                                              {
+                                                "src": "/images/icons/woocommerce.svg",
+                                                "alt": "img"
+                                              },
+                                              []
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "mt20" },
+                          [
+                            "B2B, B2C, Marketplace & Muti-Vendor eCommerce Solutions."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "a",
+                          {
+                            "href": "javascript:void(0)",
+                            "class": "mt20 link-prbs"
+                          },
+                          [
+                            "Read More ",
+                            [
+                              "i",
+                              { "class": "fas fa fa-arrow-circle-right" },
+                              []
+                            ]
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    [
+      "section",
+      { "class": "service pad-tb" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "row" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-5" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "image-block upset bg-shape" },
+                      [
+                        " ",
+                        [
+                          "img",
+                          {
+                            "src": "/images/aditya-gupta-noida-business-solutions-home-images.png",
+                            "alt": "image",
+                            "class": "img-fluid"
+                          },
+                          [" "]
+                        ]
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-7 block-1" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "common-heading text-l pl25" },
+                      [
+                        "\n",
+                        ["h2", {}, ["Business Solutions"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            " From Startup to well established businesses - We design web presence, CRM, Softwares, Apps and Business Management Systems. "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "h5",
+                          { "class": "mt20 mb10" },
+                          ["Delivering IT & Software Development Services"]
+                        ],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "list-style-" },
+                          [
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "CMS Website Development - Unique online website, development."
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Platforms & Portal Development - Unique onlineplatforms & web portals development."
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Application Development - Native Android & iOS Applications Design & Development"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "eCommerce Development - B2B, B2C, Marketplace & Muti-Vendor eCommerce Solutions."
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "CRM Development - CRM & Internal Office operation system development."
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Digital Marketing - SEO, SMO, PPC, Facebook & Google Advertising Services."
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Server & Hosting - Shared & Dedicated servers and hosting services & support"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Game Development - Ludo, Teen Patti, Colour Prediction, Casino, Rummy etc."
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "IT Consulting - Digital transformation consulting, IT strategy consulting etc."
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "niwaxbtnvideo mt30" },
+                          [
+                            "\n",
+                            [
+                              "button",
+                              {
+                                "type": "submit",
+                                "class": "bg-btn5 smllbtnn lnk",
+                                "name": "#",
+                                "value": "Update cart"
+                              },
+                              ["Read More "]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    [
+      "section",
+      { "class": "service pad-tb" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "row" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-12 block-1" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "common-heading text-l pl25" },
+                      [
+                        "\n",
+                        ["h3", {}, ["What Exactly We Do Here - IT Services"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            " We create pixel-perfect websites, CRM and applications! from initial planning to going live and beyond; we do all the heavy-lifting to make your online presence a big reality! "
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    [
+      "section",
+      { "class": "service pad-tb" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "row" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-7 block-1" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "common-heading text-l pl25" },
+                      [
+                        "\n",
+                        ["h2", {}, ["Marketing Solutions"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Marketing consulting to campaign planning - SEM, Google & Facebook Advertising & Advanced Integrated Marketing Services. "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Content Strategy, Design Consulting & Social Media Marketing "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "h5",
+                          { "class": "mt20 mb10" },
+                          ["Top Marketing Platform, Channels & Methods"]
+                        ],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "list-style-" },
+                          [
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Google Marketing - Google Adwords PPC & Youtube Marketing"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Search Engine Marketing - SEO, SEM & Keywords search optimisations"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Social Media Marketing- Facebook, Instagram & More Channel Marketing"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Consumer & Market Research - Product, Consumer, Marketing, Research Work"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Content Development - Web Content, Landing Pages, Emailers, Post Design."
+                              ]
+                            ],
+                            "\n",
+                            ["li", {}, ["Content Marketing"]],
+                            "\n",
+                            ["li", {}, ["Website Marketing"]],
+                            "\n",
+                            ["li", {}, ["Apps Promotions"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "niwaxbtnvideo mt30" },
+                          [
+                            "\n",
+                            [
+                              "button",
+                              {
+                                "type": "submit",
+                                "class": "bg-btn5 smllbtnn lnk",
+                                "name": "digital-marketing-solutions",
+                                "value": "Update cart"
+                              },
+                              ["Read More Details "]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-5" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "image-block upset bg-shape" },
+                      [
+                        " ",
+                        [
+                          "img",
+                          {
+                            "src": "/images/aditya-gupta-noida-marketing-solutions-images-digital-marketing.png",
+                            "alt": "image",
+                            "class": "img-fluid"
+                          },
+                          [" "]
+                        ]
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    [
+      "section",
+      { "class": "service pad-tb" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "row" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-5" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "image-block upset bg-shape" },
+                      [
+                        " ",
+                        [
+                          "img",
+                          {
+                            "src": "/images/aditya-gupta-noida-technology-solutions.png",
+                            "alt": "image",
+                            "class": "img-fluid"
+                          },
+                          [" "]
+                        ]
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-7 block-1" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "common-heading text-l pl25" },
+                      [
+                        "\n",
+                        ["h2", {}, ["Technology Solutions"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Scale at Speed with Path-Breaking Technology Solutions"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "With changing world of technology we work on latest technology stacks - PHP, CI, MERS, MEANS, Flutter, NodeJS, React and more.."
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "h5",
+                          { "class": "mt20 mb10" },
+                          [
+                            "Software Design, Development Platforms,\r\nTechnologies & Languages"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "ul",
+                          { "class": "list-style-" },
+                          [
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Design - Photoshop, Illustrator, Adobe XD, After Effects, Sketch"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Mobile App - Kotlin, Java, Swift, Objective C, Flutter, React Native"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Frontend - JavaScript, TypeScript, HTML5, CSS3, Angular, React"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Backend - Core Php, Coordinator, Laravel, Node.js"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              ["Database - MySQL/MariaDB, MongoDB, Firebase"]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Blockchain - Ethereum, Tierion, Hyperledger, Solc"
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "li",
+                              {},
+                              [
+                                "Testing - Selenium WebDriver, Appium, Apache JMeter, BrowserStack"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "niwaxbtnvideo mt30" },
+                          [
+                            "\n",
+                            [
+                              "button",
+                              {
+                                "type": "submit",
+                                "class": "bg-btn5 smllbtnn lnk",
+                                "name": "#",
+                                "value": "Update cart"
+                              },
+                              ["Read More "]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    [
+      "section",
+      { "class": "service pad-tb" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "row" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-4" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "image-block upset bg-shape" },
+                      [
+                        " ",
+                        [
+                          "img",
+                          {
+                            "src": "/images/aditya-gupta-noida-technology-solutions.png",
+                            "alt": "image",
+                            "class": "img-fluid"
+                          },
+                          [" "]
+                        ]
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "col-lg-8 block-1" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "common-heading text-l pl25" },
+                      [
+                        "\n",
+                        ["h2", {}, ["ON-DEMAND SOLUTIONS"]],
+                        "\n",
+                        [
+                          "h5",
+                          { "class": "mt20 mb10" },
+                          [
+                            " OUR ADVANCED ON-DEMAND WEBSITE & APP DEVELOPMENT SOLUTIONS FOR ALL YOUR BUSINESS NEEDS"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "Give wings to your business venture with our advanced mobile and on-demand app development services. We provide end-to-end solutions, tailored for all your business needs. Enter any industry ranging from ride-hailing to food delivery with ease with our stellar design and development services. Our team of expert development and testing team carefully design, develop and thoroughly test the product for optimum performance and ensure a smooth digital path for your venture. Let’s begin your digital journey today!"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "niwaxbtnvideo mt30" },
+                          [
+                            "\n",
+                            [
+                              "button",
+                              {
+                                "type": "submit",
+                                "class": "bg-btn5 smllbtnn lnk",
+                                "name": "#",
+                                "value": "Update cart"
+                              },
+                              ["Read More Details "]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    ["react-footer", {}, []],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n"
+  ],
+  "styles": [
+    "\n  #whatsapp-float {\n    position: fixed;\n    bottom: 80px;   /* Desktop view */\n    right: 20px;\n    z-index: 9999;\n  }\n\n  /* Mobile view adjustment */\n  @media (max-width: 768px) {\n    #whatsapp-float {\n      bottom: 134px;\n      right: 4px;\n    }\n  }\n",
+    "\n/* ===== MOBILE EMI LOCKER PREMIUM SIDE MENU (FIXED) ===== */\n\n.premium-mobile-menu{\n  width:100vw!important;\n  max-width:100vw!important;\n  background:linear-gradient(180deg,#f9fbff,#eef3ff);\n  border-right:1px solid rgba(15,45,90,.08);\n  overflow-y:auto;\n}\n\n/* Header */\n.premium-menu-header{\n  padding:16px!important;\n  border-bottom:1px solid rgba(0,0,0,.06);\n}\n.premium-menu-header .btn-close{\n  background:#eef2ff;\n  border-radius:50%;\n  padding:8px;\n}\n\n/* Body */\n.premium-menu-body{\n  padding:16px!important;\n}\n\n/* Profile Card */\n.premium-menu-body .profile-box{\n  background:#ffffff;\n  border-radius:20px;\n  padding:16px;\n  box-shadow:0 20px 45px rgba(15,45,90,.08);\n}\n.premium-menu-body .profile-box img{\n  width:96px;\n  height:96px;\n  border-radius:50%;\n  border:3px solid #e6ecff;\n}\n.premium-menu-body .profile-box h5{\n  margin-top:10px;\n  font-size:20px;\n  font-weight:900;\n  color:#081a3a;\n}\n\n/* Connect Box */\n\n/* MENU LIST FIX (NO CUTTING / NO OVERFLOW) */\n.premium-menu-body .phoneurlbox{\n  margin-top:18px;\n}\n.premium-menu-body .phoneurlbox .nav-item{\n  margin-bottom:10px;\n}\n.premium-menu-body .phoneurlbox .nav-link{\n  display:flex;\n  align-items:center;\n  justify-content:space-between;\n  background:#ffffff;\n  border-radius:10px;\n  padding:10px 16px;\n  box-shadow:0 14px 36px rgba(15,45,90,.06);\n}\n.premium-menu-body .phoneurlbox .nav-link span{\n  font-weight:800;\n  font-size:15px;\n  color:#081a3a;\n  white-space:normal;\n}\n.premium-menu-body .phoneurlbox img.urlicon{\n  width:22px;\n  opacity:.55;\n}\n.premium-menu-body .phoneurlbox .arrow-icon-set{\n  width:14px;\n  opacity:.6;\n}\n\n/* Section separation */\n.premium-menu-body ul.navbar-nav{\n  margin-bottom:22px;\n}\n\n/* Footer */\n.premium-menu-body .copyrightfooter{\n  margin-top:24px;\n  text-align:center;\n  font-size:12px;\n  font-weight:700;\n  color:#475569;\n}\n\n/* MOBILE FIXES */\n@media (max-width:480px){\n  .premium-mobile-menu{\n    width:100vw!important;\n    max-width:100vw!important;\n  }\n  .premium-menu-body{\n    padding:14px!important;\n  }\n}\n",
+    "\n/* ---------- Premium Center Modal (scoped) ---------- */\n#aditya-premium2-backdrop{\n  position:fixed; inset:0; background:rgba(6,18,48,0.45); backdrop-filter: blur(6px) saturate(120%);\n  display:none; align-items:center; justify-content:center; z-index:999999;\n}\n#aditya-premium2-backdrop.show{ display:flex; animation:ap-fade .36s ease-out; }\n\n@keyframes ap-fade { from {opacity:0; transform:translateY(10px)} to {opacity:1; transform:translateY(0)} }\n\n/* Modal card */\n#aditya-premium2 {\n  width:920px; max-width:94vw; border-radius:18px; overflow:hidden;\n  display:grid; grid-template-columns:420px 1fr; gap:0; box-shadow: 0 30px 80px rgba(8,25,70,0.36);\n  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,252,255,0.98));\n  border: 1px solid rgba(255,255,255,0.12);\n  transform-origin:center center;\n}\n\n/* Left visual panel */\n#aditya-premium2 .left {\n  background: linear-gradient(170deg,#071a45 0%, #0b5bd8 100%);\n  color:#fff; padding:24px; display:flex; flex-direction:column; justify-content:center; gap:12px;\n  position:relative; overflow:hidden;\n}\n#aditya-premium2 .left .logo { display:flex; gap:10px; align-items:center; }\n#aditya-premium2 .left .logo .dot { width:44px; height:44px; border-radius:8px; background:rgba(255,255,255,0.12); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; }\n#aditya-premium2 .left h3{ margin:0; font-size:20px; letter-spacing:0.2px; }\n#aditya-premium2 .left p{ margin:0; color:rgba(255,255,255,0.92); opacity:0.95; font-size:13px; line-height:1.35; }\n\n/* Left image */\n#aditya-premium2 .left .illustration{\n  position:absolute; right:-10px; bottom:-8px; width:260px; opacity:0.16; pointer-events:none;\n}\n#aditya-premium2 .left .ill-img{\n  width:260px; height:auto; object-fit:contain; display:block; filter: drop-shadow(0 14px 40px rgba(2,6,23,0.18));\n}\n\n/* Right form panel */\n#aditya-premium2 .right { padding:20px 22px; display:flex; flex-direction:column; gap:10px; position:relative; }\n#aditya-premium2 .hdr { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }\n#aditya-premium2 .hdr h4{ margin:0; font-size:18px; color:#071a45; letter-spacing:0.2px; }\n#aditya-premium2 .hdr p{ margin:0; color:#6b7280; font-size:13px; }\n\n.close2 { position:absolute; right:14px; top:12px; border:0; background:transparent; font-size:20px; color:#334155; cursor:pointer; padding:6px; border-radius:8px; }\n.close2:hover{ background:rgba(10,20,48,0.04); }\n\n/* form inputs */\n.ap-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }\n.ap-field{ display:flex; flex-direction:column; gap:6px; }\n.ap-field label{ font-size:12px; color:#475569; font-weight:700; letter-spacing:0.2px; }\n.ap-field input, .ap-field textarea, .ap-select {\n  padding:11px 12px; border-radius:10px; border:1px solid rgba(15,45,90,0.06);\n  font-size:14px; outline:none; background:#fff;\n  box-shadow: 0 8px 22px rgba(15,45,90,0.03);\n}\n.ap-field input:focus, .ap-field textarea:focus, .ap-select:focus { box-shadow: 0 14px 40px rgba(11,78,215,0.08); border-color: rgba(11,78,215,0.18); }\n\n.ap-field textarea{ min-height:84px; resize:vertical; }\n\n.select-inline{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:6px; }\n\n/* actions */\n.actions { display:flex; gap:10px; align-items:center; margin-top:6px; }\n.btn2 { padding:12px 14px; border-radius:12px; font-weight:800; cursor:pointer; border:0; }\n.btn-primary2 { background: linear-gradient(90deg,#0b63df,#0f6ee6); color:#fff; box-shadow: 0 18px 48px rgba(11,78,215,0.12); }\n.btn-light2 { background:transparent; color:#0b63df; border:1px solid rgba(11,78,215,0.08); min-width:110px; }\n\n/* small footer note */\n.ap-note{ font-size:12px; color:#64748b; margin-top:6px; }\n\n/* success screen */\n.ap-success { display:none; padding:22px; text-align:center; }\n.ap-success.show { display:block; }\n\n/* small responsive */\n@media (max-width:880px){\n  #aditya-premium2 { width:96vw; grid-template-columns:1fr; border-radius:14px; }\n  #aditya-premium2 .left{ padding:18px; min-height:120px; display:flex; align-items:flex-start; }\n  #aditya-premium2 .left .illustration{ position:absolute; right:6px; bottom:6px; width:160px; opacity:0.12; }\n  #aditya-premium2 .right{ padding:16px; }\n  .ap-row{ grid-template-columns:1fr; }\n  .select-inline{ grid-template-columns:1fr; }\n  #aditya-premium2 .left {\n    display: none;\n}\n  div#aditya-premium2 {\n        height: 85vh;\n        overflow: auto;\n        padding: 15px 0;\n        margin-top: 20px;\n}\n}\n  #aditya-premium2 .left {\n    background-image: url(https://mobileemilocker.com/images/aditya-crm-ads-image.svg) !important;\n    background-size: cover;\n  }\n"
+  ]
+}

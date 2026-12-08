@@ -1,0 +1,981 @@
+{
+  "title": "Mobile EMI Locker Pricing — Build Your EMI App (₹5L to ₹15L) | Aditya Gupta, Founder & CEO – Devolyt Technologies",
+  "links": [
+    { "rel": "canonical", "href": "/pricing" },
+    {
+      "href": "/Mobile-EMI-Locker.svg",
+      "rel": "icon",
+      "type": "image/svg+xml"
+    },
+    { "href": "/css/bootstrap.min.css", "rel": "stylesheet" },
+    { "href": "/css/plugin.min.css", "rel": "stylesheet" },
+    {
+      "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css",
+      "rel": "stylesheet"
+    },
+    {
+      "href": "https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@400;600;800;900&display=swap",
+      "rel": "stylesheet"
+    },
+    { "href": "/css/style.css?v=1", "rel": "stylesheet" },
+    { "href": "/css/responsive.css", "rel": "stylesheet" },
+    { "href": "/css/darkmode.css", "rel": "stylesheet" }
+  ],
+  "meta": [
+    { "charset": "utf-8" },
+    {
+      "name": "description",
+      "content": "Compare Mobile EMI Locker app development plans designed by Aditya Gupta (Founder & CEO – Devolyt Technologies). Get Distributor, Retailer, Customer Apps & Super Admin Panel with 1-year server, support & maintenance."
+    },
+    {
+      "name": "keywords",
+      "content": "Aditya Gupta, Mobile EMI Locker pricing, EMI Locker app cost, Distributor app, Retailer app, Customer app, Super Admin Panel, Devolyt Technologies, EMI Lock system, mobile app development India"
+    },
+    { "name": "author", "content": "Devolyt Technologies Private Limited" },
+    { "name": "viewport", "content": "width=device-width, initial-scale=1.0" },
+    { "http-equiv": "X-UA-Compatible", "content": "IE=edge" },
+    { "name": "theme-color", "content": "#0c53d8" },
+    {
+      "property": "og:title",
+      "content": "Mobile EMI Locker Pricing — Plans by Aditya Gupta (Devolyt Technologies)"
+    },
+    {
+      "property": "og:description",
+      "content": "Discover transparent EMI Locker app development plans crafted by Aditya Gupta, Founder & CEO of Devolyt Technologies. Full setup, 1-year support, and maintenance included."
+    },
+    { "property": "og:type", "content": "website" },
+    { "property": "og:url", "content": "https://mobileemilocker.com/pricing" },
+    {
+      "property": "og:image",
+      "content": "https://mobileemilocker.com/Mobile-EMI-Locker.svg"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Mobile EMI Locker — Devolyt Technologies"
+    },
+    { "name": "twitter:card", "content": "summary_large_image" },
+    {
+      "name": "twitter:title",
+      "content": "Mobile EMI Locker Pricing — Plans by Aditya Gupta"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Compare Mobile EMI Locker app plans from ₹5L to ₹15L. Designed by Aditya Gupta, Founder & CEO – Devolyt Technologies."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://mobileemilocker.com/Mobile-EMI-Locker.svg"
+    },
+    { "name": "robots", "content": "index, follow" }
+  ],
+  "scripts": [
+    {
+      "schema": "\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Product\",\n    \"name\": \"Mobile EMI Locker — App Development\",\n    \"image\": \"https://mobileemilocker.com/Mobile-EMI-Locker.svg\",\n    \"description\": \"Mobile EMI Locker apps designed by Aditya Gupta — including Distributor, Retailer & Customer Apps with Super Admin. Comes with 1-year server, support, and maintenance.\",\n    \"brand\": {\n      \"@type\": \"Organization\",\n      \"name\": \"Devolyt Technologies Private Limited\",\n      \"url\": \"https://devolyt.com\"\n    },\n    \"offers\": [\n      { \"@type\": \"Offer\", \"name\": \"Plan – 01\", \"priceCurrency\": \"INR\", \"price\": \"1500000\", \"availability\": \"https://schema.org/InStock\" },\n      { \"@type\": \"Offer\", \"name\": \"Plan – 02\", \"priceCurrency\": \"INR\", \"price\": \"800000\",  \"availability\": \"https://schema.org/InStock\" },\n      { \"@type\": \"Offer\", \"name\": \"Plan – 03\", \"priceCurrency\": \"INR\", \"price\": \"500000\",  \"availability\": \"https://schema.org/InStock\" }\n    ]\n  }\n  "
+    },
+    {
+      "schema": "\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"FAQPage\",\n    \"mainEntity\": [{\n      \"@type\": \"Question\",\n      \"name\": \"Is the pricing one-time or monthly?\",\n      \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"One-time pricing. You pay once and get 1-year server, support and maintenance. No monthly fee.\" }\n    },{\n      \"@type\": \"Question\",\n      \"name\": \"What happens after 1 year of support?\",\n      \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"You can renew hosting & support at a minimal annual fee. Your apps and panel continue to work even if you skip renewal.\" }\n    },{\n      \"@type\": \"Question\",\n      \"name\": \"Do I get source code?\",\n      \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Source code is part of Plan – 01 only (15 Lakhs). Other plans include full access without raw source.\" }\n    },{\n      \"@type\": \"Question\",\n      \"name\": \"Can I upgrade my plan later?\",\n      \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Yes, upgrade anytime by paying the difference amount.\" }\n    },{\n      \"@type\": \"Question\",\n      \"name\": \"Are API integrations included?\",\n      \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Justdial/Sulekha/Facebook lead APIs are included in Plan – 02 and Plan – 01.\" }\n    },{\n      \"@type\": \"Question\",\n      \"name\": \"What payment modes do you accept?\",\n      \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"UPI and Bank Transfer are supported. GST invoice available.\" }\n    },{\n      \"@type\": \"Question\",\n      \"name\": \"Who created these Mobile EMI Locker pricing plans?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"These Mobile EMI Locker pricing plans are designed by Aditya Gupta, Founder & CEO of Devolyt Technologies, based on real EMI business requirements and project experience.\"\n      }\n    },{\n      \"@type\": \"Question\",\n      \"name\": \"How can I contact Devolyt Technologies for EMI Locker pricing?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"You can contact Devolyt Technologies at +91 8882653043, request a demo from the website, or chat on WhatsApp for Mobile EMI Locker pricing and project discussion.\"\n      }\n    }]\n  }\n  "
+    },
+    {
+      "schema": "\n  {\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"Organization\",\n        \"@id\": \"https://mobileemilocker.com/#organization\",\n        \"name\": \"Devolyt Technologies Private Limited\",\n        \"url\": \"https://mobileemilocker.com/\",\n        \"logo\": {\n          \"@type\": \"ImageObject\",\n          \"url\": \"https://mobileemilocker.com/Mobile-EMI-Locker.svg\"\n        },\n        \"telephone\": \"+91-8882653043\",\n        \"contactPoint\": {\n          \"@type\": \"ContactPoint\",\n          \"telephone\": \"+91-8882653043\",\n          \"contactType\": \"sales\",\n          \"areaServed\": \"IN\",\n          \"availableLanguage\": [\"en\", \"hi\"]\n        },\n        \"sameAs\": [\n          \"https://devolyt.com\",\n          \"https://adityacrm.com\",\n          \"https://www.instagram.com/aditya.crm\",\n          \"https://www.linkedin.com/in/aditya-gupta\",\n          \"https://adityagupta.co.in\"\n        ]\n      },\n      {\n        \"@type\": \"Person\",\n        \"@id\": \"https://mobileemilocker.com/#founder\",\n        \"name\": \"Aditya Gupta\",\n        \"jobTitle\": \"Founder & CEO\",\n        \"worksFor\": {\n          \"@id\": \"https://mobileemilocker.com/#organization\"\n        },\n        \"url\": \"https://adityagupta.co.in\",\n        \"sameAs\": [\n          \"https://www.instagram.com/aditya.crm\",\n          \"https://www.linkedin.com/in/aditya-gupta\",\n          \"https://adityagupta.co.in\"\n        ]\n      },\n      {\n        \"@type\": \"WebSite\",\n        \"@id\": \"https://mobileemilocker.com/#website\",\n        \"url\": \"https://mobileemilocker.com/\",\n        \"name\": \"Mobile EMI Locker\",\n        \"publisher\": {\n          \"@id\": \"https://mobileemilocker.com/#organization\"\n        }\n      },\n      {\n        \"@type\": \"WebPage\",\n        \"@id\": \"https://mobileemilocker.com/pricing#webpage\",\n        \"url\": \"https://mobileemilocker.com/pricing\",\n        \"name\": \"Mobile EMI Locker Pricing — Plans by Aditya Gupta\",\n        \"description\": \"Compare Mobile EMI Locker app development pricing plans by Aditya Gupta at Devolyt Technologies, including Distributor, Retailer & Customer Apps with Super Admin panel and one-year hosting & support.\",\n        \"isPartOf\": {\n          \"@id\": \"https://mobileemilocker.com/#website\"\n        },\n        \"about\": [\n          \"Mobile EMI Locker App Development\",\n          \"Pricing & Plans\",\n          \"Aditya Gupta — Founder & CEO\",\n          \"EMI Locker services\",\n          \"Contact details\",\n          \"FAQs\"\n        ],\n        \"publisher\": {\n          \"@id\": \"https://mobileemilocker.com/#organization\"\n        }\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://mobileemilocker.com/#emilocker-service\",\n        \"name\": \"Mobile EMI Locker App Development\",\n        \"provider\": {\n          \"@id\": \"https://mobileemilocker.com/#organization\"\n        },\n        \"areaServed\": \"IN\",\n        \"serviceType\": \"Mobile EMI Locker app & ecosystem development\",\n        \"url\": \"https://mobileemilocker.com/mobile-emi-locker-app-development\",\n        \"offers\": {\n          \"@type\": \"Offer\",\n          \"url\": \"https://mobileemilocker.com/pricing\",\n          \"priceCurrency\": \"INR\",\n          \"availability\": \"https://schema.org/InStock\"\n        }\n      }\n    ]\n  }\n  "
+    },
+    {
+      "code": "\n/* reveal on scroll (no library) */\n(function(){\n  const sec = document.getElementById('cta-consult');\n  if(!sec) return;\n  const io = new IntersectionObserver((e)=>{\n    e.forEach(x=>{\n      if(x.isIntersecting){ sec.classList.add('in'); io.unobserve(sec); }\n    });\n  }, {threshold:.2});\n  io.observe(sec);\n})();\n"
+    },
+    {
+      "src": "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"
+    },
+    {
+      "src": "https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"
+    }
+  ],
+  "nodes": [
+    "\n",
+    ["react-header", {}, []],
+    "\n",
+    "\n",
+    [
+      "section",
+      { "id": "mel-pricing", "class": "mel-pricing" },
+      [
+        "\n",
+        [
+          "div",
+          { "class": "mel-wrap" },
+          [
+            "\n",
+            [
+              "header",
+              { "class": "mel-head" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "mel-kicker" },
+                  ["Transparent Pricing • One‑Time Cost • 1‑Year Included"]
+                ],
+                "\n",
+                ["h2", {}, ["Choose Your Mobile EMI Locker Plan"]],
+                "\n",
+                [
+                  "p",
+                  {},
+                  [
+                    "Get complete ready‑made apps for Distributors, Retailers & Customers with one powerful Super Admin Panel.\n        Each plan includes 1‑year server, support, and maintenance — no hidden cost, full setup done for you."
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n",
+            [
+              "div",
+              { "class": "mel-grid" },
+              [
+                "\n",
+                "\n",
+                [
+                  "article",
+                  { "class": "mel-card" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "mel-top" },
+                      [
+                        "\n",
+                        ["span", { "class": "mel-pill" }, ["Plan — 01"]],
+                        "\n",
+                        [
+                          "h3",
+                          { "class": "mel-price" },
+                          [
+                            ["i", { "class": "fas fa-rupee-sign" }, []],
+                            " 5,00,000 ",
+                            ["small", {}, ["/ one-time"]]
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "mel-sub" },
+                          ["Core Android apps with Super Admin"]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      { "class": "mel-list" },
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Distributor Android App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "off" },
+                          [
+                            ["i", { "class": "far fa-times-circle" }, []],
+                            " Distributor iOS App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Retailer Android App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "off" },
+                          [
+                            ["i", { "class": "far fa-times-circle" }, []],
+                            " Retailer iOS App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Customer Android App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "off" },
+                          [
+                            ["i", { "class": "far fa-times-circle" }, []],
+                            " Customer iOS App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Business Website"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "off" },
+                          [
+                            ["i", { "class": "far fa-times-circle" }, []],
+                            " Distributor / Retailer Web Panels"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " eMandate"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " ZTE - Zero Touch Enrollment"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Super Admin Panel"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " 01 Year Server"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " 01 Year Maintenance & Support"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "mel-stack" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "mel-stack-title" },
+                          ["Technology Stack"]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "mel-chips" },
+                          [
+                            "\n",
+                            ["span", {}, ["Kotlin (Android App)"]],
+                            ["span", {}, ["HTML & CSS"]],
+                            ["span", {}, ["NodeJS APIs"]],
+                            ["span", {}, ["MongoDB"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "a",
+                      {
+                        "href": "/mobile-emi-locker-app-development",
+                        "class": "mel-cta"
+                      },
+                      ["View more Details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                "\n",
+                [
+                  "article",
+                  { "class": "mel-card mel-featured" },
+                  [
+                    "\n",
+                    ["div", { "class": "mel-featured-badge" }, ["Recommended"]],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "mel-top" },
+                      [
+                        "\n",
+                        ["span", { "class": "mel-pill" }, ["Plan — 02"]],
+                        "\n",
+                        [
+                          "h3",
+                          { "class": "mel-price" },
+                          [
+                            ["i", { "class": "fas fa-rupee-sign" }, []],
+                            " 8,00,000 ",
+                            ["small", {}, ["/ one-time"]]
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "mel-sub" },
+                          ["Android Apps + Website + Super Admin"]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      { "class": "mel-list" },
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Distributor Android App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "off" },
+                          [
+                            ["i", { "class": "far fa-times-circle" }, []],
+                            " Distributor iOS App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Retailer Android App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "off" },
+                          [
+                            ["i", { "class": "far fa-times-circle" }, []],
+                            " Retailer iOS App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Customer Android App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "off" },
+                          [
+                            ["i", { "class": "far fa-times-circle" }, []],
+                            " Customer iOS App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Business Website"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          { "class": "off" },
+                          [
+                            ["i", { "class": "far fa-times-circle" }, []],
+                            " Distributor / Retailer Web Panels"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " eMandate"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " ZTE - Zero Touch Enrollment"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Super Admin Panel"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " 01 Year Server"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " 01 Year Maintenance & Support"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "mel-stack" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "mel-stack-title" },
+                          ["Technology Stack"]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "mel-chips" },
+                          [
+                            "\n",
+                            ["span", {}, ["Kotlin (Android App)"]],
+                            ["span", {}, ["HTML & CSS"]],
+                            ["span", {}, ["NodeJS APIs"]],
+                            ["span", {}, ["MongoDB"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "a",
+                      {
+                        "href": "/mobile-emi-locker-app-development",
+                        "class": "mel-cta"
+                      },
+                      ["View more Details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                "\n",
+                [
+                  "article",
+                  { "class": "mel-card" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "mel-top" },
+                      [
+                        "\n",
+                        ["span", { "class": "mel-pill" }, ["Plan — 03"]],
+                        "\n",
+                        [
+                          "h3",
+                          { "class": "mel-price" },
+                          [
+                            ["i", { "class": "fas fa-rupee-sign" }, []],
+                            " 15,00,000 ",
+                            ["small", {}, ["/ one-time"]]
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "p",
+                          { "class": "mel-sub" },
+                          ["Full ecosystem (Android + iOS) with all panels"]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      { "class": "mel-list" },
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Distributor Android App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Distributor iOS App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Retailer Android App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Retailer iOS App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Customer Android App"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Business Website"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Distributor Web Panel"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Retailer Web Panel"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " eMandate"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " ZTE - Zero Touch Enrollment"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " Super Admin Panel"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " 01 Year Server"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-check-circle" }, []],
+                            " 01 Year Maintenance & Support"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "div",
+                      { "class": "mel-stack" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "mel-stack-title" },
+                          ["Technology Stack"]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "mel-chips" },
+                          [
+                            "\n",
+                            ["span", {}, ["Flutter (Apps)"]],
+                            ["span", {}, ["React JS (Web/Admin)"]],
+                            ["span", {}, ["NodeJS APIs"]],
+                            ["span", {}, [" MongoDB"]],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "a",
+                      {
+                        "href": "/mobile-emi-locker-app-development",
+                        "class": "mel-cta"
+                      },
+                      ["View more Details"]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    [
+      "section",
+      {
+        "id": "cta-consult",
+        "class": "cta-premium",
+        "aria-label": "Mobile EMI Locker — Expert Consultation"
+      },
+      [
+        "\n",
+        "\n",
+        [
+          "div",
+          { "class": "cta-bg", "aria-hidden": "true" },
+          [
+            "\n",
+            ["div", { "class": "glow-circle g1" }, []],
+            "\n",
+            ["div", { "class": "glow-circle g2" }, []],
+            "\n"
+          ]
+        ],
+        "\n",
+        [
+          "div",
+          { "class": "cta-container" },
+          [
+            "\n",
+            [
+              "div",
+              { "class": "cta-inner" },
+              [
+                "\n",
+                [
+                  "div",
+                  { "class": "cta-left" },
+                  [
+                    "\n",
+                    [
+                      "h2",
+                      { "class": "cta-heading" },
+                      [
+                        "\n          Start Your ",
+                        ["span", {}, ["Mobile EMI Locker"]],
+                        " Journey\n        "
+                      ]
+                    ],
+                    "\n",
+                    [
+                      "ul",
+                      { "class": "cta-feature-list" },
+                      [
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-android" }, []],
+                            " Customer Android App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-apple" }, []],
+                            " Customer iOS App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-android" }, []],
+                            " Retailer Android App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-apple" }, []],
+                            " Retailer iOS App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-android" }, []],
+                            " Distributor Android App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fab fa-apple" }, []],
+                            " Distributor iOS App Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-desktop" }, []],
+                            " Distributor Web-Panel Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-desktop" }, []],
+                            " Retailer Web-Panel Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-globe" }, []],
+                            " Premium Website Development"
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "li",
+                          {},
+                          [
+                            ["i", { "class": "fas fa-crown" }, []],
+                            " Super Admin Panel Development"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n",
+                [
+                  "div",
+                  { "class": "cta-right" },
+                  [
+                    "\n",
+                    [
+                      "div",
+                      { "class": "cta-glass" },
+                      [
+                        "\n",
+                        [
+                          "div",
+                          { "class": "cta-icon" },
+                          [["i", { "class": "fas fa-headset" }, []]]
+                        ],
+                        "\n",
+                        ["h3", {}, ["Contact Our Team"]],
+                        "\n",
+                        [
+                          "p",
+                          {},
+                          [
+                            "\n            Need help or have questions about your EMI Locker App? Connect with us instantly — our team is ready to assist you.\n          "
+                          ]
+                        ],
+                        "\n",
+                        [
+                          "div",
+                          { "class": "cta-buttons" },
+                          [
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "href": "tel:+918882653043",
+                                "class": "cta-btn call-btn"
+                              },
+                              [
+                                "\n",
+                                ["i", { "class": "fas fa-phone-alt" }, []],
+                                " Call: +91 8882653043\n            "
+                              ]
+                            ],
+                            "\n",
+                            [
+                              "a",
+                              {
+                                "href": "https://wa.me/918882653043",
+                                "target": "_blank",
+                                "rel": "noopener",
+                                "class": "cta-btn whatsapp-btn"
+                              },
+                              [
+                                "\n",
+                                ["i", { "class": "fab fa-whatsapp" }, []],
+                                " Chat on WhatsApp\n            "
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n"
+                  ]
+                ],
+                "\n"
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ]
+    ],
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    ["react-footer", {}, []],
+    "\n",
+    "\n",
+    "\n",
+    "\n"
+  ],
+  "styles": [
+    "\n    /* --- Global reset + overflow safety --- */\n    html, body { width:100%; max-width:100%; overflow-x:hidden; }\n    *, *::before, *::after { box-sizing: border-box; }\n    img, svg { max-width:100%; height:auto; display:block; }\n\n    body.mel-theme {\n      font-family:'Inter',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;\n      background:radial-gradient(circle at top,#f3f7ff 0,#e5eeff 40%,#f8faff 100%);\n      color:#0e1630;\n    }\n\n    /* --- Base theme accents (keep existing color logic) --- */\n    .mel-theme .price-section .price-box,\n    .mel-theme .pricing_comparison_row { border-radius:12px; }\n    .mel-theme .price-section h2,\n    .mel-theme .pricing_comparison h2,\n    .mel-theme .faq h2 { color:#0c53d8; font-weight:900; }\n    .mel-theme .price-section .price-box.zero-price { box-shadow:0 10px 26px rgba(12,83,216,.14); }\n    .mel-theme .price-section .price-box h3 { color:#0c53d8; font-weight:900; }\n    .mel-theme .bg-btn5.lnk {\n      background:linear-gradient(90deg,#0c53d8,#3257db);\n      border:none;\n      color:#fff;\n      font-weight:800;\n    }\n    .mel-theme .price-dec li i.fa-check-circle { color:#14b86e; }\n    .mel-theme .price-dec li .clode-circle { color:#ff4d6d; }\n    .mel-theme .pricing_comparison_row.headertext-color {\n      background:linear-gradient(90deg,#0c53d8,#3257db)!important;\n      color:#fff;\n    }\n    .mel-theme .pricing_comparison_row.row-text {\n      background:#f5f8ff;\n      border:1px dashed #dbe6ff;\n    }\n    .mel-theme .cta-area {\n      background:linear-gradient(180deg,#f7faff 0,#eef4ff 100%);\n      position:relative;\n      overflow:hidden;\n    }\n    .mel-theme a:hover { opacity:.95; }\n\n    /* ============================= */\n    /*   ULTRA-PREMIUM PRICING PAGE  */\n    /* ============================= */\n\n    #mel-pricing{\n      position:relative;\n      isolation:isolate;\n      width:100%;\n      padding:clamp(72px, 7vw, 110px) 0 clamp(60px, 6vw, 96px);\n      background:\n        radial-gradient(1200px 700px at 12% 10%, rgba(12,83,216,.14) 0%, transparent 55%),\n        radial-gradient(900px 560px at 88% 18%, rgba(50,87,219,.12) 0%, transparent 60%),\n        linear-gradient(180deg,#ffffff 0%, #f4f7ff 45%, #e7f0ff 100%);\n      overflow:hidden;\n    }\n\n    #mel-pricing::before,\n    #mel-pricing::after{\n      content:\"\";\n      position:absolute;\n      border-radius:50%;\n      pointer-events:none;\n      filter:blur(26px);\n      opacity:.55;\n    }\n    #mel-pricing::before{\n      width:520px;height:520px;\n      background:radial-gradient(circle,rgba(12,83,216,.22),transparent 70%);\n      top:-180px;left:-120px;\n    }\n    #mel-pricing::after{\n      width:460px;height:460px;\n      background:radial-gradient(circle,rgba(50,87,219,.18),transparent 68%);\n      bottom:-180px;right:-80px;\n    }\n\n    #mel-pricing .mel-wrap{\n      width:100%;\n      max-width:100%;\n      margin:0 auto;\n      padding:0 clamp(16px, 3.2vw, 56px);\n      position:relative;\n      z-index:1;\n    }\n\n    /* Hero-style heading inside pricing section */\n    #mel-pricing .mel-head{\n      text-align:center;\n      margin:0 auto clamp(22px, 2.6vw, 44px);\n      max-width:980px;\n      padding:0 4px;\n    }\n    #mel-pricing .mel-head h2{\n      font-size:clamp(28px, 3.2vw, 44px);\n      font-weight:1000;\n      letter-spacing:.02em;\n      color:#0c53d8;\n      margin:0 0 10px;\n      line-height:1.12;\n    }\n    #mel-pricing .mel-head p{\n      color:#33415c;\n      margin:0 auto;\n      opacity:.92;\n      max-width:860px;\n      font-size:clamp(13.5px, 1.2vw, 15px);\n      line-height:1.8;\n    }\n    #mel-pricing .mel-kicker{\n      display:inline-flex;\n      align-items:center;\n      justify-content:center;\n      gap:10px;\n      padding:8px 14px;\n      border-radius:999px;\n      margin:0 auto 12px;\n      border:1px solid rgba(205,218,255,.95);\n      background:rgba(255,255,255,.75);\n      color:#0e1630;\n      font-weight:850;\n      font-size:11.5px;\n      letter-spacing:.12em;\n      text-transform:uppercase;\n      box-shadow:0 14px 36px rgba(12,83,216,.10);\n      max-width:fit-content;\n    }\n    #mel-pricing .mel-kicker::before{\n      content:\"\";\n      width:8px;height:8px;border-radius:50%;\n      background:radial-gradient(circle,#22c55e 0,#16a34a 60%,#15803d 100%);\n      box-shadow:0 0 0 5px rgba(34,197,94,.18);\n    }\n\n    /* Three-plan layout */\n    /* Responsive 100% width grid that still feels premium on large screens */\n    #mel-pricing .mel-grid{\n      display:grid;\n      grid-template-columns:repeat(3, minmax(280px, 1fr));\n      gap:clamp(16px, 2vw, 28px);\n      align-items:stretch;\n      width:100%;\n    }\n\n    /* Premium glass cards */\n    #mel-pricing .mel-card{\n      background:linear-gradient(180deg,rgba(255,255,255,.98),rgba(244,248,255,.98));\n      backdrop-filter:blur(18px);\n      border-radius:24px;\n      border:1px solid rgba(205,218,255,.92);\n      box-shadow:0 22px 60px rgba(12,83,216,.14);\n      display:flex;\n      flex-direction:column;\n      position:relative;\n      overflow:hidden;\n      transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;\n    }\n    #mel-pricing .mel-card::before{\n      content:\"\";\n      position:absolute;\n      inset:auto -40%;\n      top:-40px;\n      height:40px;\n      background:radial-gradient(circle at center,rgba(255,255,255,.42),transparent 60%);\n      opacity:0;\n      transition:opacity .25s ease;\n    }\n    #mel-pricing .mel-card:hover{\n      transform:translateY(-8px);\n      box-shadow:0 28px 70px rgba(12,83,216,.25);\n      border-color:#b9ccff;\n    }\n    #mel-pricing .mel-card:hover::before{opacity:1;}\n\n    #mel-pricing .mel-featured{\n      border-width:1.5px;\n      border-color:#0c53d8;\n      box-shadow:0 26px 70px rgba(12,83,216,.28);\n    }\n    #mel-pricing .mel-featured::after{\n      content:\"\";\n      position:absolute;\n      inset:0;\n      border-radius:22px;\n      padding:1px;\n      background:linear-gradient(135deg,#0c53d8,transparent 40%,#3257db);\n      -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);\n      -webkit-mask-composite:xor;\n      mask-composite:exclude;\n      pointer-events:none;\n    }\n    #mel-pricing .mel-featured-badge{\n      position:absolute;\n      top:16px;right:16px;\n      padding:6px 12px;\n      border-radius:999px;\n      background:linear-gradient(135deg,#0c53d8,#3257db);\n      color:#fff;\n      font-size:11px;\n      font-weight:900;\n      letter-spacing:.06em;\n      text-transform:uppercase;\n      box-shadow:0 14px 32px rgba(12,83,216,.4);\n      z-index:2;\n    }\n\n    /* Card header */\n    #mel-pricing .mel-top{\n      padding:26px 24px 10px;\n      position:relative;\n      z-index:1;\n    }\n    #mel-pricing .mel-pill{\n      display:inline-flex;\n      align-items:center;\n      gap:8px;\n      padding:6px 13px;\n      border-radius:999px;\n      border:1px solid #dbe6ff;\n      background:radial-gradient(circle at top left,#f7f9ff 0,#edf3ff 55%,#e6efff 100%);\n      color:#0c53d8;\n      font-weight:800;\n      font-size:11px;\n      letter-spacing:.08em;\n      text-transform:uppercase;\n    }\n    #mel-pricing .mel-pill::before{\n      content:\"\";\n      width:7px;height:7px;border-radius:50%;\n      background:radial-gradient(circle,#22c55e 0,#16a34a 50%,#15803d 100%);\n      box-shadow:0 0 0 4px rgba(34,197,94,.18);\n    }\n\n    #mel-pricing .mel-price{\n      margin:16px 0 6px;\n      font-size:clamp(26px, 2.2vw, 32px);\n      font-weight:1000;\n      color:#0c53d8;\n      letter-spacing:.01em;\n    }\n    #mel-pricing .mel-price i{\n      margin-right:6px;\n      font-size:18px;\n    }\n    #mel-pricing .mel-price small{\n      font-size:11px;\n      color:#64748b;\n      font-weight:700;\n      text-transform:uppercase;\n    }\n\n    #mel-pricing .mel-sub{\n      margin:0 0 10px;\n      color:#1f2933;\n      font-size:13.5px;\n      font-weight:650;\n      opacity:.95;\n    }\n\n    /* Feature list */\n    #mel-pricing .mel-list{\n      list-style:none;\n      margin:6px 0 0;\n      padding:0 20px 16px 20px;\n      display:flex;\n      flex-direction:column;\n      gap:8px;\n    }\n    #mel-pricing .mel-list li{\n      display:flex;\n      align-items:flex-start;\n      gap:10px;\n      padding:8px 10px;\n      border-radius:11px;\n      border:1px dashed #dbe6ff;\n      background:rgba(255,255,255,.96);\n      font-size:12.5px;\n      font-weight:600;\n      color:#1f2933;\n    }\n    #mel-pricing .mel-list li i{\n      margin-top:1px;\n      font-size:13px;\n    }\n    #mel-pricing .mel-list i.fa-check-circle{color:#16a34a;}\n\n    /* OFF items: clear, red but still elegant */\n    #mel-pricing .mel-list li.off{\n      color:#b91c1c;\n      background:linear-gradient(180deg,#fff9f9 0,#fffefe 100%);\n      border-color:#fecaca;\n    }\n    #mel-pricing .mel-list li.off i{\n      color:#e11d48 !important;\n    }\n\n    /* Stack section */\n    #mel-pricing .mel-stack{\n      border-top:1px solid #e3ebff;\n      padding:12px 20px 10px;\n      margin-top:auto;\n      background:linear-gradient(180deg,#f7f9ff 0,#eef3ff 100%);\n    }\n    #mel-pricing .mel-stack-title{\n      font-size:11px;\n      font-weight:900;\n      color:#0c53d8;\n      letter-spacing:.12em;\n      text-transform:uppercase;\n      margin-bottom:8px;\n    }\n    #mel-pricing .mel-chips{\n      display:flex;\n      flex-wrap:wrap;\n      gap:7px;\n    }\n    #mel-pricing .mel-chips span{\n      font-size:11.5px;\n      padding:6px 10px;\n      border-radius:999px;\n      background:radial-gradient(circle at top,#ffffff 0,#edf2ff 55%,#e1e9ff 100%);\n      border:1px solid #d3e0ff;\n      font-weight:700;\n      color:#111827;\n    }\n\n    /* CTA button inside card */\n    #mel-pricing .mel-cta{\n      display:block;\n      margin:16px 20px 18px;\n      text-align:center;\n      text-decoration:none;\n      font-size:13px;\n      font-weight:900;\n      letter-spacing:.06em;\n      text-transform:uppercase;\n      color:#ffffff;\n      border-radius:999px;\n      background:linear-gradient(90deg,#0c53d8,#3257db);\n      box-shadow:0 14px 32px rgba(12,83,216,.35);\n      padding:11px 16px;\n      position:relative;\n      overflow:hidden;\n    }\n    #mel-pricing .mel-cta::after{\n      content:\"\";\n      position:absolute;\n      inset:0;\n      background:linear-gradient(120deg,rgba(255,255,255,.28),transparent 50%,rgba(255,255,255,.18));\n      opacity:0;\n      transform:translateX(-40%);\n      transition:opacity .25s ease, transform .25s ease;\n    }\n    #mel-pricing .mel-cta:hover::after{\n      opacity:1;\n      transform:translateX(0);\n    }\n\n    /* Responsive tweaks */\n    @media (max-width: 1200px){\n      #mel-pricing{padding:72px 0 64px;}\n      #mel-pricing .mel-grid{grid-template-columns:repeat(2, minmax(260px, 1fr));}\n    }\n    @media (max-width: 768px){\n      #mel-pricing{padding:56px 0 52px;}\n      #mel-pricing .mel-grid{grid-template-columns:1fr;}\n      #mel-pricing .mel-head{max-width:100%;}\n    }\n\n    /* ---- Pricing comparison layout – keep but constrain ---- */\n    .pricing_comparison .container,\n    .pricing_comparison .row,\n    .pricing_comparison .col-12 { overflow-x:hidden; }\n    .pricing_comparison_row {\n      display:grid;\n      grid-template-columns:1.3fr 1fr 1fr 1fr;\n      gap:12px;\n      align-items:center;\n      padding:10px 14px;\n    }\n    .pricing_comparison_row > div { min-width:0; }\n\n    /* ---- CTA area basic safety ---- */\n    .cta-area { overflow:hidden; position:relative; }\n    .cta-area .shape { position:absolute; pointer-events:none; }\n    .cta-area .shape img{ width:100%; height:auto; display:block; }\n\n    /* Force red color for cross icons in pricing comparison table */\n    .pricing_comparison_row .clode-circle,\n    .pricing_comparison_row .fa-times-circle {\n      color: #e53935 !important;\n    }\n\n    /* Force red color for cross (times-circle) icons in pricing cards */\n    #mel-pricing i.fa-times-circle,\n    #mel-pricing .mel-list .clode-circle,\n    #mel-pricing .mel-list i.far.fa-times-circle {\n      color:#e11d48 !important;\n    }\n  ",
+    "\n  /* ===== CTA: Full width premium strip (Scoped) ===== */\n  #cta-consult{\n    position:relative;\n    width:100%;\n    overflow:hidden;\n    padding:40px 0;\n    background:linear-gradient(135deg,#f8fbff 0%, #e9f2ff 40%, #dbe8ff 100%);\n    box-shadow: inset 0 8px 22px rgba(12,83,216,0.06);\n    font-family:\"Inter\",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;\n  }\n\n  #cta-consult .cta-bg .glow-circle{\n    position:absolute;\n    border-radius:50%;\n    filter:blur(80px);\n    opacity:.45;\n    animation:pulse 8s ease-in-out infinite alternate;\n  }\n  #cta-consult .g1{ width:420px; height:420px; background:#0c53d833; top:-100px; left:-100px; }\n  #cta-consult .g2{ width:360px; height:360px; background:#3257db44; bottom:-100px; right:-100px; animation-delay:2s; }\n\n  @keyframes pulse{\n    0%,100%{ transform:scale(1); opacity:.45; }\n    50%{ transform:scale(1.2); opacity:.7; }\n  }\n\n  #cta-consult .cta-container{ max-width:95%; margin:0 auto; padding:0 20px; position:relative; z-index:5; }\n  #cta-consult .cta-inner{\n    display:grid;\n    grid-template-columns: 1.1fr .9fr;\n    gap:40px;\n    align-items:center;\n    row-gap:16px;\n  }\n  @media (max-width:992px){\n    #cta-consult .cta-inner{ grid-template-columns:1fr; text-align:center; }\n  }\n\n  #cta-consult .cta-heading{\n    font-size:32px;\n    font-weight:900;\n    color:#0e1630;\n    margin:0 0 14px;\n    line-height:1.2;\n  }\n  #cta-consult .cta-heading span{\n    background:linear-gradient(90deg,#0c53d8,#3257db);\n    -webkit-background-clip:text;\n    background-clip:text;\n    color:transparent;\n  }\n\n  #cta-consult .cta-feature-list{\n    list-style:none;\n    padding:0;\n    margin:0;\n    display:grid;\n    grid-template-columns:repeat(2, minmax(0,1fr));\n    gap:10px 14px;\n  }\n  #cta-consult .cta-feature-list li{\n    font-size:13px;\n    font-weight:600;\n    display:flex;\n    align-items:center;\n    gap:10px;\n    background:#fff;\n    border:1px dashed #dbe6ff;\n    padding:8px 12px;\n    border-radius:12px;\n    box-shadow:0 8px 18px rgba(12,83,216,0.06);\n  }\n  #cta-consult .cta-feature-list i{ color:#0c53d8; }\n\n  @media (max-width:992px){\n    #cta-consult .cta-feature-list{ grid-template-columns:1fr; }\n    #cta-consult .cta-feature-list li{ justify-content:center; }\n  }\n\n  #cta-consult .cta-glass{\n    border-radius:20px;\n    padding:28px 22px;\n    background:rgba(255,255,255,0.75);\n    backdrop-filter: blur(10px) saturate(120%);\n    box-shadow:0 24px 64px rgba(12,83,216,.15);\n    text-align:center;\n    border:1px solid #e5ebff;\n  }\n\n  #cta-consult .cta-icon{\n    font-size:34px;\n    color:#0c53d8;\n    margin-bottom:12px;\n    animation:float 3s ease-in-out infinite;\n  }\n  @keyframes float{\n    0%,100%{ transform:translateY(0); }\n    50%{ transform:translateY(-10px); }\n  }\n\n  #cta-consult .cta-glass h3{\n    font-size:20px;\n    font-weight:900;\n    color:#0e1630;\n    margin:0 0 8px;\n  }\n  #cta-consult .cta-glass p{\n    font-size:14px;\n    color:#2a3342;\n    margin:0 0 12px;\n  }\n\n  #cta-consult .cta-buttons{\n    display:flex;\n    flex-direction:column;\n    gap:12px;\n    align-items:center;\n    margin-top:10px;\n  }\n\n  #cta-consult .cta-btn{\n    display:inline-flex;\n    align-items:center;\n    justify-content:center;\n    gap:10px;\n    padding:10px 22px;\n    border-radius:14px;\n    font-weight:800;\n    text-decoration:none;\n    width:100%;\n    max-width:250px;\n    transition:all .3s ease;\n  }\n  #cta-consult .call-btn{\n    background:linear-gradient(135deg,#0c53d8,#3257db);\n    color:#fff;\n    box-shadow:0 8px 22px rgba(12,83,216,.3);\n  }\n  #cta-consult .whatsapp-btn{\n    background:linear-gradient(135deg,#28a71a,#28a71a);\n    color:#fff;\n    box-shadow:0 8px 22px rgba(37,211,102,.35);\n  }\n  #cta-consult .cta-btn:hover{\n    transform:translateY(-2px);\n    filter:brightness(1.05);\n    color:#fff;\n  }\n  #cta-consult .cta-btn i{ font-size:18px; }\n",
+    "\n/* ---------- Section ---------- */\n#cta-consult.cta-premium{\n  width:100%;\n  position:relative;\n  padding:20px 0;\n  background:linear-gradient(180deg,#f7f9ff 0%, #eef3ff 100%);\n  overflow:hidden;\n  font-family:\"Arial\",sans-serif;\n}\n\n/* Background ornaments (pure CSS) */\n.cta-bg{position:absolute;pointer-events:none;opacity:.6;filter:blur(0.2px)}\n.ring{\n  width:520px;height:520px;border-radius:50%;\n  background:radial-gradient(closest-side, rgba(12,83,216,.18), transparent 70%);\n  animation:floatRing 14s ease-in-out infinite;\n}\n.ring-1{right:-140px;top:-120px}\n.ring-2{left:-180px;bottom:-160px;animation-delay:2s}\n.blob{\n  width:420px;height:420px;border-radius:50%;\n  background:radial-gradient(circle at 30% 30%, rgba(50,87,219,.22), rgba(12,83,216,.08) 40%, transparent 60%);\n  animation:floatBlob 16s ease-in-out infinite;\n}\n.blob-1{left:8%;top:6%}\n.blob-2{right:10%;bottom:8%;animation-delay:3s}\n\n@keyframes floatRing{0%,100%{transform:translateY(0)}50%{transform:translateY(14px)}}\n@keyframes floatBlob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}\n\n/* ---------- Container ---------- */\n.cta-wrap{max-width:1150px;margin:0 auto;padding:0 18px}\n\n/* ---------- Card ---------- */\n.cta-card{\n  position:relative;isolation:isolate;\n  border-radius:22px;\n  border:1px solid #e5ebff;\n  background:rgba(255,255,255,.72);\n  backdrop-filter:saturate(120%) blur(6px);\n  box-shadow:0 24px 60px rgba(12,83,216,.12);\n}\n.cta-card::before{\n  /* fine gradient border */\n  content:\"\"; position:absolute; inset:0; border-radius:22px; padding:1px;\n  background:linear-gradient(135deg,#0c53d8,#3257db,#0c53d8);\n  -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);\n          mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);\n  -webkit-mask-composite:xor; mask-composite:exclude; opacity:.18; pointer-events:none;\n}\n.cta-copy{padding:40px 28px;text-align:center}\n.cta-kicker{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;\n  color:#0c53d8;font-weight:800;margin-bottom:6px}\n.cta-title{margin:8px 0 10px;font-size:36px;line-height:1.15;font-weight:900;color:#0e1630}\n.cta-title span{color:#0c53d8}\n.cta-desc{max-width:840px;margin:0 auto 18px;color:#2a3342;font-size:15px;line-height:1.8}\n\n/* ---------- Actions ---------- */\n.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:6px}\n.btn-call,.btn-wa{\n  display:inline-flex;align-items:center;gap:10px;\n  padding:12px 18px;border-radius:999px;font-weight:800;text-decoration:none;\n  transition:transform .2s ease, box-shadow .2s ease;\n}\n.btn-call{\n  background:#0c53d8;color:#fff;\n  box-shadow:0 14px 28px rgba(12,83,216,.22);\n}\n.btn-call:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(12,83,216,.28)}\n.btn-wa{\n  background:linear-gradient(135deg,#25D366,#128C7E);color:#fff;\n  box-shadow:0 14px 28px rgba(37,211,102,.22);\n}\n.btn-wa:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(37,211,102,.28)}\n\n/* ---------- Entrance animation ---------- */\n#cta-consult .cta-card{opacity:0;transform:translateY(14px)}\n#cta-consult.in .cta-card{animation:ctaIn .6s ease forwards}\n@keyframes ctaIn{to{opacity:1;transform:none}}\n\n/* ---------- Responsive ---------- */\n@media (max-width:992px){ .cta-title{font-size:30px} }\n@media (max-width:560px){\n  .cta-title{font-size:26px}\n  .cta-copy{padding:30px 18px}\n}\n",
+    "\n  #whatsapp-float {\n    position: fixed;\n    bottom: 80px;   /* Desktop view */\n    right: 20px;\n    z-index: 9999;\n  }\n\n  /* Mobile view adjustment */\n  @media (max-width: 768px) {\n    #whatsapp-float {\n      bottom: 134px;\n      right: 4px;\n    }\n  }\n",
+    "\n/* ===== MOBILE EMI LOCKER PREMIUM SIDE MENU (FIXED) ===== */\n\n.premium-mobile-menu{\n  width:100vw!important;\n  max-width:100vw!important;\n  background:linear-gradient(180deg,#f9fbff,#eef3ff);\n  border-right:1px solid rgba(15,45,90,.08);\n  overflow-y:auto;\n}\n\n/* Header */\n.premium-menu-header{\n  padding:16px!important;\n  border-bottom:1px solid rgba(0,0,0,.06);\n}\n.premium-menu-header .btn-close{\n  background:#eef2ff;\n  border-radius:50%;\n  padding:8px;\n}\n\n/* Body */\n.premium-menu-body{\n  padding:16px!important;\n}\n\n/* Profile Card */\n.premium-menu-body .profile-box{\n  background:#ffffff;\n  border-radius:20px;\n  padding:16px;\n  box-shadow:0 20px 45px rgba(15,45,90,.08);\n}\n.premium-menu-body .profile-box img{\n  width:96px;\n  height:96px;\n  border-radius:50%;\n  border:3px solid #e6ecff;\n}\n.premium-menu-body .profile-box h5{\n  margin-top:10px;\n  font-size:20px;\n  font-weight:900;\n  color:#081a3a;\n}\n\n/* Connect Box */\n\n/* MENU LIST FIX (NO CUTTING / NO OVERFLOW) */\n.premium-menu-body .phoneurlbox{\n  margin-top:18px;\n}\n.premium-menu-body .phoneurlbox .nav-item{\n  margin-bottom:10px;\n}\n.premium-menu-body .phoneurlbox .nav-link{\n  display:flex;\n  align-items:center;\n  justify-content:space-between;\n  background:#ffffff;\n  border-radius:10px;\n  padding:10px 16px;\n  box-shadow:0 14px 36px rgba(15,45,90,.06);\n}\n.premium-menu-body .phoneurlbox .nav-link span{\n  font-weight:800;\n  font-size:15px;\n  color:#081a3a;\n  white-space:normal;\n}\n.premium-menu-body .phoneurlbox img.urlicon{\n  width:22px;\n  opacity:.55;\n}\n.premium-menu-body .phoneurlbox .arrow-icon-set{\n  width:14px;\n  opacity:.6;\n}\n\n/* Section separation */\n.premium-menu-body ul.navbar-nav{\n  margin-bottom:22px;\n}\n\n/* Footer */\n.premium-menu-body .copyrightfooter{\n  margin-top:24px;\n  text-align:center;\n  font-size:12px;\n  font-weight:700;\n  color:#475569;\n}\n\n/* MOBILE FIXES */\n@media (max-width:480px){\n  .premium-mobile-menu{\n    width:100vw!important;\n    max-width:100vw!important;\n  }\n  .premium-menu-body{\n    padding:14px!important;\n  }\n}\n",
+    "\n/* ---------- Premium Center Modal (scoped) ---------- */\n#aditya-premium2-backdrop{\n  position:fixed; inset:0; background:rgba(6,18,48,0.45); backdrop-filter: blur(6px) saturate(120%);\n  display:none; align-items:center; justify-content:center; z-index:999999;\n}\n#aditya-premium2-backdrop.show{ display:flex; animation:ap-fade .36s ease-out; }\n\n@keyframes ap-fade { from {opacity:0; transform:translateY(10px)} to {opacity:1; transform:translateY(0)} }\n\n/* Modal card */\n#aditya-premium2 {\n  width:920px; max-width:94vw; border-radius:18px; overflow:hidden;\n  display:grid; grid-template-columns:420px 1fr; gap:0; box-shadow: 0 30px 80px rgba(8,25,70,0.36);\n  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,252,255,0.98));\n  border: 1px solid rgba(255,255,255,0.12);\n  transform-origin:center center;\n}\n\n/* Left visual panel */\n#aditya-premium2 .left {\n  background: linear-gradient(170deg,#071a45 0%, #0b5bd8 100%);\n  color:#fff; padding:24px; display:flex; flex-direction:column; justify-content:center; gap:12px;\n  position:relative; overflow:hidden;\n}\n#aditya-premium2 .left .logo { display:flex; gap:10px; align-items:center; }\n#aditya-premium2 .left .logo .dot { width:44px; height:44px; border-radius:8px; background:rgba(255,255,255,0.12); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; }\n#aditya-premium2 .left h3{ margin:0; font-size:20px; letter-spacing:0.2px; }\n#aditya-premium2 .left p{ margin:0; color:rgba(255,255,255,0.92); opacity:0.95; font-size:13px; line-height:1.35; }\n\n/* Left image */\n#aditya-premium2 .left .illustration{\n  position:absolute; right:-10px; bottom:-8px; width:260px; opacity:0.16; pointer-events:none;\n}\n#aditya-premium2 .left .ill-img{\n  width:260px; height:auto; object-fit:contain; display:block; filter: drop-shadow(0 14px 40px rgba(2,6,23,0.18));\n}\n\n/* Right form panel */\n#aditya-premium2 .right { padding:20px 22px; display:flex; flex-direction:column; gap:10px; position:relative; }\n#aditya-premium2 .hdr { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }\n#aditya-premium2 .hdr h4{ margin:0; font-size:18px; color:#071a45; letter-spacing:0.2px; }\n#aditya-premium2 .hdr p{ margin:0; color:#6b7280; font-size:13px; }\n\n.close2 { position:absolute; right:14px; top:12px; border:0; background:transparent; font-size:20px; color:#334155; cursor:pointer; padding:6px; border-radius:8px; }\n.close2:hover{ background:rgba(10,20,48,0.04); }\n\n/* form inputs */\n.ap-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }\n.ap-field{ display:flex; flex-direction:column; gap:6px; }\n.ap-field label{ font-size:12px; color:#475569; font-weight:700; letter-spacing:0.2px; }\n.ap-field input, .ap-field textarea, .ap-select {\n  padding:11px 12px; border-radius:10px; border:1px solid rgba(15,45,90,0.06);\n  font-size:14px; outline:none; background:#fff;\n  box-shadow: 0 8px 22px rgba(15,45,90,0.03);\n}\n.ap-field input:focus, .ap-field textarea:focus, .ap-select:focus { box-shadow: 0 14px 40px rgba(11,78,215,0.08); border-color: rgba(11,78,215,0.18); }\n\n.ap-field textarea{ min-height:84px; resize:vertical; }\n\n.select-inline{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:6px; }\n\n/* actions */\n.actions { display:flex; gap:10px; align-items:center; margin-top:6px; }\n.btn2 { padding:12px 14px; border-radius:12px; font-weight:800; cursor:pointer; border:0; }\n.btn-primary2 { background: linear-gradient(90deg,#0b63df,#0f6ee6); color:#fff; box-shadow: 0 18px 48px rgba(11,78,215,0.12); }\n.btn-light2 { background:transparent; color:#0b63df; border:1px solid rgba(11,78,215,0.08); min-width:110px; }\n\n/* small footer note */\n.ap-note{ font-size:12px; color:#64748b; margin-top:6px; }\n\n/* success screen */\n.ap-success { display:none; padding:22px; text-align:center; }\n.ap-success.show { display:block; }\n\n/* small responsive */\n@media (max-width:880px){\n  #aditya-premium2 { width:96vw; grid-template-columns:1fr; border-radius:14px; }\n  #aditya-premium2 .left{ padding:18px; min-height:120px; display:flex; align-items:flex-start; }\n  #aditya-premium2 .left .illustration{ position:absolute; right:6px; bottom:6px; width:160px; opacity:0.12; }\n  #aditya-premium2 .right{ padding:16px; }\n  .ap-row{ grid-template-columns:1fr; }\n  .select-inline{ grid-template-columns:1fr; }\n  #aditya-premium2 .left {\n    display: none;\n}\n  div#aditya-premium2 {\n        height: 85vh;\n        overflow: auto;\n        padding: 15px 0;\n        margin-top: 20px;\n}\n}\n  #aditya-premium2 .left {\n    background-image: url(https://mobileemilocker.com/images/aditya-crm-ads-image.svg) !important;\n    background-size: cover;\n  }\n"
+  ]
+}
